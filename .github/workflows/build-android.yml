@@ -1,0 +1,122 @@
+name: MasGel Music Android
+on:
+  workflow_dispatch:
+    inputs:
+      variant:
+        description: Build type
+        required: true
+        default: debug
+        type: choice
+        options: [debug, release]
+      publish:
+        description: Publish signed release (public repository only)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: masgel-android-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd
+        with:
+          accept-android-sdk-licenses: true
+          packages: 'platform-tools'
+      - name: Fetch pinned source dependencies
+        run: python3 masgel/scripts/fetch-dependencies.py
+      - name: Install SDK components
+        shell: bash
+        run: |
+          sdkmanager 'platform-tools' 'platforms;android-37' 'ndk;30.0.16248370' 'cmake;4.1.2'
+          # AGP requests compile SDK 37.2 and its compatible build tools; it may install them automatically.
+      - name: Static checks
+        run: python3 masgel/scripts/check-project.py
+      - name: Debug APK
+        if: inputs.variant == 'debug'
+        run: bash ./gradlew :androidApp:assembleStandardDebug --no-daemon --no-configuration-cache
+      - name: Signed release APK and AAB
+        if: inputs.variant == 'release'
+        shell: bash
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          RELEASE_CERT_SHA256: ${{ vars.RELEASE_CERT_SHA256 }}
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          LASTFM_SECRET: ${{ secrets.LASTFM_SECRET }}
+        run: |
+          set -euo pipefail
+          for v in KEYSTORE_BASE64 KEYSTORE_PASSWORD KEY_ALIAS KEY_PASSWORD RELEASE_CERT_SHA256; do test -n "${!v}" || { echo "Missing $v"; exit 1; }; done
+          umask 077
+          export KEYSTORE_PATH="$RUNNER_TEMP/masgel-release.p12"
+          trap 'rm -f "$KEYSTORE_PATH"' EXIT
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
+          bash ./gradlew :androidApp:assembleStandardRelease :androidApp:bundleStandardRelease --no-daemon --no-configuration-cache
+          mkdir -p dist
+          mapfile -t apks < <(find androidApp/build/outputs/apk/standard/release -name '*.apk' ! -name '*unsigned*')
+          mapfile -t aabs < <(find androidApp/build/outputs/bundle/standardRelease -name '*.aab')
+          test "${#apks[@]}" -eq 1 && test "${#aabs[@]}" -eq 1
+          cp "${apks[0]}" dist/MasGel-Music.apk
+          cp "${aabs[0]}" dist/MasGel-Music.aab
+          signer=$(find "$ANDROID_HOME/build-tools" -name apksigner -type f | sort -V | tail -1)
+          analyzer=$(find "$ANDROID_HOME/cmdline-tools" -name apkanalyzer -type f | sort -V | tail -1)
+          test -n "$signer" && test -n "$analyzer"
+          version=$(sed -n 's/^appVersion=//p' gradle.properties)
+          code=$(sed -n 's/^appVersionCode=//p' gradle.properties)
+          python3 masgel/scripts/release_metadata.py dist/MasGel-Music.apk --repo bogelproject/MasGelz-Music --version "$version" --code "$code" --expected-cert "$RELEASE_CERT_SHA256" --apksigner "$signer" --apkanalyzer "$analyzer" --output dist/update.json
+      - uses: actions/upload-artifact@v4
+        if: inputs.variant == 'debug'
+        with:
+          name: MasGel-Music-debug
+          path: androidApp/build/outputs/apk/standard/debug/*.apk
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: inputs.variant == 'release'
+        with:
+          name: MasGel-Music-release
+          path: dist/
+          if-no-files-found: error
+  publish:
+    needs: build
+    if: inputs.variant == 'release' && inputs.publish && github.ref == 'refs/heads/main' && github.repository == 'bogelproject/MasGelz-Music'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: MasGel-Music-release
+          path: dist
+      - name: Publish verified assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .visibility)" = public
+          version=$(sed -n 's/^appVersion=//p' gradle.properties)
+          code=$(sed -n 's/^appVersionCode=//p' gradle.properties)
+          if gh release view "v$version" >/dev/null 2>&1; then echo 'Release already exists; do not overwrite'; exit 1; fi
+          # Reject stale/non-increasing stable releases, including version code.
+          python3 masgel/scripts/check-release-order.py "$version" "$code"
+          # Release source archive: tracked files + exact pinned dependency sources, no private credentials.
+          python3 masgel/scripts/fetch-dependencies.py
+          git archive --format=tar --prefix=MasGel-Music/ HEAD > "$RUNNER_TEMP/source.tar"
+          tar --append --file="$RUNNER_TEMP/source.tar" --transform='s,^,MasGel-Music/,' metroproto opusDecoder/src/main/jni/libopus
+          gzip -c "$RUNNER_TEMP/source.tar" > dist/MasGel-Music-source.tar.gz
+          gh release create "v$version" --target "$GITHUB_SHA" --title "MasGel Music v$version" --notes-file masgel/RELEASE_NOTES.md dist/MasGel-Music.apk dist/MasGel-Music.aab dist/update.json dist/MasGel-Music-source.tar.gz

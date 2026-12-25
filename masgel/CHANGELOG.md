@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2) — internal update test only
+
+- Version increment for an in-place upgrade test using the existing signing key.
+- No functional change intended. Not a public release.
+
 ## 1.0.0 (1) — 2026-12-25 — release candidate
 
 - MasGel Music Android identity, package, launcher icon, purple branding and About logo.

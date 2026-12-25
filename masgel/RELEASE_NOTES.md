@@ -1,9 +1,14 @@
 # MasGel Music v1.0.2
 
-- Optional QRIS donations in Settings and About.
-- View original QRIS, download image, and show a thank-you dialog.
-- No required amount, payment confirmation, donor data, donation history or feature restriction.
-- Gentle optional reminder after at least seven days and ten foreground sessions; subsequent prompts at least thirty days apart. Permanent opt-out, no prompts during playback or update dialogs.
-- Existing playback, accounts and updater preserved. Same signing identity.
+## What's new
+- Optional QRIS donation page in Settings and About.
+- View and download the original QRIS image; thank-you dialog does not confirm payment.
+- Optional reminder after 7 days and 10 foreground sessions, with at least 30 days between reminders and permanent opt-out. Designed to avoid playback and update dialogs.
+- No required amount, donor identity, donation records or payment verification. All features remain free.
+- Android version code 3, same application ID and signing identity.
 
-This is a development candidate pending build and device testing. The QRIS image is owner-supplied; payment is handled outside the app by the user's payment provider.
+Maintainer-reported device testing: 18/18 passed, including QRIS scan, download, thank-you dialog, languages, themes, playback and account/data retention. No premature reminder observed. Actual reminder display after seven days, repeat interval and permanent opt-out remain to be verified on device. The full live updater download/install flow and provider authorization/privacy review also remain outstanding.
+
+Install MasGel-Music.apk without uninstalling the previous release. Source archive contains the tested source and pinned dependencies. Payment takes place outside the app.
+
+Tested candidate; publication pending maintainer review.

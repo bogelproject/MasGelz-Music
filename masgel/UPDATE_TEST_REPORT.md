@@ -29,4 +29,6 @@ Maintainer-reported real-device manual installation of signed v1.0.1 (version co
 
 ## Outstanding gates
 
-The manual install establishes in-place upgrade compatibility on the tested device. It does not establish the live GitHub Releases discovery/download/digest/installation flow. The v1.0.0 release is now public. The v1.0.1 release and provider-authorization/privacy review remain outstanding. To test live updates after approved publication, install v1.0.0 on a separate test device/profile and update to a newer published version, or use a later version with code greater than 2 on the current v1.0.1 installation. Do not downgrade or uninstall the current installation solely for testing. Keep the signing key unchanged.
+v1.0.0 and v1.0.1 are public. The maintainer reported startup update popup and settings discovery working for v1.0.1. Full in-app download, verification and installation were not explicitly confirmed. Use a separate device/profile on an older release after approved publication; do not downgrade or uninstall the current app solely for testing. Keep the signing key unchanged. Privacy and external-service authorization review remain outstanding.
+
+See [v1.0.2 donation/regression test report](DONATION_TEST_REPORT.md).

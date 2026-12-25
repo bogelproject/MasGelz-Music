@@ -14,11 +14,11 @@ MasGel Music is a GPL-3.0-licensed derivative of Metrolist v14.2.0, maintained b
 
 ## Features
 
-Music search and playback, background playback, notifications, lyrics, playlists, favorites, account integration, local backup/restore and APK sharing. Discord Rich Presence uses the MasGel application identity. Last.fm retains upstream configuration; it is not a MasGel-operated service. The v1.0.2 development build adds optional QRIS donations without payment tracking or donor data.
+Music search and playback, background playback, notifications, lyrics, playlists, favorites, account integration, local backup/restore and APK sharing. Discord Rich Presence uses the MasGel application identity. Last.fm retains upstream configuration; it is not a MasGel-operated service. The tested v1.0.2 candidate adds optional QRIS donations without payment tracking or donor data.
 
 ## Release status
 
-The signed Android release candidate built successfully on GitHub Actions ([run 51761430017](https://github.com/bogelproject/MasGelz-Music/actions/runs/51761430017)). Maintainer-reported real-device testing passed the core release and Discord checklists. The first public release, [v1.0.0](https://github.com/bogelproject/MasGelz-Music/releases/tag/v1.0.0), is now available. The maintainer also reported 8/8 successful manual in-place upgrade checks from signed v1.0.0 to signed v1.0.1. See [test report](masgel/UPDATE_TEST_REPORT.md). The in-app download/update path between public releases, testing across all supported Android versions, and reviewing external-service permissions and privacy disclosures remain outstanding.
+The signed Android release candidate built successfully on GitHub Actions ([run 51761430017](https://github.com/bogelproject/MasGelz-Music/actions/runs/51761430017)). Maintainer-reported real-device testing passed the core release and Discord checklists. The first public release, [v1.0.0](https://github.com/bogelproject/MasGelz-Music/releases/tag/v1.0.0), is now available. The maintainer also reported 8/8 successful manual in-place upgrade checks from signed v1.0.0 to signed v1.0.1. See [test report](masgel/UPDATE_TEST_REPORT.md). [v1.0.1](https://github.com/bogelproject/MasGelz-Music/releases/tag/v1.0.1) is also public; the maintainer reported successful in-app update discovery and startup notification. The signed v1.0.2 candidate passed 18/18 maintainer-reported device checks ([donation test report](masgel/DONATION_TEST_REPORT.md)). Actual long-term reminder behavior, full in-app download/install, broader Android testing and external-service permissions/privacy review remain outstanding.
 
 ## Download
 

@@ -1,14 +1,16 @@
 //
 // Config.xcconfig
-// Metrolist iOS App Scaffold Configuration
+// MasGel Music iOS configuration
 //
 
-PRODUCT_NAME = Metrolist
-PRODUCT_BUNDLE_IDENTIFIER = com.metrolist.MetrolistApp
-METROLIST_APP_GROUP_ID = group.com.metrolist.MetrolistApp
+PRODUCT_NAME = MasGelMusic
+PRODUCT_BUNDLE_IDENTIFIER = com.bogelproject.music
+METROLIST_APP_GROUP_ID = group.com.bogelproject.music
 CODE_SIGN_ENTITLEMENTS = Configuration/iosApp.entitlements
 INFOPLIST_PREPROCESS = YES
 INFOPLIST_PREFIX_HEADER = $(DERIVED_FILE_DIR)/MetrolistVersion.h
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1
 SWIFT_VERSION = 5.9
 SWIFT_STRICT_CONCURRENCY = complete
 IPHONEOS_DEPLOYMENT_TARGET = 15.0

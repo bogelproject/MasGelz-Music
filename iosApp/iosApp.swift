@@ -15,7 +15,7 @@ import UIKit
 import WidgetKit
 
 @main
-struct MetrolistApp: App {
+struct MasGelMusicApp: App {
     @UIApplicationDelegateAdaptor(AutomaticBackupAppDelegate.self) private var appDelegate
 
     init() {
@@ -66,7 +66,7 @@ struct MetrolistApp: App {
 }
 
 private final class AutomaticBackupAppDelegate: NSObject, UIApplicationDelegate {
-    private static let taskIdentifier = "com.metrolist.automatic-backup"
+    private static let taskIdentifier = "com.bogelproject.music.automatic-backup"
     private let settingsChanged = Notification.Name("com.metrolist.automaticBackupSettingsChanged")
     private var sentryConsentObserver: SentryConsentObserver?
 
@@ -209,56 +209,7 @@ private struct AppHostView: View {
 }
 
 private func startSentryReporting() {
-    guard IosSentryKt.iosCrashReportingAvailable() else { return }
-    SentrySDK.start { options in
-        options.dsn = "https://fe4474514a54a507252b26c60e229016@o4511744603193344.ingest.de.sentry.io/4511744608436304"
-        options.debug = false
-        options.environment = "production"
-        options.sendDefaultPii = false
-        options.tracesSampleRate = 0.0
-        options.failedRequestTargets = [
-            try? NSRegularExpression(
-                pattern: #"^https://(?:(?:[a-z0-9-]+\.)*metrolist\.cc|metroserverx\.meowery\.eu)(?::443)?(?:[/?#]|$)"#,
-                options: .caseInsensitive
-            )
-        ].compactMap { $0 }
-        options.failedRequestStatusCodes = [HttpStatusCodeRange(min: 500, max: 599)]
-        options.attachScreenshot = false
-        options.attachViewHierarchy = false
-        options.releaseName = IosSentryKt.iosSentryRelease()
-        options.initialScope = { scope in
-            let revision = IosSentryKt.iosSentrySourceRevision()
-            if !revision.isEmpty {
-                scope.setTag(value: revision, key: "source_revision")
-            }
-            return scope
-        }
-        options.beforeBreadcrumb = { breadcrumb in
-            redactBreadcrumb(breadcrumb)
-            return breadcrumb
-        }
-        options.beforeSend = { event in
-            if event.exceptions?.contains(where: { $0.type == "HTTPClientError" }) == true,
-               let status = event.context?["response"]?["status_code"] as? NSNumber,
-               LyricsResponseKt.isExpectedLyricsServiceFailure(url: event.request?.url, statusCode: status.int32Value) {
-                return nil
-            }
-            event.user = nil
-            if let request = event.request {
-                request.url = request.url.map(redactDiagnostic)
-                request.queryString = nil
-                request.fragment = nil
-                request.cookies = nil
-                request.headers = nil
-            }
-            event.message = event.message.map { SentryMessage(formatted: redactDiagnostic($0.formatted)) }
-            event.extra = event.extra?.mapValues(redactDiagnosticValue)
-            event.exceptions?.forEach { $0.value = $0.value.map(redactDiagnostic) }
-            event.threads?.forEach { $0.name = $0.name.map(redactDiagnostic) }
-            event.breadcrumbs?.forEach(redactBreadcrumb)
-            return event
-        }
-    }
+    // Remote crash reporting disabled until MasGel configures its own opt-in endpoint.
 }
 
 private func redactDiagnostic(_ text: String) -> String {

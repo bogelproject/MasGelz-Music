@@ -257,7 +257,7 @@
     <string name="open_github_profile">Abrir perfil do GitHub</string>
     <string name="sponsor_developer">Patrocinar programador</string>
     <string name="credits_license_name">Licença</string>
-    <string name="credits_license_desc">O Metrolist está licenciado ao abrigo da GPL-3.0</string>
+    <string name="credits_license_desc">O MasGel Music está licenciado ao abrigo da GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">O modo de programador já está ativo</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Ouvir MasGel Music</string>
@@ -449,7 +449,7 @@
         <item quantity="other">Foram importadas %1$d faixas</item>
     </plurals>
     <string name="backup_restore_export_desc">Exportar as definições, a base de dados da biblioteca, as listas de reprodução, os gostos e o histórico para um ficheiro zip</string>
-    <string name="backup_restore_import_desc">Restaurar uma cópia de segurança do Metrolist. A aplicação será reiniciada após um restauro bem-sucedido.</string>
+    <string name="backup_restore_import_desc">Restaurar uma cópia de segurança do MasGel Music. A aplicação será reiniciada após um restauro bem-sucedido.</string>
     <string name="backup_restore_busy">A processar…</string>
     <string name="backup_sensitive_title">Cópia de segurança de dados sensíveis</string>
     <string name="backup_sensitive_message">As cópias de segurança contêm as suas chaves de API, credenciais de conta, cookies de autenticação, tokens de sessão e outras informações sensíveis. Qualquer pessoa que tenha este ficheiro PODERÁ aceder às suas contas. Guarde-o num local seguro e NUNCA O PARTILHE.</string>
@@ -786,8 +786,8 @@
     <string name="theme_color_rose">Rosa</string>
     <string name="theme_color_red">Vermelho</string>
     <string name="theme_color_gold">Dourado</string>
-    <string name="backup_unsupported_format">O formato desta cópia de segurança não é suportado por esta versão do Metrolist.</string>
-    <string name="backup_unsupported_database">A versão da base de dados desta cópia de segurança não é suportada por esta versão do Metrolist.</string>
+    <string name="backup_unsupported_format">O formato desta cópia de segurança não é suportado por esta versão do MasGel Music.</string>
+    <string name="backup_unsupported_database">A versão da base de dados desta cópia de segurança não é suportada por esta versão do MasGel Music.</string>
     <string name="backup_too_large">A cópia de segurança excede o limite de tamanho ou de número de entradas suportado.</string>
     <string name="backup_invalid_data">Não foi possível ler ou validar a cópia de segurança. Pode estar danificada ou conter dados não suportados.</string>
     <string name="search_history_removal_failed">Não foi possível limpar o histórico de pesquisa da conta. Tenta novamente quando tiveres ligação.</string>
@@ -800,7 +800,7 @@
     <string name="onboarding_migration_title">A tua biblioteca da v13 está aqui</string>
     <string name="onboarding_migration_description">Encontrámos uma base de dados autónoma do Metrolist. Migra as listas de reprodução, o histórico, os gostos e os dados da biblioteca no local. Podes recuperar a base de dados original se a migração falhar.</string>
     <string name="onboarding_migration_complete_title">A tua conta foi migrada</string>
-    <string name="onboarding_migration_complete_description">A tua conta, listas de reprodução, histórico, gostos e dados da biblioteca estão prontos nesta versão do Metrolist.</string>
+    <string name="onboarding_migration_complete_description">A tua conta, listas de reprodução, histórico, gostos e dados da biblioteca estão prontos nesta versão do MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Ajuda a melhorar o MasGel Music</string>
     <string name="onboarding_crash_reports_description">Partilha dados de diagnóstico opcionais através do Sentry para nos ajudar a encontrar e corrigir problemas. Podes alterar esta opção a qualquer momento nas Definições.</string>
     <string name="onboarding_notifications_title">Permitir notificações</string>
@@ -820,7 +820,7 @@
     <string name="onboarding_settings_hint">Abre as Definições no menu do canto superior direito para personalizares o MasGel Music.</string>
     <string name="onboarding_no_saved_accounts">Não foram encontradas contas associadas.</string>
     <string name="onboarding_account_picture">Fotografia de perfil de %1$s</string>
-    <string name="onboarding_backup_picker_title">Restaurar cópia de segurança do Metrolist</string>
+    <string name="onboarding_backup_picker_title">Restaurar cópia de segurança do MasGel Music</string>
     <string name="onboarding_backup_picker_error">Não foi possível abrir o seletor de cópias de segurança: %1$s</string>
     <string name="onboarding_backup_restore_failed">O restauro falhou: %1$s</string>
     <string name="new_badge">Novo</string>
@@ -1123,7 +1123,7 @@
     <string name="follow_agent_positioning_hints">Seguir as indicações de posicionamento do agente</string>
     <string name="menu_download">Transferir</string>
     <string name="podcast">Podcast</string>
-    <string name="restoring_backup">A restaurar a tua cópia de segurança…\nO Metrolist será reiniciado automaticamente.</string>
+    <string name="restoring_backup">A restaurar a tua cópia de segurança…\nO MasGel Music será reiniciado automaticamente.</string>
     <string name="settings_library_grid_columns">Colunas da grelha da biblioteca</string>
     <string name="spotify_import_alert_title">Importar do Spotify</string>
     <string name="remove">Remover</string>
@@ -1200,7 +1200,7 @@
     <string name="restore_backup">Restaurar cópia de segurança</string>
     <string name="listen_together_guest_choice_title">Ouvir em conjunto</string>
     <string name="csv_first_row_header">A primeira linha é um cabeçalho</string>
-    <string name="backup_picker_title">Restaurar cópia de segurança do Metrolist</string>
+    <string name="backup_picker_title">Restaurar cópia de segurança do MasGel Music</string>
     <string name="device_connect_device_type_desktop">Computador</string>
     <string name="unavailable">Indisponível</string>
     <string name="blocked_songs_desc">Restaurar músicas que marcaste com Não gosto ou bloqueaste</string>
@@ -2076,7 +2076,7 @@
     <string name="removed_from_library">Removido da biblioteca</string>
     <string name="top_playlist_subtitle">Com base no teu histórico de reprodução</string>
     <string name="listen_together_host_action">Ser anfitrião</string>
-    <string name="restore_backup_desc">Importar uma cópia de segurança do Metrolist para Android ou computador e reiniciar</string>
+    <string name="restore_backup_desc">Importar uma cópia de segurança do MasGel Music para Android ou computador e reiniciar</string>
     <string name="spotify_login_waiting">A aguardar o início de sessão no Spotify…</string>
     <string name="no_episode_description">Não há nenhuma descrição disponível para esse episódio.</string>
     <string name="album_order_original">Ordem do álbum</string>
@@ -2183,7 +2183,7 @@
     <string name="discord_logout">Terminar sessão</string>
     <string name="credits">Créditos</string>
     <string name="done">Concluído</string>
-    <string name="create_backup_dialog_title">Criar cópia de segurança do Metrolist</string>
+    <string name="create_backup_dialog_title">Criar cópia de segurança do MasGel Music</string>
     <string name="menu_back">Voltar</string>
     <string name="spotify_session_read_failed">Não foi possível ler a sessão do Spotify.</string>
     <string name="unknown_artist">Artista desconhecido</string>
@@ -2417,7 +2417,7 @@
     <string name="automatic_backup_daily">Diariamente</string>
     <string name="automatic_backup_weekly">Semanalmente</string>
     <string name="automatic_backup_monthly">Mensalmente</string>
-    <string name="automatic_backup_location">As cópias de segurança ficam neste dispositivo. Os sistemas operativos móveis podem adiá-las. No computador, as cópias são feitas enquanto o Metrolist estiver aberto.</string>
+    <string name="automatic_backup_location">As cópias de segurança ficam neste dispositivo. Os sistemas operativos móveis podem adiá-las. No computador, as cópias são feitas enquanto o MasGel Music estiver aberto.</string>
     <string name="automatic_backup_restore">Restaurar uma cópia de segurança automática</string>
     <string name="automatic_backup_restore_empty">Não há cópias de segurança automáticas disponíveis.</string>
     <string name="automatic_backup_restore_desc">Escolhe uma cópia de segurança automática guardada para restaurar.</string>

@@ -402,8 +402,8 @@
     <string name="theme_color_rose">Рожевий</string>
     <string name="theme_color_red">Червоний</string>
     <string name="theme_color_gold">Золотий</string>
-    <string name="backup_unsupported_format">Ця версія Metrolist не підтримує формат цієї резервної копії.</string>
-    <string name="backup_unsupported_database">Ця версія Metrolist не підтримує версію бази даних у цій резервній копії.</string>
+    <string name="backup_unsupported_format">Ця версія MasGel Music не підтримує формат цієї резервної копії.</string>
+    <string name="backup_unsupported_database">Ця версія MasGel Music не підтримує версію бази даних у цій резервній копії.</string>
     <string name="backup_too_large">Резервна копія перевищує допустимий розмір або кількість записів.</string>
     <string name="backup_invalid_data">Не вдалося прочитати або перевірити резервну копію. Вона може бути пошкоджена або містити непідтримувані дані.</string>
     <string name="search_history_removal_failed">Не вдалося очистити історію пошуку облікового запису. Повторіть спробу за наявності з'єднання.</string>
@@ -416,7 +416,7 @@
     <string name="onboarding_migration_title">Ваша бібліотека з v13 тут</string>
     <string name="onboarding_migration_description">Ми знайшли окрему базу даних Metrolist. Перенесіть плейлисти, історію, уподобання та дані бібліотеки на місці. Якщо перенесення не вдасться, ви зможете відновити початкову базу даних.</string>
     <string name="onboarding_migration_complete_title">Ваш обліковий запис перенесено</string>
-    <string name="onboarding_migration_complete_description">Ваш обліковий запис, плейлисти, історія, уподобання та дані бібліотеки готові в цій версії Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Ваш обліковий запис, плейлисти, історія, уподобання та дані бібліотеки готові в цій версії MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Допоможіть покращити MasGel Music</string>
     <string name="onboarding_crash_reports_description">За бажанням надсилайте діагностичні дані через Sentry, щоб допомогти нам знаходити й виправляти проблеми. Ви можете будь-коли змінити це в Параметрах.</string>
     <string name="onboarding_notifications_title">Дозволити сповіщення</string>
@@ -436,7 +436,7 @@
     <string name="onboarding_settings_hint">Відкрийте Параметри в меню праворуч угорі, щоб налаштувати MasGel Music.</string>
     <string name="onboarding_no_saved_accounts">Пов'язаних облікових записів не знайдено.</string>
     <string name="onboarding_account_picture">Зображення профілю користувача %1$s</string>
-    <string name="onboarding_backup_picker_title">Відновити резервну копію Metrolist</string>
+    <string name="onboarding_backup_picker_title">Відновити резервну копію MasGel Music</string>
     <string name="onboarding_backup_picker_error">Не вдалося відкрити вибір резервної копії: %1$s</string>
     <string name="onboarding_backup_restore_failed">Не вдалося відновити: %1$s</string>
     <string name="new_badge">Нове</string>
@@ -767,7 +767,7 @@
     <string name="podcast">Подкаст</string>
     <string name="play_next_desc">Додати на початок черги</string>
     <string name="lyrics_provider_better_lyrics_description">TTML із синхронізацією за словами, розподілом партій між виконавцями, бек-вокалом і транслітерацією за наявності</string>
-    <string name="restoring_backup">Відновлення з резервної копії…\nMetrolist перезапуститься автоматично.</string>
+    <string name="restoring_backup">Відновлення з резервної копії…\nMasGel Music перезапуститься автоматично.</string>
     <string name="settings_library_grid_columns">Стовпці сітки бібліотеки</string>
     <string name="spotify_import_alert_title">Імпорт зі Spotify</string>
     <string name="remove">Вилучити</string>
@@ -878,7 +878,7 @@
     <string name="restore_hidden_item_title">Показувати знову?</string>
     <string name="updates_notifications">Сповіщення про оновлення</string>
     <string name="csv_first_row_header">Перший рядок містить заголовки</string>
-    <string name="backup_picker_title">Відновити резервну копію Metrolist</string>
+    <string name="backup_picker_title">Відновити резервну копію MasGel Music</string>
     <string name="cache_size_warning_message">Новий ліміт кешу менший за поточний обсяг даних (%1$s). Щоб не перевищити ліміт, застосунок може видалити деякі файли з «%2$s». Продовжити?</string>
     <string name="device_connect_device_type_desktop">Комп’ютер</string>
     <string name="scrobble_enable">Скроблінг</string>
@@ -1024,7 +1024,7 @@
     <string name="export_as_format">Експортувати як «%1$s»</string>
     <string name="statistics_share">Поділитися статистикою прослуховувань</string>
     <string name="recognition_no_match_message">Не вдалося розпізнати цю пісню.</string>
-    <string name="backup_restore_import_desc">Відновити дані з резервної копії Metrolist. Після успішного відновлення застосунок перезапуститься.</string>
+    <string name="backup_restore_import_desc">Відновити дані з резервної копії MasGel Music. Після успішного відновлення застосунок перезапуститься.</string>
     <string name="settings_localization">Мова й регіон</string>
     <string name="device_connect_unshareable_queue">Ця черга містить локальні файли, тому нею не можна поділитися.</string>
     <string name="settings_history_playlists_desc">Створення щотижневих і щомісячних плейлистів на основі історії прослуховувань. Вони оновлюються автоматично та з’являються у вашій бібліотеці.</string>
@@ -1198,7 +1198,7 @@
     <string name="statistics_date_range">%1$s – %2$s</string>
     <string name="import_default_imported_playlist_title">Імпортований плейлист</string>
     <string name="language_arabic">Арабська</string>
-    <string name="restore_in_progress">Відновлення з резервної копії…\nMetrolist перезапуститься автоматично.</string>
+    <string name="restore_in_progress">Відновлення з резервної копії…\nMasGel Music перезапуститься автоматично.</string>
     <string name="menu_select_all">Вибрати все</string>
     <string name="enable_landscape_scaling">Масштаб у горизонтальній орієнтації</string>
     <string name="listen_together_pending_suggestions">Пропозиції на розгляді</string>
@@ -2102,7 +2102,7 @@
     <string name="removed_from_library">Вилучено з бібліотеки</string>
     <string name="top_playlist_subtitle">На основі історії прослуховувань</string>
     <string name="listen_together_host_action">Стати ведучим</string>
-    <string name="restore_backup_desc">Імпортувати резервну копію Metrolist з Android або комп’ютера й перезапустити застосунок</string>
+    <string name="restore_backup_desc">Імпортувати резервну копію MasGel Music з Android або комп’ютера й перезапустити застосунок</string>
     <string name="spotify_login_waiting">Очікування входу в Spotify…</string>
     <string name="no_episode_description">Для цього випуску немає опису.</string>
     <string name="album_order_original">Порядок в альбомі</string>
@@ -2159,7 +2159,7 @@
     <string name="shortcuts_music_video">Музичне відео</string>
     <string name="duration">Тривалість</string>
     <string name="token_login_sensitive_warning_generic">НІКОМУ не передавайте токен.</string>
-    <string name="credits_license_desc">Metrolist поширюється за ліцензією GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music поширюється за ліцензією GPL-3.0</string>
     <string name="update_pending">Очікує оновлення</string>
     <string name="token_login_title">Токен для входу</string>
     <string name="metroeq_preset_rock">Рок</string>
@@ -2240,7 +2240,7 @@
     <string name="switch_youtube_channel">Змінити канал YouTube</string>
     <string name="android_auto_pinned_playlists_count">Закріплено: %1$d із %2$d</string>
     <string name="done">Готово</string>
-    <string name="create_backup_dialog_title">Створити резервну копію Metrolist</string>
+    <string name="create_backup_dialog_title">Створити резервну копію MasGel Music</string>
     <string name="menu_back">Назад</string>
     <string name="spotify_session_read_failed">Не вдалося прочитати дані сеансу Spotify.</string>
     <string name="unknown_artist">Невідомий виконавець</string>
@@ -2510,7 +2510,7 @@
     <string name="automatic_backup_daily">Щодня</string>
     <string name="automatic_backup_weekly">Щотижня</string>
     <string name="automatic_backup_monthly">Щомісяця</string>
-    <string name="automatic_backup_location">Резервні копії залишаються на цьому пристрої. Мобільні операційні системи можуть відкладати копіювання. На комп’ютері копії створюються, доки Metrolist відкрито.</string>
+    <string name="automatic_backup_location">Резервні копії залишаються на цьому пристрої. Мобільні операційні системи можуть відкладати копіювання. На комп’ютері копії створюються, доки MasGel Music відкрито.</string>
     <string name="automatic_backup_restore">Відновити з автоматичної резервної копії</string>
     <string name="automatic_backup_restore_empty">Немає автоматичних резервних копій.</string>
     <string name="automatic_backup_restore_desc">Виберіть збережену автоматичну резервну копію для відновлення.</string>

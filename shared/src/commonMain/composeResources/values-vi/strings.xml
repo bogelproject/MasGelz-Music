@@ -378,8 +378,8 @@
     <string name="theme_color_rose">Hồng</string>
     <string name="theme_color_red">Đỏ</string>
     <string name="theme_color_gold">Vàng kim</string>
-    <string name="backup_unsupported_format">Phiên bản Metrolist này không hỗ trợ định dạng bản sao lưu này.</string>
-    <string name="backup_unsupported_database">Phiên bản Metrolist này không hỗ trợ phiên bản cơ sở dữ liệu trong bản sao lưu này.</string>
+    <string name="backup_unsupported_format">Phiên bản MasGel Music này không hỗ trợ định dạng bản sao lưu này.</string>
+    <string name="backup_unsupported_database">Phiên bản MasGel Music này không hỗ trợ phiên bản cơ sở dữ liệu trong bản sao lưu này.</string>
     <string name="backup_too_large">Bản sao lưu vượt quá giới hạn kích thước hoặc số mục được hỗ trợ.</string>
     <string name="backup_invalid_data">Không thể đọc hoặc xác thực bản sao lưu. Bản sao lưu có thể bị hỏng hoặc chứa dữ liệu không được hỗ trợ.</string>
     <string name="search_history_removal_failed">Không thể xóa lịch sử tìm kiếm của tài khoản. Vui lòng thử lại khi có kết nối.</string>
@@ -392,7 +392,7 @@
     <string name="onboarding_migration_title">Thư viện v13 của bạn ở đây</string>
     <string name="onboarding_migration_description">Chúng tôi đã tìm thấy một cơ sở dữ liệu Metrolist độc lập. Di chuyển danh sách phát, lịch sử, lượt thích và dữ liệu thư viện ngay tại chỗ. Bạn có thể khôi phục cơ sở dữ liệu gốc nếu quá trình di chuyển thất bại.</string>
     <string name="onboarding_migration_complete_title">Tài khoản của bạn đã được di chuyển</string>
-    <string name="onboarding_migration_complete_description">Tài khoản, danh sách phát, lịch sử, lượt thích và dữ liệu thư viện của bạn đã sẵn sàng trong phiên bản Metrolist này.</string>
+    <string name="onboarding_migration_complete_description">Tài khoản, danh sách phát, lịch sử, lượt thích và dữ liệu thư viện của bạn đã sẵn sàng trong phiên bản MasGel Music này.</string>
     <string name="onboarding_crash_reports_title">Giúp cải thiện MasGel Music</string>
     <string name="onboarding_crash_reports_description">Tùy chọn chia sẻ dữ liệu chẩn đoán qua Sentry để giúp chúng tôi tìm và khắc phục sự cố. Bạn có thể thay đổi tùy chọn này bất cứ lúc nào trong Cài đặt.</string>
     <string name="onboarding_notifications_title">Cho phép thông báo</string>
@@ -412,7 +412,7 @@
     <string name="onboarding_settings_hint">Mở Cài đặt từ trình đơn ở góc trên bên phải để tùy chỉnh MasGel Music.</string>
     <string name="onboarding_no_saved_accounts">Không tìm thấy tài khoản đã liên kết.</string>
     <string name="onboarding_account_picture">Ảnh hồ sơ của %1$s</string>
-    <string name="onboarding_backup_picker_title">Khôi phục bản sao lưu Metrolist</string>
+    <string name="onboarding_backup_picker_title">Khôi phục bản sao lưu MasGel Music</string>
     <string name="onboarding_backup_picker_error">Không thể mở trình chọn bản sao lưu: %1$s</string>
     <string name="onboarding_backup_restore_failed">Khôi phục thất bại: %1$s</string>
     <string name="new_badge">Mới</string>
@@ -636,7 +636,7 @@
     <string name="open_github_profile">Mở trang GitHub</string>
     <string name="sponsor_developer">Tài trợ cho lập trình viên</string>
     <string name="credits_license_name">Giấy phép</string>
-    <string name="credits_license_desc">Metrolist được cấp phép theo Giấy phép Công cộng GNU phiên bản 3.0 (GPL-3.0)</string>
+    <string name="credits_license_desc">MasGel Music được cấp phép theo Giấy phép Công cộng GNU phiên bản 3.0 (GPL-3.0)</string>
     <string name="credits_collaborators_section">Cộng tác viên</string>
     <string name="credits_leads_section">Trưởng nhóm</string>
     <string name="credits_creator_section">Người tạo</string>
@@ -866,7 +866,7 @@
         <item quantity="other">Đã nhập %1$d bài hát</item>
     </plurals>
     <string name="backup_restore_export_desc">Xuất cài đặt, cơ sở dữ liệu thư viện, danh sách phát, lượt thích và lịch sử ra tệp zip</string>
-    <string name="backup_restore_import_desc">Khôi phục bản sao lưu Metrolist. Ứng dụng sẽ khởi động lại sau khi khôi phục thành công.</string>
+    <string name="backup_restore_import_desc">Khôi phục bản sao lưu MasGel Music. Ứng dụng sẽ khởi động lại sau khi khôi phục thành công.</string>
     <string name="backup_restore_busy">Đang xử lý…</string>
     <string name="foreign_import_title">Nhập từ ứng dụng khác</string>
     <string name="foreign_import_desc">Hợp nhất lượt thích, danh sách phát và lịch sử từ ArchiveTune, VIVI Music, InnerTune, OuterTune, ViMusic, RiMusic, Kreate, SimpMusic, Prism và các ứng dụng tương thích. Nhập lịch sử nghe từ BitChord và các bản sao lưu Replay JSON tương thích.</string>
@@ -875,7 +875,7 @@
     <string name="foreign_import_failed">Nhập thất bại: %1$s</string>
     <string name="backup_sensitive_title">Bản sao lưu nhạy cảm</string>
     <string name="backup_sensitive_message">Bản sao lưu chứa khóa API, thông tin xác thực tài khoản, cookie xác thực, mã thông báo phiên và các thông tin nhạy cảm khác. Bất kỳ ai có tệp này đều có thể truy cập tài khoản của bạn. Hãy lưu trữ an toàn và tuyệt đối không chia sẻ.</string>
-    <string name="restore_in_progress">Đang khôi phục bản sao lưu của bạn…\nMetrolist sẽ tự động khởi động lại.</string>
+    <string name="restore_in_progress">Đang khôi phục bản sao lưu của bạn…\nMasGel Music sẽ tự động khởi động lại.</string>
     <string name="scrobble_tap_to_disconnect">Chạm để ngắt kết nối</string>
     <string name="scrobble_enable">Ghi nhận lượt nghe</string>
     <string name="scrobble_now_playing">Cập nhật “Đang phát”</string>
@@ -1845,11 +1845,11 @@
     <string name="create_backup">Tạo bản sao lưu</string>
     <string name="create_backup_desc">Xuất tất cả cài đặt, tài khoản, thông tin xác thực và dữ liệu thư viện</string>
     <string name="restore_backup">Khôi phục bản sao lưu</string>
-    <string name="restore_backup_desc">Nhập bản sao lưu Metrolist trên Android hoặc máy tính và khởi động lại</string>
+    <string name="restore_backup_desc">Nhập bản sao lưu MasGel Music trên Android hoặc máy tính và khởi động lại</string>
     <string name="sensitive_backup">Bản sao lưu nhạy cảm</string>
     <string name="restore_backup_confirm">Khôi phục bản sao lưu?</string>
     <string name="restore">Khôi phục</string>
-    <string name="restoring_backup">Đang khôi phục bản sao lưu của bạn…\nMetrolist sẽ tự động khởi động lại.</string>
+    <string name="restoring_backup">Đang khôi phục bản sao lưu của bạn…\nMasGel Music sẽ tự động khởi động lại.</string>
     <string name="hidden_items_count">Mục đã ẩn (%1$d)</string>
     <string name="hidden_library_items">Mục thư viện đã ẩn</string>
     <string name="delete_playlist_confirm">Xóa danh sách phát?</string>
@@ -1956,8 +1956,8 @@
         <item quantity="other">%1$d bài hát</item>
     </plurals>
     <string name="app_data">Dữ liệu ứng dụng</string>
-    <string name="backup_picker_title">Khôi phục bản sao lưu Metrolist</string>
-    <string name="create_backup_dialog_title">Tạo bản sao lưu Metrolist</string>
+    <string name="backup_picker_title">Khôi phục bản sao lưu MasGel Music</string>
+    <string name="create_backup_dialog_title">Tạo bản sao lưu MasGel Music</string>
     <string name="backup_created">Đã tạo bản sao lưu</string>
     <string name="backup_failed">Sao lưu thất bại: %1$s</string>
     <string name="could_not_open_file_picker">Không thể mở bộ chọn tệp: %1$s</string>
@@ -2542,7 +2542,7 @@
     <string name="automatic_backup_daily">Hàng ngày</string>
     <string name="automatic_backup_weekly">Hàng tuần</string>
     <string name="automatic_backup_monthly">Hàng tháng</string>
-    <string name="automatic_backup_location">Các bản sao lưu được lưu trên thiết bị này. Hệ điều hành di động có thể trì hoãn quá trình sao lưu. Trên máy tính, bản sao lưu sẽ chạy khi Metrolist đang mở.</string>
+    <string name="automatic_backup_location">Các bản sao lưu được lưu trên thiết bị này. Hệ điều hành di động có thể trì hoãn quá trình sao lưu. Trên máy tính, bản sao lưu sẽ chạy khi MasGel Music đang mở.</string>
     <string name="automatic_backup_restore">Khôi phục bản sao lưu tự động</string>
     <string name="automatic_backup_restore_empty">Không có bản sao lưu tự động nào khả dụng.</string>
     <string name="automatic_backup_restore_desc">Chọn một bản sao lưu tự động đã lưu để khôi phục.</string>

@@ -224,7 +224,7 @@
     <string name="open_github_profile">打开 GitHub 个人资料</string>
     <string name="sponsor_developer">赞助开发者</string>
     <string name="credits_license_name">许可</string>
-    <string name="credits_license_desc">Metrolist 采用 GPL-3.0 许可</string>
+    <string name="credits_license_desc">MasGel Music 采用 GPL-3.0 许可</string>
     <string name="devmode_already_active" translatable="true">开发者模式已经激活</string>
     <string name="discord_listen_to_metrolist">收听 MasGel Music</string>
     <string name="discord_login_description">连接您的 Discord 账号</string>
@@ -637,8 +637,8 @@
     <string name="theme_color_rose">玫瑰色</string>
     <string name="theme_color_red">红色</string>
     <string name="theme_color_gold">金色</string>
-    <string name="backup_unsupported_format">此版本的 Metrolist 不支持此备份格式。</string>
-    <string name="backup_unsupported_database">此版本的 Metrolist 不支持此备份中的数据库版本。</string>
+    <string name="backup_unsupported_format">此版本的 MasGel Music 不支持此备份格式。</string>
+    <string name="backup_unsupported_database">此版本的 MasGel Music 不支持此备份中的数据库版本。</string>
     <string name="backup_too_large">备份超出了支持的大小或条目数量限制。</string>
     <string name="backup_invalid_data">无法读取或验证备份。备份可能已损坏或包含不支持的数据。</string>
     <string name="search_history_removal_failed">无法清除账号的搜索历史记录。请联网后重试。</string>
@@ -651,7 +651,7 @@
     <string name="onboarding_migration_title">已找到您的 v13 媒体库</string>
     <string name="onboarding_migration_description">我们找到了独立版 Metrolist 的数据库。您可以就地迁移播放列表、历史记录、喜欢的内容和媒体库数据。如果迁移失败，您可以恢复原始数据库。</string>
     <string name="onboarding_migration_complete_title">您的账号已迁移</string>
-    <string name="onboarding_migration_complete_description">您的账号、播放列表、历史记录、喜欢的内容和媒体库数据已在此版本的 Metrolist 中准备就绪。</string>
+    <string name="onboarding_migration_complete_description">您的账号、播放列表、历史记录、喜欢的内容和媒体库数据已在此版本的 MasGel Music 中准备就绪。</string>
     <string name="onboarding_crash_reports_title">帮助改进 MasGel Music</string>
     <string name="onboarding_crash_reports_description">您可以选择通过 Sentry 分享诊断信息，帮助我们发现并修复问题。您随时都可以在设置中更改此选项。</string>
     <string name="onboarding_notifications_title">允许通知</string>
@@ -671,7 +671,7 @@
     <string name="onboarding_settings_hint">从右上角菜单打开设置，即可自定义 MasGel Music。</string>
     <string name="onboarding_no_saved_accounts">未找到已关联的账号。</string>
     <string name="onboarding_account_picture">%1$s 的头像</string>
-    <string name="onboarding_backup_picker_title">恢复 Metrolist 备份</string>
+    <string name="onboarding_backup_picker_title">恢复 MasGel Music 备份</string>
     <string name="onboarding_backup_picker_error">无法打开备份选择器：%1$s</string>
     <string name="onboarding_backup_restore_failed">恢复失败：%1$s</string>
     <string name="new_badge">新</string>
@@ -908,7 +908,7 @@
     <string name="automatic_backup_daily">每日</string>
     <string name="automatic_backup_weekly">每周</string>
     <string name="automatic_backup_monthly">每月</string>
-    <string name="automatic_backup_location">备份保留在此设备上。移动操作系统可能会推迟备份。桌面备份会在 Metrolist 打开时运行。</string>
+    <string name="automatic_backup_location">备份保留在此设备上。移动操作系统可能会推迟备份。桌面备份会在 MasGel Music 打开时运行。</string>
     <string name="automatic_backup_restore">恢复自动备份</string>
     <string name="automatic_backup_restore_empty">没有可用的自动备份。</string>
     <string name="automatic_backup_restore_desc">选择一个已保存的自动备份进行恢复。</string>
@@ -1275,12 +1275,12 @@
     <string name="scrobble_now_playing">正在播放更新</string>
     <string name="scrobble_connecting">正在连接…</string>
     <string name="lastfm_connect_account">连接您的 Last.fm 账号</string>
-    <string name="backup_restore_import_desc">恢复 Metrolist 备份。恢复成功后，应用将自动重启。</string>
+    <string name="backup_restore_import_desc">恢复 MasGel Music 备份。恢复成功后，应用将自动重启。</string>
     <string name="scrobble_min_duration_description">可进行记录的最短曲目时长（以秒为单位）</string>
     <string name="lastfm_enable_description">将已播放的曲目记录同步到您的 Last.fm 账号</string>
     <string name="scrobble_delay">记录延迟</string>
     <string name="foreign_import_success">已导入 %1$d 首歌曲、%2$d 首点赞的歌曲、%3$d 个播放列表和 %4$d 次播放</string>
-    <string name="restore_in_progress">正在恢复您的备份…\nMetrolist 将自动重启。</string>
+    <string name="restore_in_progress">正在恢复您的备份…\nMasGel Music 将自动重启。</string>
     <string name="listenbrainz_connect_title">连接 ListenBrainz</string>
     <string name="scrobble_delay_description">开始记录前需等待的歌曲时长百分比</string>
     <string name="block_ai_slop_artists_desc">通过 YouTube Music 检查当前显示的歌曲，隐藏标记为 AI 生成的歌曲。同时隐藏 Override92/AiSList 上的艺人。该列表采用 CC BY-NC 4.0 许可，每天更新，可离线使用。</string>
@@ -1458,7 +1458,7 @@
     <string name="settings_crop_album_art_description">裁剪专辑封面以适应播放器界面</string>
     <string name="menu_share">分享</string>
     <string name="menu_go_to_current_song">转到当前歌曲</string>
-    <string name="restore_backup_desc">导入 Android 或桌面版 Metrolist 备份并重启</string>
+    <string name="restore_backup_desc">导入 Android 或桌面版 MasGel Music 备份并重启</string>
     <string name="menu_seek_forward">快进</string>
     <string name="menu_keyboard_shortcuts">键盘快捷键</string>
     <string name="hide_lyrics">隐藏歌词</string>
@@ -1491,14 +1491,14 @@
     <string name="search_ellipsis">搜索…</string>
     <string name="hidden_items_count">隐藏的项目（%1$d）</string>
     <string name="follow_agent_positioning_hints">按演唱者的位置提示排列歌词</string>
-    <string name="restoring_backup">正在恢复您的备份…\nMetrolist 将自动重启。</string>
+    <string name="restoring_backup">正在恢复您的备份…\nMasGel Music 将自动重启。</string>
     <string name="song_count_with_hidden">%1$s，%2$s</string>
     <string name="downloading_percent">正在下载… %1$d%2$s</string>
     <string name="shortcut_reload_app">重新加载应用程序</string>
     <string name="shortcut_toggle_fullscreen_video">切换全屏视频</string>
     <string name="shortcut_volume_up_down">音量增大 / 减小 10%</string>
     <string name="shortcut_jump_percent" formatted="false">跳转到 0% – 90%</string>
-    <string name="backup_picker_title">恢复 Metrolist 备份</string>
+    <string name="backup_picker_title">恢复 MasGel Music 备份</string>
     <string name="detail_in_library">在库中</string>
     <string name="backup_failed">备份失败：%1$s</string>
     <string name="switch_to_audio">切换到音频</string>
@@ -1579,7 +1579,7 @@
     <string name="tray_previous_track">上一首</string>
     <string name="sensitive_backup">敏感备份</string>
     <string name="hide_queue">隐藏队列</string>
-    <string name="create_backup_dialog_title">创建 Metrolist 备份</string>
+    <string name="create_backup_dialog_title">创建 MasGel Music 备份</string>
     <string name="switch_to_video">切换到视频</string>
     <string name="go_forward">前进</string>
     <string name="update_available_title">更新可用</string>

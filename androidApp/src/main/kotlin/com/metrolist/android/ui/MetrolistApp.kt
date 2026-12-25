@@ -2,6 +2,7 @@
 
 package com.metrolist.android.ui
 
+import com.metrolist.shared.generated.resources.app_name
 import android.app.SearchManager
 import android.content.Context
 import android.content.Intent
@@ -671,7 +672,7 @@ fun MetrolistApp(
             }
         }
 
-        SupportPrompt()
+        // No upstream promotional donation prompt in the MasGel Android distribution.
 
         PopupContent(updatePrompt) { release ->
             AlertDialog(
@@ -1499,7 +1500,7 @@ fun MetrolistApp(
                                                         title =
                                                             when (displayedTopBarRoute) {
                                                                 Screen.Home -> {
-                                                                    stringResource(Res.string.home)
+                                                                    stringResource(Res.string.app_name)
                                                                 }
 
                                                                 Screen.Library -> {

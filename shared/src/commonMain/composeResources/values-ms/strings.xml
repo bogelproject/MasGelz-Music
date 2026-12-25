@@ -238,7 +238,7 @@
     <string name="open_github_profile">Buka profil GitHub</string>
     <string name="sponsor_developer">Taja pembangun</string>
     <string name="credits_license_name">Lesen</string>
-    <string name="credits_license_desc">Metrolist dilesenkan di bawah GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music dilesenkan di bawah GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Mod pembangun sudah aktif</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Dengar MasGel Music</string>
@@ -430,11 +430,11 @@
     <string name="local_playlist">Setempat</string>
     <string name="or_choose_existing_playlist">Atau pilih senarai main sedia ada</string>
     <string name="backup_restore_export_desc">Eksport tetapan, pangkalan data pustaka, senarai main, tanda suka dan sejarah ke fail zip</string>
-    <string name="backup_restore_import_desc">Pulihkan sandaran Metrolist. Aplikasi akan dimulakan semula selepas pemulihan yang berjaya.</string>
+    <string name="backup_restore_import_desc">Pulihkan sandaran MasGel Music. Aplikasi akan dimulakan semula selepas pemulihan yang berjaya.</string>
     <string name="backup_restore_busy">Sedang diproses…</string>
     <string name="backup_sensitive_title">Sandaran mengandungi data sensitif</string>
     <string name="backup_sensitive_message">Sandaran mengandungi kunci API, bukti kelayakan akaun, kuki pengesahan, token sesi dan maklumat sensitif anda yang lain. Sesiapa yang memiliki fail ini boleh mengakses akaun anda. Simpan fail ini dengan selamat. Jangan sekali-kali berkongsi fail ini.</string>
-    <string name="restore_in_progress">Memulihkan sandaran anda…\nMetrolist akan dimulakan semula secara automatik.</string>
+    <string name="restore_in_progress">Memulihkan sandaran anda…\nMasGel Music akan dimulakan semula secara automatik.</string>
     <string name="scrobble_tap_to_disconnect">Ketik untuk memutuskan sambungan</string>
     <string name="scrobble_enable">Aktifkan scrobbling</string>
     <string name="scrobble_now_playing">Kemas kini status Sedang dimainkan</string>
@@ -1053,8 +1053,8 @@
     <string name="theme_color_rose">Merah jambu</string>
     <string name="theme_color_red">Merah</string>
     <string name="theme_color_gold">Emas</string>
-    <string name="backup_unsupported_format">Format sandaran ini tidak disokong oleh versi Metrolist ini.</string>
-    <string name="backup_unsupported_database">Versi pangkalan data dalam sandaran ini tidak disokong oleh versi Metrolist ini.</string>
+    <string name="backup_unsupported_format">Format sandaran ini tidak disokong oleh versi MasGel Music ini.</string>
+    <string name="backup_unsupported_database">Versi pangkalan data dalam sandaran ini tidak disokong oleh versi MasGel Music ini.</string>
     <string name="backup_too_large">Sandaran melebihi had saiz atau bilangan entri yang disokong.</string>
     <string name="backup_invalid_data">Sandaran tidak dapat dibaca atau disahkan. Sandaran mungkin rosak atau mengandungi data yang tidak disokong.</string>
     <string name="search_history_removal_failed">Tidak dapat memadam sejarah carian akaun. Sila cuba lagi apabila disambungkan.</string>
@@ -1067,7 +1067,7 @@
     <string name="onboarding_migration_title">Pustaka v13 anda ada di sini</string>
     <string name="onboarding_migration_description">Kami menemui pangkalan data Metrolist kendiri. Pindahkan senarai main, sejarah, tanda suka dan data pustaka di tempat yang sama. Anda boleh memulihkan pangkalan data asal jika pemindahan gagal.</string>
     <string name="onboarding_migration_complete_title">Akaun anda telah dipindahkan</string>
-    <string name="onboarding_migration_complete_description">Akaun, senarai main, sejarah, tanda suka dan data pustaka anda sudah tersedia dalam versi Metrolist ini.</string>
+    <string name="onboarding_migration_complete_description">Akaun, senarai main, sejarah, tanda suka dan data pustaka anda sudah tersedia dalam versi MasGel Music ini.</string>
     <string name="onboarding_crash_reports_title">Bantu menambah baik MasGel Music</string>
     <string name="onboarding_crash_reports_description">Kongsi diagnostik secara pilihan melalui Sentry untuk membantu kami mencari dan membaiki masalah. Anda boleh mengubahnya pada bila-bila masa dalam Tetapan.</string>
     <string name="onboarding_notifications_title">Benarkan pemberitahuan</string>
@@ -1087,7 +1087,7 @@
     <string name="onboarding_settings_hint">Buka Tetapan daripada menu di bahagian atas sebelah kanan untuk menyesuaikan MasGel Music.</string>
     <string name="onboarding_no_saved_accounts">Tiada akaun terpaut ditemui.</string>
     <string name="onboarding_account_picture">Gambar profil %1$s</string>
-    <string name="onboarding_backup_picker_title">Pulihkan sandaran Metrolist</string>
+    <string name="onboarding_backup_picker_title">Pulihkan sandaran MasGel Music</string>
     <string name="onboarding_backup_picker_error">Tidak dapat membuka pemilih sandaran: %1$s</string>
     <string name="onboarding_backup_restore_failed">Pemulihan gagal: %1$s</string>
     <string name="new_badge">Baharu</string>
@@ -1370,7 +1370,7 @@
     <string name="follow_agent_positioning_hints">Ikut panduan kedudukan ejen</string>
     <string name="menu_download">Muat turun</string>
     <string name="play_next_desc">Tambah ke awal giliran anda</string>
-    <string name="restoring_backup">Memulihkan sandaran anda…\nMetrolist akan dimulakan semula secara automatik.</string>
+    <string name="restoring_backup">Memulihkan sandaran anda…\nMasGel Music akan dimulakan semula secara automatik.</string>
     <string name="settings_library_grid_columns">Lajur grid pustaka</string>
     <string name="spotify_import_alert_title">Import Spotify</string>
     <string name="ai_provider">Penyedia</string>
@@ -1449,7 +1449,7 @@
     <string name="listen_together_guest_choice_title">Dengar Bersama</string>
     <string name="restore_hidden_item_title">Papar semula?</string>
     <string name="csv_first_row_header">Baris pertama ialah pengepala</string>
-    <string name="backup_picker_title">Pulihkan sandaran Metrolist</string>
+    <string name="backup_picker_title">Pulihkan sandaran MasGel Music</string>
     <string name="cache_size_warning_message">Had cache baharu lebih kecil daripada penggunaan semasa (%1$s). Aplikasi mungkin mengalih keluar beberapa fail daripada %2$s untuk mematuhi had baharu. Teruskan?</string>
     <plurals name="removed_songs_from_playlist">
         <item quantity="other">%1$d lagu dikeluarkan daripada senarai main</item>
@@ -2312,7 +2312,7 @@
     <string name="settings_more_options">Lagi tetapan</string>
     <string name="top_playlist_subtitle">Berdasarkan sejarah main balik anda</string>
     <string name="listen_together_host_action">Hos</string>
-    <string name="restore_backup_desc">Import sandaran Metrolist Android atau desktop dan mulakan semula aplikasi</string>
+    <string name="restore_backup_desc">Import sandaran MasGel Music Android atau desktop dan mulakan semula aplikasi</string>
     <string name="spotify_login_waiting">Menunggu log masuk Spotify…</string>
     <string name="no_episode_description">Tiada perihalan tersedia untuk episod ini.</string>
     <string name="album_order_original">Susunan album</string>
@@ -2409,7 +2409,7 @@
     <string name="ai_translation_failed_privacy">Tetapan privasi menyekat terjemahan AI</string>
     <string name="discord_logout">Log keluar</string>
     <string name="credits">Penghargaan</string>
-    <string name="create_backup_dialog_title">Cipta sandaran Metrolist</string>
+    <string name="create_backup_dialog_title">Cipta sandaran MasGel Music</string>
     <string name="menu_back">Kembali</string>
     <string name="spotify_session_read_failed">Tidak dapat membaca sesi Spotify.</string>
     <string name="settings_artist_icon_source">Sumber ikon artis</string>
@@ -2550,7 +2550,7 @@
     <string name="automatic_backup_daily">Harian</string>
     <string name="automatic_backup_weekly">Mingguan</string>
     <string name="automatic_backup_monthly">Bulanan</string>
-    <string name="automatic_backup_location">Sandaran kekal pada peranti ini. Sistem pengendalian mudah alih mungkin menangguhkan sandaran. Pada desktop, sandaran dibuat semasa Metrolist dibuka.</string>
+    <string name="automatic_backup_location">Sandaran kekal pada peranti ini. Sistem pengendalian mudah alih mungkin menangguhkan sandaran. Pada desktop, sandaran dibuat semasa MasGel Music dibuka.</string>
     <string name="automatic_backup_restore">Pulihkan sandaran automatik</string>
     <string name="automatic_backup_restore_empty">Tiada sandaran automatik tersedia.</string>
     <string name="automatic_backup_restore_desc">Pilih sandaran automatik yang disimpan untuk dipulihkan.</string>

@@ -242,7 +242,7 @@
     <string name="open_website">Buksan ang website</string>
     <string name="open_github_profile">Buksan ang GitHub profile</string>
     <string name="credits_license_name">Lisensya</string>
-    <string name="credits_license_desc">Lisensyado ang Metrolist sa ilalim ng GPL-3.0</string>
+    <string name="credits_license_desc">Lisensyado ang MasGel Music sa ilalim ng GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Aktibo na ang developer mode</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Makinig sa MasGel Music</string>
@@ -440,7 +440,7 @@
         <item quantity="other">Na-import ang %1$d na track</item>
     </plurals>
     <string name="backup_restore_export_desc">I-export ang settings, library database, playlist, likes, at history bilang zip file</string>
-    <string name="backup_restore_import_desc">Ibalik ang backup ng Metrolist. Magre-restart ang app kapag matagumpay na naibalik ang backup.</string>
+    <string name="backup_restore_import_desc">Ibalik ang backup ng MasGel Music. Magre-restart ang app kapag matagumpay na naibalik ang backup.</string>
     <string name="backup_restore_busy">Pinoproseso…</string>
     <string name="backup_sensitive_title">Sensitibong backup</string>
     <string name="backup_sensitive_message">Ang backup ay naglalaman ng iyong API keys, account credentials, authentication cookies, session tokens, at iba pang sensitibong impormasyon. Maaaring ma-access ng sinumang may file na ito ang iyong mga account. Itago ito nang ligtas at huwag na huwag itong ibahagi.</string>
@@ -1164,7 +1164,7 @@
     <string name="onboarding_migration_title">Narito na ang iyong v13 library</string>
     <string name="onboarding_migration_description">Nakakita kami ng hiwalay na database ng Metrolist. Ilipat ang mga playlist, history, like, at data ng library sa bagong format sa kasalukuyang lokasyon. Maaari mong mabawi ang orihinal na database kung hindi magtagumpay ang paglipat.</string>
     <string name="onboarding_migration_complete_title">Nailipat na ang iyong account</string>
-    <string name="onboarding_migration_complete_description">Handa na ang iyong account, mga playlist, history, mga like, at data ng library sa bersyong ito ng Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Handa na ang iyong account, mga playlist, history, mga like, at data ng library sa bersyong ito ng MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Tumulong na mapabuti ang MasGel Music</string>
     <string name="onboarding_crash_reports_description">Magbahagi ng mga opsyonal na diagnostic sa pamamagitan ng Sentry para matulungan kaming mas mabilis na mahanap at maayos ang mga problema. Maaari mo itong baguhin anumang oras sa Mga Setting.</string>
     <string name="lyrics_animation_style">Estilo ng animation ng bawat salita</string>
@@ -1386,11 +1386,11 @@
     <string name="create_backup">Gumawa ng backup</string>
     <string name="create_backup_desc">I-export ang lahat ng settings, accounts, credentials, at datos ng library</string>
     <string name="restore_backup">Ibalik ang backup</string>
-    <string name="restore_backup_desc">I-import ang Android o desktop Metrolist backup at i-restart</string>
+    <string name="restore_backup_desc">I-import ang Android o desktop MasGel Music backup at i-restart</string>
     <string name="sensitive_backup">Sensitibong backup</string>
     <string name="restore_backup_confirm">Ibalik ang backup?</string>
     <string name="restore">Ibalik</string>
-    <string name="restoring_backup">Nire-restore ang iyong backup…\nAwtomatikong magre-restart ang Metrolist.</string>
+    <string name="restoring_backup">Nire-restore ang iyong backup…\nAwtomatikong magre-restart ang MasGel Music.</string>
     <string name="hidden_items_count">Mga nakatago (%1$d)</string>
     <string name="hidden_library_items">Mga nakatagong library item</string>
     <string name="delete_playlist_confirm">Burahin ang playlist?</string>
@@ -1398,7 +1398,7 @@
     <string name="privacy_policy">Basahin ang aming patakaran sa privacy</string>
     <string name="log_in">Mag-log in</string>
     <string name="restore_from_backup">Ibalik mula sa backup</string>
-    <string name="onboarding_backup_picker_title">I-restore ang Metrolist backup</string>
+    <string name="onboarding_backup_picker_title">I-restore ang MasGel Music backup</string>
     <string name="onboarding_backup_picker_error">Hindi mabuksan ang backup picker: %1$s</string>
     <string name="onboarding_backup_restore_failed">Hindi matagumpay ang pag-restore: %1$s</string>
     <string name="edit_sidebar">I-edit ang sidebar</string>
@@ -1493,8 +1493,8 @@
         <item quantity="other">%1$d na kanta</item>
     </plurals>
     <string name="app_data">Data ng app</string>
-    <string name="backup_picker_title">I-restore ang Metrolist backup</string>
-    <string name="create_backup_dialog_title">Gumawa ng backup ng Metrolist</string>
+    <string name="backup_picker_title">I-restore ang MasGel Music backup</string>
+    <string name="create_backup_dialog_title">Gumawa ng backup ng MasGel Music</string>
     <string name="backup_created">Nagawa na ang backup</string>
     <string name="backup_failed">Nabigo ang pag-backup: %1$s</string>
     <string name="could_not_open_file_picker">Hindi mabuksan ang tagapili ng file: %1$s</string>
@@ -1874,8 +1874,8 @@
     <string name="theme_color_rose">Rosas</string>
     <string name="theme_color_red">Pula</string>
     <string name="theme_color_gold">Ginto</string>
-    <string name="backup_unsupported_format">Hindi sinusuportahan ng bersyong ito ng Metrolist ang format ng backup na ito.</string>
-    <string name="backup_unsupported_database">Hindi sinusuportahan ng bersyong ito ng Metrolist ang bersyon ng database sa backup na ito.</string>
+    <string name="backup_unsupported_format">Hindi sinusuportahan ng bersyong ito ng MasGel Music ang format ng backup na ito.</string>
+    <string name="backup_unsupported_database">Hindi sinusuportahan ng bersyong ito ng MasGel Music ang bersyon ng database sa backup na ito.</string>
     <string name="backup_too_large">Lumampas ang backup sa sinusuportahang laki o bilang ng mga entry.</string>
     <string name="backup_invalid_data">Hindi mabasa o mapatunayan ang backup. Maaaring sira ito o may data na hindi sinusuportahan.</string>
     <string name="search_history_removal_failed">Hindi mabura ang kasaysayan ng paghahanap ng account. Pakisubukan muli kapag nakakonekta.</string>
@@ -2584,7 +2584,7 @@
     <string name="automatic_backup_daily">Araw-araw</string>
     <string name="automatic_backup_weekly">Linggo-linggo</string>
     <string name="automatic_backup_monthly">Buwan-buwan</string>
-    <string name="automatic_backup_location">Mananatili sa device na ito ang mga backup. Maaaring ipagpaliban ng operating system ng mobile device ang pag-backup. Sa desktop, ginagawa ang mga backup habang bukas ang Metrolist.</string>
+    <string name="automatic_backup_location">Mananatili sa device na ito ang mga backup. Maaaring ipagpaliban ng operating system ng mobile device ang pag-backup. Sa desktop, ginagawa ang mga backup habang bukas ang MasGel Music.</string>
     <string name="automatic_backup_restore">Magbalik ng awtomatikong backup</string>
     <string name="automatic_backup_restore_empty">Walang available na awtomatikong backup.</string>
     <string name="automatic_backup_restore_desc">Pumili ng naka-save na awtomatikong backup na ibabalik.</string>

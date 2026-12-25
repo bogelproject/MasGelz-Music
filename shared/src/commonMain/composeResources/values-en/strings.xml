@@ -217,8 +217,8 @@
     <string name="theme_color_rose">Rose</string>
     <string name="theme_color_red">Red</string>
     <string name="theme_color_gold">Gold</string>
-    <string name="backup_unsupported_format">This backup format is not supported by this version of Metrolist.</string>
-    <string name="backup_unsupported_database">The database version in this backup is not supported by this version of Metrolist.</string>
+    <string name="backup_unsupported_format">This backup format is not supported by this version of MasGel Music.</string>
+    <string name="backup_unsupported_database">The database version in this backup is not supported by this version of MasGel Music.</string>
     <string name="backup_too_large">The backup exceeds a supported size or entry limit.</string>
     <string name="backup_invalid_data">The backup could not be read or validated. It may be damaged or contain unsupported data.</string>
     <string name="search_history_removal_failed">Could not clear account search history. Please try again when connected.</string>
@@ -231,7 +231,7 @@
     <string name="onboarding_migration_title">Your v13 library is here</string>
     <string name="onboarding_migration_description">We found a standalone Metrolist database. Migrate playlists, history, likes, and library data in place. You can recover the original database if migration fails.</string>
     <string name="onboarding_migration_complete_title">Your account was migrated</string>
-    <string name="onboarding_migration_complete_description">Your account, playlists, history, likes, and library data are ready in this version of Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Your account, playlists, history, likes, and library data are ready in this version of MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Help improve MasGel Music</string>
     <string name="onboarding_crash_reports_description">Share optional diagnostics through Sentry to help us find and fix problems. You can change this anytime in Settings.</string>
     <string name="onboarding_notifications_title">Allow notifications</string>
@@ -251,7 +251,7 @@
     <string name="onboarding_settings_hint">Open Settings from the menu in the top right to customize MasGel Music.</string>
     <string name="onboarding_no_saved_accounts">No linked accounts were found.</string>
     <string name="onboarding_account_picture">%1$s profile picture</string>
-    <string name="onboarding_backup_picker_title">Restore Metrolist backup</string>
+    <string name="onboarding_backup_picker_title">Restore MasGel Music backup</string>
     <string name="onboarding_backup_picker_error">Could not open the backup picker: %1$s</string>
     <string name="onboarding_backup_restore_failed">Restore failed: %1$s</string>
     <string name="new_badge">New</string>

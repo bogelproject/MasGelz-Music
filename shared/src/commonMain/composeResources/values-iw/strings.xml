@@ -394,8 +394,8 @@
     <string name="theme_color_rose">ורוד</string>
     <string name="theme_color_red">אדום</string>
     <string name="theme_color_gold">זהב</string>
-    <string name="backup_unsupported_format">פורמט הגיבוי הזה אינו נתמך בגרסה הזו של Metrolist.</string>
-    <string name="backup_unsupported_database">גרסת מסד הנתונים בגיבוי הזה אינה נתמכת בגרסה הזו של Metrolist.</string>
+    <string name="backup_unsupported_format">פורמט הגיבוי הזה אינו נתמך בגרסה הזו של MasGel Music.</string>
+    <string name="backup_unsupported_database">גרסת מסד הנתונים בגיבוי הזה אינה נתמכת בגרסה הזו של MasGel Music.</string>
     <string name="backup_too_large">הגיבוי חורג ממגבלת הגודל או מספר הרשומות הנתמכת.</string>
     <string name="backup_invalid_data">לא ניתן לקרוא או לאמת את הגיבוי. ייתכן שהוא פגום או מכיל נתונים שאינם נתמכים.</string>
     <string name="search_history_removal_failed">לא ניתן למחוק את היסטוריית החיפוש של החשבון. נסה שוב לאחר התחברות לאינטרנט.</string>
@@ -408,7 +408,7 @@
     <string name="onboarding_migration_title">הספרייה שלך מגרסה 13 כאן</string>
     <string name="onboarding_migration_description">מצאנו מסד נתונים עצמאי של Metrolist. אפשר להעביר את הפלייליסטים, ההיסטוריה, הלייקים ונתוני הספרייה במקום. ניתן לשחזר את מסד הנתונים המקורי אם ההעברה תיכשל.</string>
     <string name="onboarding_migration_complete_title">החשבון שלך הועבר</string>
-    <string name="onboarding_migration_complete_description">החשבון, הפלייליסטים, ההיסטוריה, הלייקים ונתוני הספרייה שלך מוכנים לשימוש בגרסה הזו של Metrolist.</string>
+    <string name="onboarding_migration_complete_description">החשבון, הפלייליסטים, ההיסטוריה, הלייקים ונתוני הספרייה שלך מוכנים לשימוש בגרסה הזו של MasGel Music.</string>
     <string name="onboarding_crash_reports_title">עזרו לשפר את MasGel Music</string>
     <string name="onboarding_crash_reports_description">אפשר לשתף נתוני אבחון דרך Sentry כדי לעזור לנו למצוא ולתקן בעיות. ניתן לשנות זאת בכל עת בהגדרות.</string>
     <string name="onboarding_notifications_title">אישור התראות</string>
@@ -428,7 +428,7 @@
     <string name="onboarding_settings_hint">כדי להתאים את MasGel Music, יש לפתוח את ההגדרות מהתפריט בפינה הימנית העליונה.</string>
     <string name="onboarding_no_saved_accounts">לא נמצאו חשבונות מקושרים.</string>
     <string name="onboarding_account_picture">תמונת הפרופיל של %1$s</string>
-    <string name="onboarding_backup_picker_title">שחזור גיבוי של Metrolist</string>
+    <string name="onboarding_backup_picker_title">שחזור גיבוי של MasGel Music</string>
     <string name="onboarding_backup_picker_error">לא ניתן לפתוח את בורר הגיבוי: %1$s</string>
     <string name="onboarding_backup_restore_failed">השחזור נכשל: %1$s</string>
     <string name="new_badge">חדש</string>
@@ -722,7 +722,7 @@
     <string name="podcast">פודקאסט</string>
     <string name="play_next_desc">הוסף לראש התור שלך</string>
     <string name="lyrics_provider_better_lyrics_description">TTML מסונכרן לפי מילה עם חלוקת תפקידים בין זמרים, קולות רקע ותעתיקים כשזמינים</string>
-    <string name="restoring_backup">משחזר את הגיבוי שלך…\nMetrolist תופעל מחדש באופן אוטומטי.</string>
+    <string name="restoring_backup">משחזר את הגיבוי שלך…\nMasGel Music תופעל מחדש באופן אוטומטי.</string>
     <string name="settings_library_grid_columns">עמודות ברשת הספרייה</string>
     <string name="spotify_import_alert_title">ייבוא מ־Spotify</string>
     <string name="remove">הסר</string>
@@ -831,7 +831,7 @@
     <string name="restore_hidden_item_title">להציג שוב?</string>
     <string name="updates_notifications">התראות על עדכונים</string>
     <string name="csv_first_row_header">השורה הראשונה היא שורת כותרות</string>
-    <string name="backup_picker_title">שחזור גיבוי של Metrolist</string>
+    <string name="backup_picker_title">שחזור גיבוי של MasGel Music</string>
     <string name="cache_size_warning_message">מגבלת המטמון החדשה נמוכה מהשימוש הנוכחי (%1$s). האפליקציה עשויה להסיר קבצים מ־%2$s כדי לעמוד במגבלה החדשה. להמשיך?</string>
     <string name="device_connect_device_type_desktop">מחשב</string>
     <string name="scrobble_enable">דיווח על השמעות</string>
@@ -981,7 +981,7 @@
     <string name="export_as_format">ייצוא בתור “%1$s”</string>
     <string name="statistics_share">שיתוף נתוני ההאזנה</string>
     <string name="recognition_no_match_message">לא הצלחנו לזהות את השיר הזה.</string>
-    <string name="backup_restore_import_desc">שחזור גיבוי של Metrolist. האפליקציה תופעל מחדש לאחר שחזור מוצלח.</string>
+    <string name="backup_restore_import_desc">שחזור גיבוי של MasGel Music. האפליקציה תופעל מחדש לאחר שחזור מוצלח.</string>
     <string name="settings_localization">שפה ואזור</string>
     <string name="device_connect_unshareable_queue">התור הזה מכיל קבצים מקומיים ולכן לא ניתן לשתף אותו.</string>
     <string name="settings_history_playlists_desc">יצירת פלייליסטים שבועיים וחודשיים מהיסטוריית ההאזנה שלך. הם מתעדכנים אוטומטית ומופיעים בספרייה שלך.</string>
@@ -1155,7 +1155,7 @@
     <string name="statistics_date_range">%1$s – %2$s</string>
     <string name="import_default_imported_playlist_title">פלייליסט מיובא</string>
     <string name="language_arabic">ערבית</string>
-    <string name="restore_in_progress">משחזר את הגיבוי שלך…\nMetrolist תופעל מחדש באופן אוטומטי.</string>
+    <string name="restore_in_progress">משחזר את הגיבוי שלך…\nMasGel Music תופעל מחדש באופן אוטומטי.</string>
     <string name="menu_select_all">בחר הכול</string>
     <string name="enable_landscape_scaling">קנה מידה במצב לרוחב</string>
     <string name="listen_together_pending_suggestions">הצעות שממתינות לאישור</string>
@@ -2083,7 +2083,7 @@
     <string name="removed_from_library">הוסר מהספרייה</string>
     <string name="top_playlist_subtitle">על סמך היסטוריית ההשמעה שלך</string>
     <string name="listen_together_host_action">אירוח</string>
-    <string name="restore_backup_desc">ייבוא גיבוי של Metrolist מ־Android או מהמחשב והפעלה מחדש</string>
+    <string name="restore_backup_desc">ייבוא גיבוי של MasGel Music מ־Android או מהמחשב והפעלה מחדש</string>
     <string name="spotify_login_waiting">ממתין להתחברות ל־Spotify…</string>
     <string name="no_episode_description">אין תיאור זמין לפרק הזה.</string>
     <string name="album_order_original">סדר האלבום</string>
@@ -2140,7 +2140,7 @@
     <string name="shortcuts_music_video">קליפ</string>
     <string name="duration">משך</string>
     <string name="token_login_sensitive_warning_generic">אסור לשתף את האסימון.</string>
-    <string name="credits_license_desc">Metrolist מופצת ברישיון GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music מופצת ברישיון GPL-3.0</string>
     <string name="update_pending">עדכון בהמתנה</string>
     <string name="token_login_title">אסימון התחברות</string>
     <string name="metroeq_preset_rock">רוק</string>
@@ -2222,7 +2222,7 @@
     <string name="switch_youtube_channel">החלפת ערוץ YouTube</string>
     <string name="android_auto_pinned_playlists_count">הוצמדו %1$d מתוך %2$d</string>
     <string name="done">סיום</string>
-    <string name="create_backup_dialog_title">יצירת גיבוי של Metrolist</string>
+    <string name="create_backup_dialog_title">יצירת גיבוי של MasGel Music</string>
     <string name="menu_back">חזרה</string>
     <string name="spotify_session_read_failed">לא ניתן לקרוא את נתוני ההפעלה של Spotify.</string>
     <string name="unknown_artist">אמן לא ידוע</string>
@@ -2493,7 +2493,7 @@
     <string name="automatic_backup_daily">מדי יום</string>
     <string name="automatic_backup_weekly">מדי שבוע</string>
     <string name="automatic_backup_monthly">מדי חודש</string>
-    <string name="automatic_backup_location">הגיבויים נשמרים במכשיר הזה. מערכות הפעלה לנייד עשויות לדחות את ביצוע הגיבוי. במחשב הגיבוי מתבצע כש־Metrolist פתוחה.</string>
+    <string name="automatic_backup_location">הגיבויים נשמרים במכשיר הזה. מערכות הפעלה לנייד עשויות לדחות את ביצוע הגיבוי. במחשב הגיבוי מתבצע כש־MasGel Music פתוחה.</string>
     <string name="automatic_backup_restore">שחזור גיבוי אוטומטי</string>
     <string name="automatic_backup_restore_empty">אין גיבויים אוטומטיים זמינים.</string>
     <string name="automatic_backup_restore_desc">בחר גיבוי אוטומטי שמור לשחזור.</string>

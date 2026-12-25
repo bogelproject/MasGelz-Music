@@ -235,7 +235,7 @@
     <string name="open_github_profile">Buka profil GitHub</string>
     <string name="sponsor_developer">Sponsor pengembang</string>
     <string name="credits_license_name">Lisensi</string>
-    <string name="credits_license_desc">Metrolist dilisensi di bawah GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music dilisensi di bawah GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Mode pengembang sudah aktif</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_login_description">Hubungkan akun Discord Anda</string>
@@ -410,9 +410,9 @@
         <item quantity="other">%1$d lagu diimpor</item>
     </plurals>
     <string name="backup_restore_export_desc">Ekspor pengaturan, database koleksi, playlist, lagu yang disukai, dan riwayat ke file zip</string>
-    <string name="backup_restore_import_desc">Pulihkan cadangan Metrolist. Aplikasi akan dimulai ulang setelah pemulihan berhasil.</string>
+    <string name="backup_restore_import_desc">Pulihkan cadangan MasGel Music. Aplikasi akan dimulai ulang setelah pemulihan berhasil.</string>
     <string name="backup_sensitive_title">Cadangan sensitif</string>
-    <string name="restore_in_progress">Memulihkan cadangan Anda…\nMetrolist akan dimuat ulang secara otomatis.</string>
+    <string name="restore_in_progress">Memulihkan cadangan Anda…\nMasGel Music akan dimuat ulang secara otomatis.</string>
     <string name="scrobble_tap_to_disconnect">Tekan untuk memutuskan sambungan</string>
     <string name="scrobble_enable">Scrobbling</string>
     <string name="scrobble_now_playing">Pembaruan sedang diputar</string>
@@ -1022,8 +1022,8 @@
         <item quantity="other">%1$d lagu</item>
     </plurals>
     <string name="app_data">Data aplikasi</string>
-    <string name="backup_picker_title">Pulihkan cadangan Metrolist</string>
-    <string name="create_backup_dialog_title">Buat cadangan Metrolist</string>
+    <string name="backup_picker_title">Pulihkan cadangan MasGel Music</string>
+    <string name="create_backup_dialog_title">Buat cadangan MasGel Music</string>
     <string name="backup_created">Cadangan dibuat</string>
     <string name="backup_failed">Gagal mencadangkan: %1$s</string>
     <string name="could_not_open_file_picker">Tidak dapat membuka pemilih file: %1$s</string>
@@ -1153,11 +1153,11 @@
     <string name="create_backup">Buat cadangan</string>
     <string name="create_backup_desc">Ekspor semua pengaturan, akun, kredensial, dan data koleksi</string>
     <string name="restore_backup">Pulihkan cadangan</string>
-    <string name="restore_backup_desc">Impor cadangan Metrolist versi Android atau desktop, lalu mulai ulang</string>
+    <string name="restore_backup_desc">Impor cadangan MasGel Music versi Android atau desktop, lalu mulai ulang</string>
     <string name="sensitive_backup">Cadangan sensitif</string>
     <string name="restore_backup_confirm">Pulihkan cadangan?</string>
     <string name="restore">Pulihkan</string>
-    <string name="restoring_backup">Memulihkan cadangan Anda…\nMetrolist akan dimulai ulang secara otomatis.</string>
+    <string name="restoring_backup">Memulihkan cadangan Anda…\nMasGel Music akan dimulai ulang secara otomatis.</string>
     <string name="settings_layout_canvas">Kanvas</string>
     <string name="spotify_import_error_sign_in_failed">Gagal masuk ke Spotify.</string>
     <plurals name="spotify_import_skipped_playlists">
@@ -1169,7 +1169,7 @@
     <string name="privacy_policy">Baca kebijakan privasi kami</string>
     <string name="log_in">Masuk</string>
     <string name="restore_from_backup">Pulihkan dari cadangan</string>
-    <string name="onboarding_backup_picker_title">Pulihkan cadangan Metrolist</string>
+    <string name="onboarding_backup_picker_title">Pulihkan cadangan MasGel Music</string>
     <string name="onboarding_backup_picker_error">Tidak dapat membuka pemilih cadangan: %1$s</string>
     <string name="onboarding_backup_restore_failed">Pemulihan gagal: %1$s</string>
     <string name="tray_by">oleh %1$s</string>
@@ -1643,8 +1643,8 @@
     <string name="theme_color_rose">Merah muda</string>
     <string name="theme_color_red">Merah</string>
     <string name="theme_color_gold">Emas</string>
-    <string name="backup_unsupported_format">Format cadangan ini tidak didukung oleh versi Metrolist ini.</string>
-    <string name="backup_unsupported_database">Versi basis data dalam cadangan ini tidak didukung oleh versi Metrolist ini.</string>
+    <string name="backup_unsupported_format">Format cadangan ini tidak didukung oleh versi MasGel Music ini.</string>
+    <string name="backup_unsupported_database">Versi basis data dalam cadangan ini tidak didukung oleh versi MasGel Music ini.</string>
     <string name="backup_too_large">Cadangan melebihi batas ukuran atau jumlah entri yang didukung.</string>
     <string name="backup_invalid_data">Cadangan tidak dapat dibaca atau divalidasi. Cadangan mungkin rusak atau berisi data yang tidak didukung.</string>
     <string name="search_history_removal_failed">Tidak dapat menghapus riwayat penelusuran akun. Silakan coba lagi saat terhubung.</string>
@@ -1657,7 +1657,7 @@
     <string name="onboarding_migration_title">Koleksi v13 Anda ada di sini</string>
     <string name="onboarding_migration_description">Kami menemukan database Metrolist mandiri. Migrasikan playlist, riwayat mendengarkan, lagu yang disukai, dan data koleksi di tempat. Anda dapat memulihkan database asli jika migrasi gagal.</string>
     <string name="onboarding_migration_complete_title">Akun Anda telah dimigrasikan</string>
-    <string name="onboarding_migration_complete_description">Akun, playlist, riwayat mendengarkan, lagu yang disukai, dan data koleksi Anda sudah siap di versi Metrolist ini.</string>
+    <string name="onboarding_migration_complete_description">Akun, playlist, riwayat mendengarkan, lagu yang disukai, dan data koleksi Anda sudah siap di versi MasGel Music ini.</string>
     <string name="onboarding_crash_reports_title">Bantu tingkatkan MasGel Music</string>
     <string name="onboarding_crash_reports_description">Bagikan diagnostik opsional melalui Sentry untuk membantu kami menemukan dan memperbaiki masalah. Anda dapat mengubahnya kapan saja di Pengaturan.</string>
     <string name="onboarding_notifications_title">Izinkan notifikasi</string>
@@ -2549,7 +2549,7 @@
     <string name="automatic_backup_daily">Harian</string>
     <string name="automatic_backup_weekly">Mingguan</string>
     <string name="automatic_backup_monthly">Bulanan</string>
-    <string name="automatic_backup_location">Cadangan tetap berada di perangkat ini. Sistem operasi seluler dapat menundanya. Cadangan desktop berjalan saat Metrolist terbuka.</string>
+    <string name="automatic_backup_location">Cadangan tetap berada di perangkat ini. Sistem operasi seluler dapat menundanya. Cadangan desktop berjalan saat MasGel Music terbuka.</string>
     <string name="automatic_backup_restore">Pulihkan cadangan otomatis</string>
     <string name="automatic_backup_restore_empty">Tidak ada cadangan otomatis yang tersedia.</string>
     <string name="automatic_backup_restore_desc">Pilih cadangan otomatis tersimpan untuk dipulihkan.</string>
@@ -2826,4 +2826,8 @@
     <string name="wrapped_peak_hour">Jam paling aktif Anda</string>
     <string name="wrapped_longest_streak">Rekor hari berturut-turut Anda</string>
     <string name="linux_audio_legacy_fallback">MasGel Music menggunakan PipeWire untuk audio di Linux. Karena PipeWire tidak tersedia, pemutaran menggunakan keluaran audio versi lama. Pengguna PulseAudio dapat terus mendengarkan atau beralih ke PipeWire.</string>
+    <string name="masgel_home_tagline">Musikmu, suasanamu.</string>
+    <string name="masgel_maintainer">Dikelola oleh MasGel Project</string>
+    <string name="masgel_open_source_credits">Kredit sumber terbuka</string>
+    <string name="masgel_hide_credits">Sembunyikan kredit sumber terbuka</string>
 </resources>

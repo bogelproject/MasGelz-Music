@@ -251,7 +251,7 @@
     <string name="open_github_profile">GitHub-Profil öffnen</string>
     <string name="sponsor_developer">Entwickler unterstützen</string>
     <string name="credits_license_name">Lizenz</string>
-    <string name="credits_license_desc">Metrolist ist unter GPL-3.0 lizenziert</string>
+    <string name="credits_license_desc">MasGel Music ist unter GPL-3.0 lizenziert</string>
     <string name="devmode_already_active" translatable="true">Entwicklermodus ist bereits aktiv</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Hören mit MasGel Music</string>
@@ -464,11 +464,11 @@
         <item quantity="other">%1$d Songs importiert</item>
     </plurals>
     <string name="backup_restore_export_desc">Einstellungen, Mediathekdatenbank, Playlists, Likes und Verlauf in eine ZIP-Datei exportieren</string>
-    <string name="backup_restore_import_desc">Stelle ein Metrolist-Backup wieder her. Die App startet nach erfolgreicher Wiederherstellung neu.</string>
+    <string name="backup_restore_import_desc">Stelle ein MasGel Music-Backup wieder her. Die App startet nach erfolgreicher Wiederherstellung neu.</string>
     <string name="backup_restore_busy">Wird ausgeführt…</string>
     <string name="backup_sensitive_title">Sensibles Backup</string>
     <string name="backup_sensitive_message">Backups enthalten API-Schlüssel, Anmeldedaten, Authentifizierungs-Cookies, Sitzungs-Tokens und andere sensible Informationen. Jeder mit Zugriff auf diese Datei kann auf deine Konten zugreifen. Bewahre sie sicher auf. Teile sie mit niemandem.</string>
-    <string name="restore_in_progress">Backup wird wiederhergestellt…\nMetrolist startet automatisch neu.</string>
+    <string name="restore_in_progress">Backup wird wiederhergestellt…\nMasGel Music startet automatisch neu.</string>
     <string name="scrobble_tap_to_disconnect">Tippen zum Trennen</string>
     <string name="scrobble_enable">Scrobbeln</string>
     <string name="scrobble_now_playing">Aktuelle Wiedergabe-Updates</string>
@@ -1162,7 +1162,7 @@
     <string name="onboarding_migration_title">Deine Mediathek aus Version 13 ist da</string>
     <string name="onboarding_migration_description">Wir haben eine eigenständige Metrolist-Datenbank gefunden. Migriere Playlists, Verlauf, Likes und Mediatheksdaten direkt in dieser Datenbank. Falls die Migration fehlschlägt, kannst du die ursprüngliche Datenbank wiederherstellen.</string>
     <string name="onboarding_migration_complete_title">Dein Konto wurde migriert</string>
-    <string name="onboarding_migration_complete_description">Dein Konto, Playlists, Verlauf, Likes und Mediatheksdaten sind in dieser Metrolist-Version verfügbar.</string>
+    <string name="onboarding_migration_complete_description">Dein Konto, Playlists, Verlauf, Likes und Mediatheksdaten sind in dieser MasGel Music-Version verfügbar.</string>
     <string name="onboarding_crash_reports_title">Hilf, MasGel Music zu verbessern</string>
     <string name="onboarding_crash_reports_description">Teile freiwillig Diagnosedaten über Sentry, damit wir Probleme finden und beheben können. Du kannst das jederzeit in den Einstellungen ändern.</string>
     <string name="onboarding_notifications_title">Benachrichtigungen erlauben</string>
@@ -1388,11 +1388,11 @@
     <string name="create_backup">Sicherung erstellen</string>
     <string name="create_backup_desc">Alle Einstellungen, Konten, Zugangsdaten und Mediathekdaten exportieren</string>
     <string name="restore_backup">Sicherung wiederherstellen</string>
-    <string name="restore_backup_desc">Importiere eine Android- oder Desktop-Metrolist-Sicherung und starte neu</string>
+    <string name="restore_backup_desc">Importiere eine Android- oder Desktop-MasGel Music-Sicherung und starte neu</string>
     <string name="sensitive_backup">Sensibles Backup</string>
     <string name="restore_backup_confirm">Sicherung wiederherstellen?</string>
     <string name="restore">Wiederherstellen</string>
-    <string name="restoring_backup">Sicherung wird wiederhergestellt…\nMetrolist startet automatisch neu.</string>
+    <string name="restoring_backup">Sicherung wird wiederhergestellt…\nMasGel Music startet automatisch neu.</string>
     <string name="hidden_items_count">Ausgeblendete Elemente (%1$d)</string>
     <string name="hidden_library_items">Ausgeblendete Mediathekelemente</string>
     <string name="delete_playlist_confirm">Playlist löschen?</string>
@@ -1400,7 +1400,7 @@
     <string name="privacy_policy">Lies unsere Datenschutzrichtlinie</string>
     <string name="log_in">Anmelden</string>
     <string name="restore_from_backup">Von Backup wiederherstellen</string>
-    <string name="onboarding_backup_picker_title">Metrolist-Backup wiederherstellen</string>
+    <string name="onboarding_backup_picker_title">MasGel Music-Backup wiederherstellen</string>
     <string name="onboarding_backup_picker_error">Konnte die Backup-Auswahl nicht öffnen: %1$s</string>
     <string name="onboarding_backup_restore_failed">Wiederherstellung fehlgeschlagen: %1$s</string>
     <string name="edit_sidebar">Seitenleiste bearbeiten</string>
@@ -1497,8 +1497,8 @@
         <item quantity="other">%1$d Songs</item>
     </plurals>
     <string name="app_data">App-Daten</string>
-    <string name="backup_picker_title">Metrolist-Sicherung wiederherstellen</string>
-    <string name="create_backup_dialog_title">Metrolist-Sicherung erstellen</string>
+    <string name="backup_picker_title">MasGel Music-Sicherung wiederherstellen</string>
+    <string name="create_backup_dialog_title">MasGel Music-Sicherung erstellen</string>
     <string name="backup_created">Sicherung erstellt</string>
     <string name="backup_failed">Sicherung fehlgeschlagen: %1$s</string>
     <string name="could_not_open_file_picker">Konnte die Dateiauswahl nicht öffnen: %1$s</string>
@@ -2097,8 +2097,8 @@
     <string name="theme_color_rose">Rosa</string>
     <string name="theme_color_red">Rot</string>
     <string name="theme_color_gold">Gold</string>
-    <string name="backup_unsupported_format">Dieses Backup-Format wird von dieser Version von Metrolist nicht unterstützt.</string>
-    <string name="backup_unsupported_database">Die Datenbankversion dieses Backups wird von dieser Version von Metrolist nicht unterstützt.</string>
+    <string name="backup_unsupported_format">Dieses Backup-Format wird von dieser Version von MasGel Music nicht unterstützt.</string>
+    <string name="backup_unsupported_database">Die Datenbankversion dieses Backups wird von dieser Version von MasGel Music nicht unterstützt.</string>
     <string name="backup_too_large">Das Backup überschreitet die zulässige Größe oder Anzahl an Einträgen.</string>
     <string name="backup_invalid_data">Das Backup konnte nicht gelesen oder überprüft werden. Es ist möglicherweise beschädigt oder enthält nicht unterstützte Daten.</string>
     <string name="search_history_removal_failed">Der Suchverlauf des Kontos konnte nicht gelöscht werden. Versuche es erneut, sobald eine Verbindung besteht.</string>
@@ -2516,7 +2516,7 @@
     <string name="automatic_backup_daily">Täglich</string>
     <string name="automatic_backup_weekly">Wöchentlich</string>
     <string name="automatic_backup_monthly">Monatlich</string>
-    <string name="automatic_backup_location">Backups werden auf diesem Gerät gespeichert. Mobile Betriebssysteme können deren Ausführung verzögern. Desktop-Backups werden ausgeführt, solange Metrolist geöffnet ist.</string>
+    <string name="automatic_backup_location">Backups werden auf diesem Gerät gespeichert. Mobile Betriebssysteme können deren Ausführung verzögern. Desktop-Backups werden ausgeführt, solange MasGel Music geöffnet ist.</string>
     <string name="automatic_backup_restore">Eine automatische Sicherung wiederherstellen</string>
     <string name="automatic_backup_restore_empty">Es stehen keine automatischen Sicherungen zur Verfügung.</string>
     <string name="automatic_backup_restore_desc">Wähle eine gespeicherte automatische Sicherung aus, die du wiederherstellen möchtest.</string>

@@ -259,7 +259,7 @@
     <string name="open_github_profile">Ouvrir le profil GitHub</string>
     <string name="sponsor_developer">Soutenir</string>
     <string name="credits_license_name">Licence</string>
-    <string name="credits_license_desc">Metrolist est distribué sous licence GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music est distribué sous licence GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Mode développeur déjà actif</string>
     <string name="discord_enable_rich_presence">Partage d'activité</string>
     <string name="discord_listen_to_metrolist">Écoute MasGel Music</string>
@@ -502,11 +502,11 @@
         <item quantity="other">%1$d titres importés</item>
     </plurals>
     <string name="backup_restore_export_desc">Exporter les paramètres, la base de données de la bibliothèque, les playlists, les favoris et l'historique dans un fichier ZIP</string>
-    <string name="backup_restore_import_desc">Restaurer une sauvegarde Metrolist. L'application redémarrera une fois la restauration réussie.</string>
+    <string name="backup_restore_import_desc">Restaurer une sauvegarde MasGel Music. L'application redémarrera une fois la restauration réussie.</string>
     <string name="backup_restore_busy">Restauration en cours…</string>
     <string name="backup_sensitive_title">Données sensibles</string>
     <string name="backup_sensitive_message">Cette sauvegarde contient vos clés API, vos identifiants de connexion, vos cookies d'authentification, vos jetons de session et d'autres informations sensibles. Toute personne qui possède ce fichier peut accéder à vos comptes. Conservez-le en lieu sûr et ne le partagez jamais.</string>
-    <string name="restore_in_progress">Restauration de votre sauvegarde…\nMetrolist va redémarrer automatiquement.</string>
+    <string name="restore_in_progress">Restauration de votre sauvegarde…\nMasGel Music va redémarrer automatiquement.</string>
     <string name="scrobble_tap_to_disconnect">Appuyez pour vous déconnecter</string>
     <string name="scrobble_enable">Scrobbling</string>
     <string name="scrobble_connecting">Connexion…</string>
@@ -1384,7 +1384,7 @@
     <string name="onboarding_migration_title">Importez votre bibliothèque Metrolist v13</string>
     <string name="onboarding_migration_description">Nous avons trouvé une base de données Metrolist autonome. Migrez sur place vos playlists, votre historique, vos favoris et votre bibliothèque. En cas d'échec, vous pourrez récupérer la base de données d'origine.</string>
     <string name="onboarding_migration_complete_title">Votre compte a été transféré</string>
-    <string name="onboarding_migration_complete_description">Votre compte, vos playlists, vos titres favoris, votre historique et votre bibliothèque sont maintenant disponibles dans cette version de Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Votre compte, vos playlists, vos titres favoris, votre historique et votre bibliothèque sont maintenant disponibles dans cette version de MasGel Music.</string>
     <string name="onboarding_crash_reports_description">Partagez des données de diagnostic optionnelles via Sentry pour nous aider à identifier et corriger les problèmes. Vous pouvez changer d'avis à tout moment depuis les paramètres.</string>
     <string name="onboarding_notifications_title">Autoriser les notifications</string>
     <string name="onboarding_notifications_description">Activez les notifications de lecture et de téléchargement.</string>
@@ -1401,7 +1401,7 @@
     <string name="onboarding_restore_backup">Restaurer une sauvegarde</string>
     <string name="onboarding_settings_hint">Pour personnaliser MasGel Music, ouvrez les paramètres dans le menu en haut à droite.</string>
     <string name="onboarding_no_saved_accounts">Aucun compte lié n'a été trouvé.</string>
-    <string name="onboarding_backup_picker_title">Restaurez une sauvegarde Metrolist</string>
+    <string name="onboarding_backup_picker_title">Restaurez une sauvegarde MasGel Music</string>
     <string name="onboarding_backup_restore_failed">Échec de la restauration : %1$s</string>
     <string name="token_login_error_missing_auth_cookie">Incluez un cookie SAPISID, __Secure-1PAPISID ou __Secure-3PAPISID non vide.</string>
     <string name="account_picker_title">Sélectionnez une chaîne YouTube</string>
@@ -1618,11 +1618,11 @@
     <string name="create_backup">Sauvegarder</string>
     <string name="create_backup_desc">Exporter tous les paramètres, les comptes, les identifiants de connexion et les données de la bibliothèque</string>
     <string name="restore_backup">Restaurer</string>
-    <string name="restore_backup_desc">Restaurer une sauvegarde Metrolist (bureau ou Android). L'application redémarrera automatiquement.</string>
+    <string name="restore_backup_desc">Restaurer une sauvegarde MasGel Music (bureau ou Android). L'application redémarrera automatiquement.</string>
     <string name="sensitive_backup">Données sensibles</string>
     <string name="restore_backup_confirm">Restaurer la sauvegarde ?</string>
     <string name="restore">Restaurer</string>
-    <string name="restoring_backup">Restauration de votre sauvegarde…\nMetrolist va redémarrer automatiquement.</string>
+    <string name="restoring_backup">Restauration de votre sauvegarde…\nMasGel Music va redémarrer automatiquement.</string>
     <string name="hidden_items_count">Éléments masqués (%1$d)</string>
     <string name="hidden_library_items">Éléments masqués de la bibliothèque</string>
     <string name="delete_playlist_confirm">Supprimer la playlist ?</string>
@@ -1697,8 +1697,8 @@
         <item quantity="other">%1$d titres</item>
     </plurals>
     <string name="app_data">Données de l'application</string>
-    <string name="backup_picker_title">Restaurer une sauvegarde de Metrolist</string>
-    <string name="create_backup_dialog_title">Créer une sauvegarde de Metrolist</string>
+    <string name="backup_picker_title">Restaurer une sauvegarde de MasGel Music</string>
+    <string name="create_backup_dialog_title">Créer une sauvegarde de MasGel Music</string>
     <string name="backup_created">Sauvegarde créée</string>
     <string name="backup_failed">Échec de la sauvegarde : %1$s</string>
     <string name="could_not_open_file_picker">Impossible d'ouvrir l'explorateur de fichiers : %1$s</string>
@@ -2092,8 +2092,8 @@
     <string name="theme_color_rose">Rose</string>
     <string name="theme_color_red">Rouge</string>
     <string name="theme_color_gold">Doré</string>
-    <string name="backup_unsupported_format">Ce format de sauvegarde n'est pas pris en charge par cette version de Metrolist.</string>
-    <string name="backup_unsupported_database">La version de la base de données de cette sauvegarde n'est pas prise en charge par cette version de Metrolist.</string>
+    <string name="backup_unsupported_format">Ce format de sauvegarde n'est pas pris en charge par cette version de MasGel Music.</string>
+    <string name="backup_unsupported_database">La version de la base de données de cette sauvegarde n'est pas prise en charge par cette version de MasGel Music.</string>
     <string name="backup_too_large">La sauvegarde dépasse la taille ou le nombre d'entrées pris en charge.</string>
     <string name="backup_invalid_data">Impossible de lire ou de valider la sauvegarde. Elle est peut-être endommagée ou contient des données non prises en charge.</string>
     <string name="search_history_removal_failed">Impossible d'effacer l'historique de recherche du compte. Réessayez une fois la connexion rétablie.</string>
@@ -2731,7 +2731,7 @@
     <string name="classic_recommendations_desc">La sélection rapide se base sur votre historique d'écoute. Les titres de votre file « À suivre » personnalisée sur YouTube sont lus dans l'ordre, comme dans MasGel Music 13.</string>
     <string name="classic_recommendations_desc_desktop">Lit dans l'ordre les titres de votre file « À suivre » personnalisée sur YouTube, comme dans MasGel Music 13</string>
     <string name="appearance_swipe_song_gesture_queue_description">Balayez un titre vers la gauche pour le retirer de la file d'attente, même si elle est verrouillée</string>
-    <string name="automatic_backup_location">Les sauvegardes sont stockées sur l'appareil. Elles peuvent être différées par les OS mobiles. Sur ordinateur les sauvegardes ont lieu quand Metrolist est ouvert.</string>
+    <string name="automatic_backup_location">Les sauvegardes sont stockées sur l'appareil. Elles peuvent être différées par les OS mobiles. Sur ordinateur les sauvegardes ont lieu quand MasGel Music est ouvert.</string>
     <string name="legacy_recovery_export_desc">Sauvegarde la bibliothèque qui n'a pas pu être importée depuis MasGel Music 13. Restaurez cette sauvegarde pour réessayer l'importation.</string>
     <string name="fetched_lyrics">Paroles récupérées</string>
     <string name="clear_fetched_lyrics">Supprimer les paroles récupérées</string>

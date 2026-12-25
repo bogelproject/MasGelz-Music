@@ -10,7 +10,7 @@
     <!-- Translators: Label for app name in the multiple app screens. -->
     <string name="app_name" translatable="false">MasGel Music</string>
     <string name="app_name_debug" translatable="false">MasGel Music Debug</string>
-    <string name="account_menu_license" translatable="false">GPL-3.0 MetrolistGroup</string>
+    <string name="account_menu_license" translatable="false">GPL-3.0 · Open source</string>
     <!-- Translators: Apple mobile platform name displayed in application information. -->
     <!-- Translators: Navigation label for home in the multiple app screens. -->
     <string name="home">Home</string>
@@ -799,7 +799,7 @@
     <!-- Translators: Label for credits license name in the About screen. -->
     <string name="credits_license_name">License</string>
     <!-- Translators: Supporting text beneath the credits license option in the About screen. -->
-    <string name="credits_license_desc">Metrolist is licensed under GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music is licensed under GPL-3.0</string>
     <!-- Translators: Confirmation prompt for wanna play favorite song; retained for translation compatibility but not currently referenced by app code. -->
     <!-- Translators: Message explaining yeah; retained for translation compatibility but not currently referenced by app code. -->
     <!-- Translators: Label for credits collaborators section in the About screen. -->
@@ -1496,7 +1496,7 @@
     <!-- Translators: Supporting text beneath the share backup option in the Backup & Restore. -->
     <string name="backup_share_desc">Create a backup and send it straight to another app</string>
     <!-- Translators: Supporting text beneath the restore import option in the Backup & Restore. -->
-    <string name="backup_restore_import_desc">Restore a Metrolist backup. The app will restart after a successful restore.</string>
+    <string name="backup_restore_import_desc">Restore a MasGel Music backup. The app will restart after a successful restore.</string>
     <!-- Translators: Progress or status message for restore busy in the Backup & Restore. -->
     <string name="backup_restore_busy">Working…</string>
     <string name="automatic_backup">Automatic backup</string>
@@ -1505,7 +1505,7 @@
     <string name="automatic_backup_daily">Daily</string>
     <string name="automatic_backup_weekly">Weekly</string>
     <string name="automatic_backup_monthly">Monthly</string>
-    <string name="automatic_backup_location">Backups stay on this device. Mobile operating systems may defer them. Desktop backups run while Metrolist is open.</string>
+    <string name="automatic_backup_location">Backups stay on this device. Mobile operating systems may defer them. Desktop backups run while MasGel Music is open.</string>
     <string name="automatic_backup_restore">Restore an automatic backup</string>
     <string name="automatic_backup_restore_empty">No automatic backups are available.</string>
     <string name="automatic_backup_restore_desc">Choose a saved automatic backup to restore.</string>
@@ -1530,7 +1530,7 @@
     <!-- Translators: Dialog or notice body text for sensitive in the Backup & Restore. -->
     <string name="backup_sensitive_message">Backups contain your API keys, account credentials, authentication cookies, session tokens, and other sensitive information. Anyone with this file can access your accounts. Store it securely. Never share it.</string>
     <!-- Translators: Progress or status message for in progress in the Backup & Restore. -->
-    <string name="restore_in_progress">Restoring your backup…\nMetrolist will restart automatically.</string>
+    <string name="restore_in_progress">Restoring your backup…\nMasGel Music will restart automatically.</string>
     <!-- Translators: Section heading for scrobbling account and behavior settings. -->
     <!-- Translators: Option or section label for not connected; retained for translation compatibility but not currently referenced by app code. -->
     <!-- Translators: Option or section label for signed in as; retained for translation compatibility but not currently referenced by app code. %1$s is the account name. -->
@@ -3595,7 +3595,7 @@
     <!-- Translators: Heading for migration complete in the onboarding. -->
     <string name="onboarding_migration_complete_title">Your account was migrated</string>
     <!-- Translators: Supporting text beneath the migration complete option in the onboarding. -->
-    <string name="onboarding_migration_complete_description">Your account, playlists, history, likes, and library data are ready in this version of Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Your account, playlists, history, likes, and library data are ready in this version of MasGel Music.</string>
     <!-- Translators: Heading for crash reports in the onboarding. -->
     <string name="onboarding_crash_reports_title">Help improve MasGel Music</string>
     <!-- Translators: Supporting text beneath the crash reports option in the onboarding. -->
@@ -4198,7 +4198,7 @@
     <!-- Translators: Imperative action label for backup in the Backup & Restore. -->
     <string name="restore_backup">Restore backup</string>
     <!-- Translators: Supporting text beneath the backup option in the Backup & Restore. -->
-    <string name="restore_backup_desc">Import an Android or desktop Metrolist backup and restart</string>
+    <string name="restore_backup_desc">Import an Android or desktop MasGel Music backup and restart</string>
     <!-- Translators: Imperative action label for from spotify; retained for translation compatibility but not currently referenced by app code. -->
     <!-- Translators: Supporting text beneath the from spotify option; retained for translation compatibility but not currently referenced by app code. -->
     <!-- Translators: Label for sensitive backup in the Backup & Restore. -->
@@ -4208,7 +4208,7 @@
     <!-- Translators: Imperative action label for restore in the Library and Backup & Restore. -->
     <string name="restore">Restore</string>
     <!-- Translators: Message explaining restoring backup in the Backup & Restore. -->
-    <string name="restoring_backup">Restoring your backup…\nMetrolist will restart automatically.</string>
+    <string name="restoring_backup">Restoring your backup…\nMasGel Music will restart automatically.</string>
 
     <!-- Desktop: history -->
     <!-- Translators: Imperative action label for cannot undone; retained for translation compatibility but not currently referenced by app code. -->
@@ -4253,7 +4253,7 @@
     <!-- Translators: Imperative action label for from backup in the Backup & Restore. -->
     <string name="restore_from_backup">Restore from backup</string>
     <!-- Translators: Heading for backup picker in the onboarding. -->
-    <string name="onboarding_backup_picker_title">Restore Metrolist backup</string>
+    <string name="onboarding_backup_picker_title">Restore MasGel Music backup</string>
     <!-- Translators: Error message about backup picker in the onboarding. %1$s is the error details. -->
     <string name="onboarding_backup_picker_error">Could not open the backup picker: %1$s</string>
     <!-- Translators: Error message about backup restart in the onboarding. %1$s is the error details. -->
@@ -4508,9 +4508,9 @@
     <!-- Translators: Label for app data in the Backup & Restore. -->
     <string name="app_data">App data</string>
     <!-- Translators: Heading for picker in the Backup & Restore. -->
-    <string name="backup_picker_title">Restore Metrolist backup</string>
+    <string name="backup_picker_title">Restore MasGel Music backup</string>
     <!-- Translators: Heading for create backup dialog in the Backup & Restore. -->
-    <string name="create_backup_dialog_title">Create Metrolist backup</string>
+    <string name="create_backup_dialog_title">Create MasGel Music backup</string>
     <!-- Translators: Label for created in the Backup & Restore. -->
     <string name="backup_created">Backup created</string>
     <!-- Translators: Error message about backup in the Backup & Restore. %1$s is the error details. -->
@@ -5584,8 +5584,8 @@
     <string name="theme_color_rose">Rose</string>
     <string name="theme_color_red">Red</string>
     <string name="theme_color_gold">Gold</string>
-    <string name="backup_unsupported_format">This backup format is not supported by this version of Metrolist.</string>
-    <string name="backup_unsupported_database">The database version in this backup is not supported by this version of Metrolist.</string>
+    <string name="backup_unsupported_format">This backup format is not supported by this version of MasGel Music.</string>
+    <string name="backup_unsupported_database">The database version in this backup is not supported by this version of MasGel Music.</string>
     <string name="backup_too_large">The backup exceeds a supported size or entry limit.</string>
     <string name="backup_invalid_data">The backup could not be read or validated. It may be damaged or contain unsupported data.</string>
     <string name="search_history_removal_failed">Could not clear account search history. Please try again when connected.</string>
@@ -6018,4 +6018,8 @@
     <string name="remote_api_revoke">Revoke</string>
     <!-- Translators: %1$s is the name of a client. -->
     <string name="remote_api_revoke_message">%1$s is disconnected and can no longer connect. This cannot be undone.</string>
+    <string name="masgel_home_tagline">Your music, your vibes.</string>
+    <string name="masgel_maintainer">Maintained by MasGel Project</string>
+    <string name="masgel_open_source_credits">Open-source credits</string>
+    <string name="masgel_hide_credits">Hide open-source credits</string>
 </resources>

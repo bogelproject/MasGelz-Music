@@ -302,7 +302,7 @@
     <string name="support_prompt_message">بە پشتیوانی لە گەشەپێدەرەکان یارمەتیی گەشەپێدانی MasGel Music بدە. لەسەر کەسێک بدە بۆ کردنەوەی پەڕەی پشتیوانییەکەی.</string>
     <string name="support_prompt_never_show">چیتر ئەمە پیشان مەدە</string>
     <string name="credits_license_name">مۆڵەتنامە</string>
-    <string name="credits_license_desc">Metrolist بە مۆڵەتنامەی GPL-3.0 بڵاو کراوەتەوە</string>
+    <string name="credits_license_desc">MasGel Music بە مۆڵەتنامەی GPL-3.0 بڵاو کراوەتەوە</string>
     <string name="credits_collaborators_section">هاوکاران</string>
     <string name="credits_leads_section">سەرپەرشتیاران</string>
     <string name="credits_creator_section">دروستکەر</string>
@@ -582,7 +582,7 @@
     <string name="local_playlist">ناوخۆیی</string>
     <string name="or_choose_existing_playlist">یان لیستێکی پەخشی هەبوو هەڵبژێرە</string>
     <string name="backup_restore_export_desc">ڕێکخستنەکان، بنکەدراوەی کتێبخانە، لیستەکانی پەخش، بەدڵبووەکان و مێژوو بۆ پەڕگەیەکی ZIP هەناردە بکە</string>
-    <string name="backup_restore_import_desc">پاشەکەوتی یەدەگی Metrolist بگەڕێنەوە. دوای گەڕاندنەوەی سەرکەوتوو بەرنامە دەست پێ دەکاتەوە.</string>
+    <string name="backup_restore_import_desc">پاشەکەوتی یەدەگی MasGel Music بگەڕێنەوە. دوای گەڕاندنەوەی سەرکەوتوو بەرنامە دەست پێ دەکاتەوە.</string>
     <string name="backup_restore_busy">کار دەکات…</string>
     <string name="automatic_backup">پاشەکەوتی یەدەگی خۆکار</string>
     <string name="automatic_backup_description">خۆکارانە یەدەگێکی ناوخۆیی بگرە و ١٠ کۆپیی دوا جار بهێڵەوە.</string>
@@ -590,7 +590,7 @@
     <string name="automatic_backup_daily">ڕۆژانە</string>
     <string name="automatic_backup_weekly">هەفتانە</string>
     <string name="automatic_backup_monthly">مانگانە</string>
-    <string name="automatic_backup_location">یەدەگەکان لەم ئامێرە دەمێننەوە. لەوانەیە سیستەمی کارپێکردنی مۆبایل دوایان بخات. لە دێسکتۆپ کاتێک Metrolist کراوەتەوە یەدەگ دەگیرێت.</string>
+    <string name="automatic_backup_location">یەدەگەکان لەم ئامێرە دەمێننەوە. لەوانەیە سیستەمی کارپێکردنی مۆبایل دوایان بخات. لە دێسکتۆپ کاتێک MasGel Music کراوەتەوە یەدەگ دەگیرێت.</string>
     <string name="automatic_backup_restore">پاشەکەوتی یەدەگی خۆکار بگەڕێنەوە</string>
     <string name="automatic_backup_restore_empty">هیچ یەدەگێکی خۆکار بەردەست نییە.</string>
     <string name="automatic_backup_restore_desc">بۆ گەڕاندنەوە یەدەگێکی خۆکاری پاشەکەوتکراو هەڵبژێرە.</string>
@@ -606,7 +606,7 @@
     <string name="foreign_import_error_generic">یەدەگەکە هاوردە نەکرا</string>
     <string name="backup_sensitive_title">یەدەگی هەستیار</string>
     <string name="backup_sensitive_message">یەدەگەکان کلیلەکانی API، زانیاریی چوونەژوورەوەی هەژمار، کووکیی پشتڕاستکردنەوە، تۆکنی دانیشتن و زانیاریی هەستیاری تریان تێدایە. هەرکەس ئەم پەڕگەیەی هەبێت دەستی بە هەژمارەکانت دەگات. لە شوێنێکی پارێزراو هەڵیبگرە. هەرگیز هاوبەشی پێ مەکە.</string>
-    <string name="restore_in_progress">یەدەگەکەت دەگەڕێندرێتەوە…\nMetrolist خۆکارانە دەست پێ دەکاتەوە.</string>
+    <string name="restore_in_progress">یەدەگەکەت دەگەڕێندرێتەوە…\nMasGel Music خۆکارانە دەست پێ دەکاتەوە.</string>
     <string name="scrobble_tap_to_disconnect">بۆ پچڕاندنی پەیوەندی لێی بدە</string>
     <string name="scrobble_enable">تۆمارکردنی گوێگرتن</string>
     <string name="scrobble_now_playing">نوێکردنەوەی پەخشی ئێستا</string>
@@ -1450,7 +1450,7 @@
     <string name="onboarding_migration_title">کتێبخانەی وەشانی ١٣ت لێرەیە</string>
     <string name="onboarding_migration_description">بنکەدراوەیەکی سەربەخۆی Metrolistمان دۆزییەوە. لیستەکانی پەخش، مێژوو، بەدڵبووەکان و داتای کتێبخانە لە هەمان شوێندا بگوازەوە. ئەگەر گواستنەوە شکستی هێنا دەتوانیت بنکەدراوە ڕەسەنەکە بگەڕێنیتەوە.</string>
     <string name="onboarding_migration_complete_title">هەژمارەکەت گوێزرایەوە</string>
-    <string name="onboarding_migration_complete_description">هەژمار، لیستەکانی پەخش، مێژوو، بەدڵبووەکان و داتای کتێبخانەکەت لەم وەشانەی Metrolist ئامادەن.</string>
+    <string name="onboarding_migration_complete_description">هەژمار، لیستەکانی پەخش، مێژوو، بەدڵبووەکان و داتای کتێبخانەکەت لەم وەشانەی MasGel Music ئامادەن.</string>
     <string name="onboarding_crash_reports_title">لە باشترکردنی MasGel Music یارمەتیمان بدە</string>
     <string name="onboarding_crash_reports_description">بە ئارەزووی خۆت زانیاریی دەستنیشانکردنی کێشەکان لە ڕێی Sentry هاوبەش بکە تا یارمەتیمان بدەیت کێشەکان بدۆزینەوە و چارەسەریان بکەین. هەر کاتێک دەتەوێت لە ڕێکخستنەکان دەیگۆڕیت.</string>
     <string name="onboarding_notifications_title">ڕێگە بە ئاگادارییەکان بدە</string>
@@ -1678,11 +1678,11 @@
     <string name="create_backup">یەدەگ دروست بکە</string>
     <string name="create_backup_desc">هەموو ڕێکخستن، هەژمار، زانیاریی چوونەژوورەوە و داتای کتێبخانە هەناردە بکە</string>
     <string name="restore_backup">یەدەگ بگەڕێنەوە</string>
-    <string name="restore_backup_desc">یەدەگی Metrolistی Android یان دێسکتۆپ هاوردە بکە و دەست پێ بکەرەوە</string>
+    <string name="restore_backup_desc">یەدەگی MasGel Musicی Android یان دێسکتۆپ هاوردە بکە و دەست پێ بکەرەوە</string>
     <string name="sensitive_backup">یەدەگی هەستیار</string>
     <string name="restore_backup_confirm">یەدەگ بگەڕێنیتەوە؟</string>
     <string name="restore">بیگەڕێنەوە</string>
-    <string name="restoring_backup">یەدەگەکەت دەگەڕێندرێتەوە…\nMetrolist خۆکارانە دەست پێ دەکاتەوە.</string>
+    <string name="restoring_backup">یەدەگەکەت دەگەڕێندرێتەوە…\nMasGel Music خۆکارانە دەست پێ دەکاتەوە.</string>
     <string name="hidden_items_count">بڕگە شاراوەکان (%1$d)</string>
     <string name="hidden_library_items">بڕگە شاراوەکانی کتێبخانە</string>
     <string name="delete_playlist_confirm">لیستی پەخش بسڕیتەوە؟</string>
@@ -1690,7 +1690,7 @@
     <string name="privacy_policy">سیاسەتی تایبەتمەندیمان بخوێنەوە</string>
     <string name="log_in">چوونەژوورەوە</string>
     <string name="restore_from_backup">لە یەدەگەوە بیگەڕێنەوە</string>
-    <string name="onboarding_backup_picker_title">یەدەگی Metrolist بگەڕێنەوە</string>
+    <string name="onboarding_backup_picker_title">یەدەگی MasGel Music بگەڕێنەوە</string>
     <string name="onboarding_backup_picker_error">هەڵبژێری یەدەگ نەکرایەوە: %1$s</string>
     <string name="onboarding_backup_restore_failed">گەڕاندنەوە شکستی هێنا: %1$s</string>
     <string name="edit_sidebar">شریتی لاوەکی دەستکاری بکە</string>
@@ -1793,8 +1793,8 @@
     <string name="technical_information">زانیاریی تەکنیکی</string>
     <string name="song_count_with_hidden">%1$s، %2$s</string>
     <string name="app_data">داتای بەرنامە</string>
-    <string name="backup_picker_title">یەدەگی Metrolist بگەڕێنەوە</string>
-    <string name="create_backup_dialog_title">یەدەگی Metrolist دروست بکە</string>
+    <string name="backup_picker_title">یەدەگی MasGel Music بگەڕێنەوە</string>
+    <string name="create_backup_dialog_title">یەدەگی MasGel Music دروست بکە</string>
     <string name="backup_created">پاشەکەوتی یەدەگ دروست کرا</string>
     <string name="backup_failed">گرتنی یەدەگ شکستی هێنا: %1$s</string>
     <string name="could_not_open_file_picker">هەڵبژێری پەڕگە نەکرایەوە: %1$s</string>
@@ -2368,8 +2368,8 @@
     <string name="theme_color_rose">پەمەیی</string>
     <string name="theme_color_red">سوور</string>
     <string name="theme_color_gold">زێڕین</string>
-    <string name="backup_unsupported_format">ئەم وەشانەی Metrolist پشتگیری لەم فۆرماتەی یەدەگ ناکات.</string>
-    <string name="backup_unsupported_database">ئەم وەشانەی Metrolist پشتگیری لە وەشانی بنکەدراوەی ئەم یەدەگە ناکات.</string>
+    <string name="backup_unsupported_format">ئەم وەشانەی MasGel Music پشتگیری لەم فۆرماتەی یەدەگ ناکات.</string>
+    <string name="backup_unsupported_database">ئەم وەشانەی MasGel Music پشتگیری لە وەشانی بنکەدراوەی ئەم یەدەگە ناکات.</string>
     <string name="backup_too_large">قەبارە یان ژمارەی بڕگەکانی یەدەگ لە سنووری پشتگیریکراو زیاترە.</string>
     <string name="backup_invalid_data">خوێندنەوە یان پشتڕاستکردنەوەی یەدەگ سەرکەوتوو نەبوو. لەوانەیە تێکچووبێت یان داتای پشتگیرینەکراوی تێدا بێت.</string>
     <string name="search_history_removal_failed">مێژووی گەڕانی هەژمار پاک نەکرایەوە. کە پەیوەست بوویت دووبارە هەوڵ بدەوە.</string>

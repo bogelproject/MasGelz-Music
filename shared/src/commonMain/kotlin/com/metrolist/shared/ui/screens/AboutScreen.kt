@@ -7,6 +7,9 @@
 
 package com.metrolist.shared.ui.screens
 
+import com.metrolist.shared.generated.resources.masgel_maintainer
+import com.metrolist.shared.generated.resources.masgel_hide_credits
+import com.metrolist.shared.generated.resources.masgel_open_source_credits
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
@@ -238,13 +241,13 @@ fun AboutScreen(
             )
 
             Text(
-                text = "Maintained by MasGel Project",
+                text = stringResource(Res.string.masgel_maintainer),
                 style = MaterialTheme.typography.titleMedium,
                 color = colorScheme.onSurface,
             )
             var showOpenSourceCredits by rememberSaveable { mutableStateOf(false) }
             Text(
-                text = if (showOpenSourceCredits) "Hide open-source credits" else "Open-source credits",
+                text = stringResource(if (showOpenSourceCredits) Res.string.masgel_hide_credits else Res.string.masgel_open_source_credits),
                 color = colorScheme.primary,
                 modifier = Modifier.clickable { showOpenSourceCredits = !showOpenSourceCredits }.padding(12.dp),
             )
@@ -360,20 +363,18 @@ private fun AppHeaderCard(
             modifier =
                 Modifier
                     .fillMaxWidth()
-                    .logoStripes(logo, colorScheme.primary.copy(alpha = 0.08f))
-                    .padding(horizontal = 24.dp, vertical = 28.dp),
+                    .padding(horizontal = 24.dp, vertical = 32.dp),
         ) {
             Surface(
                 onClick = onLogoClick,
                 shape = RoundedCornerShape(28.dp),
-                color = colorScheme.primaryContainer,
+                color = Color(0xFF8B5CF6),
                 modifier = Modifier.size(112.dp),
             ) {
                 Image(
                     painter = logo,
                     contentDescription = stringResource(Res.string.app_name),
-                    colorFilter = ColorFilter.tint(colorScheme.onPrimaryContainer, BlendMode.SrcIn),
-                    modifier = Modifier.padding(12.dp),
+                    modifier = Modifier.fillMaxSize(),
                 )
             }
 

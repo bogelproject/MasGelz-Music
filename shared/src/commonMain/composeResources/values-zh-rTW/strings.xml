@@ -238,7 +238,7 @@
     <string name="open_github_profile">開啟GitHub個人資料</string>
     <string name="sponsor_developer">贊助開發者</string>
     <string name="credits_license_name">授權</string>
-    <string name="credits_license_desc">Metrolist 依據 GPL-3.0 授權</string>
+    <string name="credits_license_desc">MasGel Music 依據 GPL-3.0 授權</string>
     <string name="devmode_already_active" translatable="true">開發模式已啟用</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">用 MasGel Music 收聽</string>
@@ -251,7 +251,7 @@
     <string name="discord_status_not_initialized">尚未初始化</string>
     <string name="discord_status_authorized">已授權</string>
     <string name="discord_error_denied">Discord拒絕授權。</string>
-    <string name="discord_error_connection_failed">無法連結Discord。Metrolist即將自動重試。</string>
+    <string name="discord_error_connection_failed">無法連結Discord。MasGel Music即將自動重試。</string>
     <string name="discord_error_no_browser">沒有可開啟 Discord 授權頁面的應用程式。</string>
     <string name="discord_error_token_exchange_failed">Token 交換失敗。請再試一次。</string>
     <string name="discord_error_token_refresh_failed">Token 更新失敗。請重新登入。</string>
@@ -540,8 +540,8 @@
     <string name="theme_color_rose">玫瑰色</string>
     <string name="theme_color_red">紅色</string>
     <string name="theme_color_gold">金色</string>
-    <string name="backup_unsupported_format">這個 Metrolist 版本不支援這種備份格式。</string>
-    <string name="backup_unsupported_database">這個 Metrolist 版本不支援備份中的資料庫版本。</string>
+    <string name="backup_unsupported_format">這個 MasGel Music 版本不支援這種備份格式。</string>
+    <string name="backup_unsupported_database">這個 MasGel Music 版本不支援備份中的資料庫版本。</string>
     <string name="backup_too_large">備份超出支援的大小或項目數量上限。</string>
     <string name="backup_invalid_data">無法讀取或驗證備份。備份可能已損毀或含有不支援的資料。</string>
     <string name="search_history_removal_failed">無法清除帳戶的搜尋記錄。請連線後重試。</string>
@@ -554,7 +554,7 @@
     <string name="onboarding_migration_title">已找到您的 v13 媒體庫</string>
     <string name="onboarding_migration_description">我們找到了獨立版 Metrolist 的資料庫。您可以就地移轉播放清單、歷史記錄、喜歡的歌曲和媒體庫資料。如果移轉失敗，您可以復原原始資料庫。</string>
     <string name="onboarding_migration_complete_title">您的帳戶已移轉</string>
-    <string name="onboarding_migration_complete_description">您的帳戶、播放清單、歷史記錄、喜歡的歌曲和媒體庫資料已可在這個 Metrolist 版本中使用。</string>
+    <string name="onboarding_migration_complete_description">您的帳戶、播放清單、歷史記錄、喜歡的歌曲和媒體庫資料已可在這個 MasGel Music 版本中使用。</string>
     <string name="onboarding_crash_reports_title">協助改善 MasGel Music</string>
     <string name="onboarding_crash_reports_description">您可以選擇透過 Sentry 分享診斷資訊，協助我們找出並修正問題。您隨時都可以在設定中變更這個選項。</string>
     <string name="onboarding_notifications_title">允許通知</string>
@@ -574,7 +574,7 @@
     <string name="onboarding_settings_hint">從右上角選單開啟設定，即可自訂 MasGel Music。</string>
     <string name="onboarding_no_saved_accounts">找不到已連結的帳戶。</string>
     <string name="onboarding_account_picture">%1$s 的個人資料圖片</string>
-    <string name="onboarding_backup_picker_title">還原 Metrolist 備份</string>
+    <string name="onboarding_backup_picker_title">還原 MasGel Music 備份</string>
     <string name="onboarding_backup_picker_error">無法開啟備份選擇器：%1$s</string>
     <string name="onboarding_backup_restore_failed">還原失敗：%1$s</string>
     <string name="new_badge">新</string>
@@ -952,7 +952,7 @@
     <string name="menu_download">下載</string>
     <string name="podcast">播客</string>
     <string name="lyrics_provider_better_lyrics_description">支援逐字同步的 TTML 格式，並於可用時提供演唱者標示、背景和聲及音譯</string>
-    <string name="restoring_backup">正在還原您的備份…\nMetrolist 將自動重新啟動。</string>
+    <string name="restoring_backup">正在還原您的備份…\nMasGel Music 將自動重新啟動。</string>
     <string name="settings_library_grid_columns">媒體庫格狀檢視欄數</string>
     <string name="spotify_import_alert_title">Spotify 匯入</string>
     <string name="remove">移除</string>
@@ -1046,7 +1046,7 @@
     <string name="listen_together_guest_choice_title">一起聽</string>
     <string name="updates_notifications">更新通知</string>
     <string name="csv_first_row_header">第一列為標題列</string>
-    <string name="backup_picker_title">還原 Metrolist 備份</string>
+    <string name="backup_picker_title">還原 MasGel Music 備份</string>
     <plurals name="removed_songs_from_playlist">
         <item quantity="other">已從播放清單中移除 %1$d 首歌曲</item>
     </plurals>
@@ -1176,7 +1176,7 @@
     <string name="export_as_format">匯出為「%1$s」</string>
     <string name="statistics_share">分享聆聽統計資料</string>
     <string name="recognition_no_match_message">未能辨識這首歌。</string>
-    <string name="backup_restore_import_desc">還原 Metrolist 備份。還原成功後，應用程式將自動重新啟動。</string>
+    <string name="backup_restore_import_desc">還原 MasGel Music 備份。還原成功後，應用程式將自動重新啟動。</string>
     <string name="settings_localization">語言和區域</string>
     <string name="device_connect_unshareable_queue">此佇列包含本機檔案，無法共享。</string>
     <string name="updates_date">日期</string>
@@ -1336,7 +1336,7 @@
     <plurals name="statistics_tracks">
         <item quantity="other">%1$d 首</item>
     </plurals>
-    <string name="restore_in_progress">正在還原您的備份…\nMetrolist 將自動重新啟動。</string>
+    <string name="restore_in_progress">正在還原您的備份…\nMasGel Music 將自動重新啟動。</string>
     <string name="menu_select_all">全選</string>
     <string name="listen_together_pending_suggestions">待處理建議</string>
     <string name="import_duplicate_playlist_message">已存在名為「%1$s」的播放清單，其中包含 %2$d 首歌曲。仍要匯入嗎？</string>
@@ -2143,7 +2143,7 @@
     <string name="removed_from_library">已從媒體庫中移除</string>
     <string name="top_playlist_subtitle">基於您的播放記錄</string>
     <string name="listen_together_host_action">主持</string>
-    <string name="restore_backup_desc">匯入 Android 或桌面版 Metrolist 備份並重新啟動</string>
+    <string name="restore_backup_desc">匯入 Android 或桌面版 MasGel Music 備份並重新啟動</string>
     <string name="spotify_login_waiting">正在等待Spotify登入……</string>
     <string name="no_episode_description">此單集沒有可用的描述。</string>
     <string name="album_order_original">專輯順序</string>
@@ -2262,7 +2262,7 @@
     <string name="credits">致謝</string>
     <string name="android_auto_pinned_playlists_count">已釘選 %1$d 個，上限為 %2$d 個</string>
     <string name="done">完成</string>
-    <string name="create_backup_dialog_title">建立 Metrolist 備份</string>
+    <string name="create_backup_dialog_title">建立 MasGel Music 備份</string>
     <string name="menu_back">後退</string>
     <string name="spotify_session_read_failed">無法讀取Spotify工作階段。</string>
     <string name="unknown_artist">未知藝人</string>
@@ -2540,7 +2540,7 @@
     <string name="automatic_backup_daily">每日</string>
     <string name="automatic_backup_weekly">每週</string>
     <string name="automatic_backup_monthly">每月</string>
-    <string name="automatic_backup_location">備份會保留在這部裝置上。行動作業系統可能會延後備份。電腦版會在 Metrolist 開啟時執行備份。</string>
+    <string name="automatic_backup_location">備份會保留在這部裝置上。行動作業系統可能會延後備份。電腦版會在 MasGel Music 開啟時執行備份。</string>
     <string name="automatic_backup_restore">還原自動備份</string>
     <string name="automatic_backup_restore_empty">沒有可用的自動備份。</string>
     <string name="automatic_backup_restore_desc">選擇一個已儲存的自動備份進行還原。</string>

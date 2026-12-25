@@ -213,8 +213,8 @@
     <string name="theme_color_rose">Rosa</string>
     <string name="theme_color_red">Rød</string>
     <string name="theme_color_gold">Guld</string>
-    <string name="backup_unsupported_format">Dette sikkerhedskopiformat understøttes ikke af denne version af Metrolist.</string>
-    <string name="backup_unsupported_database">Databaseversionen i denne sikkerhedskopi understøttes ikke af denne version af Metrolist.</string>
+    <string name="backup_unsupported_format">Dette sikkerhedskopiformat understøttes ikke af denne version af MasGel Music.</string>
+    <string name="backup_unsupported_database">Databaseversionen i denne sikkerhedskopi understøttes ikke af denne version af MasGel Music.</string>
     <string name="backup_too_large">Sikkerhedskopien overskrider en understøttet grænse for størrelse eller antal poster.</string>
     <string name="backup_invalid_data">Sikkerhedskopien kunne ikke læses eller valideres. Den kan være beskadiget eller indeholde data, der ikke understøttes.</string>
     <string name="search_history_removal_failed">Kunne ikke rydde kontoens søgehistorik. Prøv igen, når du har forbindelse.</string>
@@ -227,7 +227,7 @@
     <string name="onboarding_migration_title">Dit v13-bibliotek er her</string>
     <string name="onboarding_migration_description">Vi fandt en selvstændig Metrolist-database. Overfør afspilningslister, historik, sange, du synes om, og biblioteksdata på stedet. Du kan gendanne den oprindelige database, hvis overførslen mislykkes.</string>
     <string name="onboarding_migration_complete_title">Din konto er overført</string>
-    <string name="onboarding_migration_complete_description">Din konto, dine afspilningslister, din historik, dine sange, du synes om, og dine biblioteksdata er klar i denne version af Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Din konto, dine afspilningslister, din historik, dine sange, du synes om, og dine biblioteksdata er klar i denne version af MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Hjælp med at forbedre MasGel Music</string>
     <string name="onboarding_crash_reports_description">Del valgfrie diagnosticeringsdata via Sentry for at hjælpe os med at finde og løse problemer. Du kan til enhver tid ændre dette i Indstillinger.</string>
     <string name="onboarding_notifications_title">Tillad notifikationer</string>
@@ -247,7 +247,7 @@
     <string name="onboarding_settings_hint">Åbn Indstillinger fra menuen øverst til højre for at tilpasse MasGel Music.</string>
     <string name="onboarding_no_saved_accounts">Der blev ikke fundet nogen tilknyttede konti.</string>
     <string name="onboarding_account_picture">Profilbillede for %1$s</string>
-    <string name="onboarding_backup_picker_title">Gendan Metrolist-sikkerhedskopi</string>
+    <string name="onboarding_backup_picker_title">Gendan MasGel Music-sikkerhedskopi</string>
     <string name="onboarding_backup_picker_error">Kunne ikke åbne vælgeren til sikkerhedskopier: %1$s</string>
     <string name="onboarding_backup_restore_failed">Gendannelse mislykkedes: %1$s</string>
     <string name="new_badge">Ny</string>
@@ -591,7 +591,7 @@
     <string name="add_anyway">Tilføj alligevel</string>
     <string name="play_next_desc">Føj øverst i din kø</string>
     <string name="lyrics_provider_better_lyrics_description">Ordsynkroniseret TTML med sangroller, korstemmer og translitterationer, når de er tilgængelige</string>
-    <string name="restoring_backup">Gendanner din sikkerhedskopi…\nMetrolist genstarter automatisk.</string>
+    <string name="restoring_backup">Gendanner din sikkerhedskopi…\nMasGel Music genstarter automatisk.</string>
     <string name="settings_library_grid_columns">Kolonner i bibliotekets gitter</string>
     <string name="spotify_import_alert_title">Spotify-import</string>
     <string name="ai_provider">Udbyder</string>
@@ -716,7 +716,7 @@
     <string name="restore_hidden_item_title">Vis igen?</string>
     <string name="updates_notifications">Notifikationer om opdateringer</string>
     <string name="csv_first_row_header">Første række indeholder kolonneoverskrifter</string>
-    <string name="backup_picker_title">Gendan Metrolist-sikkerhedskopi</string>
+    <string name="backup_picker_title">Gendan MasGel Music-sikkerhedskopi</string>
     <string name="cache_size_warning_message">Den nye cachegrænse er lavere end det aktuelle forbrug (%1$s). Appen kan fjerne nogle filer fra %2$s for at overholde den nye grænse. Vil du fortsætte?</string>
     <string name="downloading">Downloader</string>
     <string name="device_connect_device_type_desktop">Computer</string>
@@ -887,7 +887,7 @@
     <string name="export_as_format">Eksportér som »%1$s«</string>
     <string name="statistics_share">Del lyttestatistik</string>
     <string name="recognition_no_match_message">Vi kunne ikke genkende denne sang.</string>
-    <string name="backup_restore_import_desc">Gendan en Metrolist-sikkerhedskopi. Appen genstarter, når gendannelsen er gennemført.</string>
+    <string name="backup_restore_import_desc">Gendan en MasGel Music-sikkerhedskopi. Appen genstarter, når gendannelsen er gennemført.</string>
     <string name="settings_localization">Sprog og region</string>
     <string name="lyrics_text_size">Skriftstørrelse for sangtekster</string>
     <string name="device_connect_unshareable_queue">Køen indeholder lokale filer og kan ikke deles.</string>
@@ -1085,7 +1085,7 @@
     <string name="statistics_date_range">%1$s til %2$s</string>
     <string name="import_default_imported_playlist_title">Importeret afspilningsliste</string>
     <string name="language_arabic">Arabisk</string>
-    <string name="restore_in_progress">Gendanner din sikkerhedskopi…\nMetrolist genstarter automatisk.</string>
+    <string name="restore_in_progress">Gendanner din sikkerhedskopi…\nMasGel Music genstarter automatisk.</string>
     <string name="menu_select_all">Vælg alle</string>
     <string name="enable_landscape_scaling">Skalering i liggende format</string>
     <string name="listen_together_pending_suggestions">Forslag, der afventer godkendelse</string>
@@ -2156,7 +2156,7 @@
     <string name="removed_from_library">Fjernet fra biblioteket</string>
     <string name="top_playlist_subtitle">Baseret på din afspilningshistorik</string>
     <string name="listen_together_host_action">Vær vært</string>
-    <string name="restore_backup_desc">Importér en Metrolist-sikkerhedskopi fra Android eller computer, og genstart</string>
+    <string name="restore_backup_desc">Importér en MasGel Music-sikkerhedskopi fra Android eller computer, og genstart</string>
     <string name="spotify_login_waiting">Venter på Spotify-login…</string>
     <string name="no_episode_description">Der er ingen beskrivelse af denne episode.</string>
     <string name="album_order_original">Albummets rækkefølge</string>
@@ -2221,7 +2221,7 @@
     <string name="duration">Varighed</string>
     <string name="action_login">Log ind</string>
     <string name="token_login_sensitive_warning_generic">Del IKKE dit token.</string>
-    <string name="credits_license_desc">Metrolist er udgivet under GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music er udgivet under GPL-3.0</string>
     <string name="update_pending">Opdatering afventer</string>
     <string name="token_login_title">Logintoken</string>
     <string name="metroeq_preset_rock">Rock</string>
@@ -2315,7 +2315,7 @@
     <string name="switch_youtube_channel">Skift YouTube-kanal</string>
     <string name="android_auto_pinned_playlists_count">Fastgjort: %1$d af %2$d</string>
     <string name="done">Færdig</string>
-    <string name="create_backup_dialog_title">Opret Metrolist-sikkerhedskopi</string>
+    <string name="create_backup_dialog_title">Opret MasGel Music-sikkerhedskopi</string>
     <string name="menu_back">Tilbage</string>
     <string name="spotify_session_read_failed">Kunne ikke læse Spotify-sessionen.</string>
     <string name="unknown_artist">Ukendt kunstner</string>
@@ -2476,7 +2476,7 @@
     <string name="automatic_backup_daily">Dagligt</string>
     <string name="automatic_backup_weekly">Ugentligt</string>
     <string name="automatic_backup_monthly">Månedligt</string>
-    <string name="automatic_backup_location">Sikkerhedskopierne bliver på denne enhed. Mobilstyresystemer kan udskyde sikkerhedskopieringen. På computeren sker den, mens Metrolist er åben.</string>
+    <string name="automatic_backup_location">Sikkerhedskopierne bliver på denne enhed. Mobilstyresystemer kan udskyde sikkerhedskopieringen. På computeren sker den, mens MasGel Music er åben.</string>
     <string name="automatic_backup_restore">Gendan en automatisk sikkerhedskopi</string>
     <string name="automatic_backup_restore_empty">Der er ingen tilgængelige automatiske sikkerhedskopier.</string>
     <string name="automatic_backup_restore_desc">Vælg en gemt automatisk sikkerhedskopi, du vil gendanne.</string>

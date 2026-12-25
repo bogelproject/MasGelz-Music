@@ -251,7 +251,7 @@
     <string name="open_github_profile">GitHub-profiel openen</string>
     <string name="sponsor_developer">Sponsor ontwikkelaar</string>
     <string name="credits_license_name">Licentie</string>
-    <string name="credits_license_desc">Metrolist valt onder de GPL-3.0-licentie.</string>
+    <string name="credits_license_desc">MasGel Music valt onder de GPL-3.0-licentie.</string>
     <string name="devmode_already_active" translatable="true">Ontwikkelaarsmodus is al actief</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Luister naar MasGel Music</string>
@@ -421,11 +421,11 @@
         <item quantity="other">%1$d nummers geïmporteerd</item>
     </plurals>
     <string name="backup_restore_export_desc">Exporteer instellingen, de bibliotheekdatabase, afspeellijsten, likes en geschiedenis naar een zipbestand</string>
-    <string name="backup_restore_import_desc">Herstel een Metrolist-reservekopie. De app start opnieuw na een geslaagd herstel.</string>
+    <string name="backup_restore_import_desc">Herstel een MasGel Music-reservekopie. De app start opnieuw na een geslaagd herstel.</string>
     <string name="backup_restore_busy">Bezig…</string>
     <string name="backup_sensitive_title">Back-up met gevoelige gegevens</string>
     <string name="backup_sensitive_message">Reservekopieën bevatten je API-sleutels, inloggegevens, authenticatiecookies, sessietokens en andere gevoelige informatie. Iedereen met dit bestand kan toegang krijgen tot je accounts. Bewaar het veilig en deel het nooit.</string>
-    <string name="restore_in_progress">Je back-up wordt teruggezet…\nMetrolist start automatisch opnieuw.</string>
+    <string name="restore_in_progress">Je back-up wordt teruggezet…\nMasGel Music start automatisch opnieuw.</string>
     <string name="scrobble_tap_to_disconnect">Tik om de verbinding te verbreken</string>
     <string name="playback_speed_value" translatable="false">%1$sx</string>
     <string name="equalizer">Equalizer</string>
@@ -936,7 +936,7 @@
     <string name="onboarding_migration_title">Je bibliotheek uit versie 13 is hier</string>
     <string name="onboarding_migration_description">We hebben een losse Metrolist-database gevonden. Zet afspeellijsten, geschiedenis, likes en bibliotheekgegevens op hun huidige locatie over. Als het overzetten mislukt, kun je de oorspronkelijke database herstellen.</string>
     <string name="onboarding_migration_complete_title">Je account is overgezet</string>
-    <string name="onboarding_migration_complete_description">Je account, afspeellijsten, geschiedenis, likes en bibliotheekgegevens zijn beschikbaar in deze versie van Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Je account, afspeellijsten, geschiedenis, likes en bibliotheekgegevens zijn beschikbaar in deze versie van MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Help MasGel Music te verbeteren</string>
     <string name="onboarding_crash_reports_description">Deel desgewenst diagnostische gegevens via Sentry om ons te helpen problemen op te sporen en op te lossen. Je kunt dit altijd wijzigen in Instellingen.</string>
     <string name="onboarding_notifications_title">Meldingen toestaan</string>
@@ -1230,8 +1230,8 @@
     <string name="theme_color_rose">Roze</string>
     <string name="theme_color_red">Rood</string>
     <string name="theme_color_gold">Goud</string>
-    <string name="backup_unsupported_format">De indeling van deze reservekopie wordt niet ondersteund door deze versie van Metrolist.</string>
-    <string name="backup_unsupported_database">De databaseversie in deze reservekopie wordt niet ondersteund door deze versie van Metrolist.</string>
+    <string name="backup_unsupported_format">De indeling van deze reservekopie wordt niet ondersteund door deze versie van MasGel Music.</string>
+    <string name="backup_unsupported_database">De databaseversie in deze reservekopie wordt niet ondersteund door deze versie van MasGel Music.</string>
     <string name="backup_too_large">De reservekopie overschrijdt de ondersteunde grootte of het maximale aantal items.</string>
     <string name="backup_invalid_data">De reservekopie kon niet worden gelezen of gevalideerd. Deze is mogelijk beschadigd of bevat niet-ondersteunde gegevens.</string>
     <string name="search_history_removal_failed">De zoekgeschiedenis van je account kon niet worden gewist. Probeer het opnieuw wanneer je verbonden bent.</string>
@@ -1242,7 +1242,7 @@
     <string name="top_period_past_year">Afgelopen jaar</string>
     <string name="onboarding_sentry_opt_in">Sentry-rapportage is optioneel en wordt alleen ingeschakeld als je Ja kiest.</string>
     <string name="onboarding_settings_hint">Open Instellingen via het menu rechtsboven om MasGel Music aan te passen.</string>
-    <string name="onboarding_backup_picker_title">Metrolist-reservekopie herstellen</string>
+    <string name="onboarding_backup_picker_title">MasGel Music-reservekopie herstellen</string>
     <string name="onboarding_backup_picker_error">De reservekopiekiezer kon niet worden geopend: %1$s</string>
     <string name="onboarding_backup_restore_failed">Herstellen mislukt: %1$s</string>
     <string name="new_badge">Nieuw</string>
@@ -1438,7 +1438,7 @@
     <string name="follow_agent_positioning_hints">Aanwijzingen voor de positie van de zanger volgen</string>
     <string name="menu_download">Downloaden</string>
     <string name="podcast">Podcast</string>
-    <string name="restoring_backup">Je back-up wordt teruggezet…\nMetrolist start automatisch opnieuw.</string>
+    <string name="restoring_backup">Je back-up wordt teruggezet…\nMasGel Music start automatisch opnieuw.</string>
     <string name="settings_library_grid_columns">Aantal kolommen in het bibliotheekraster</string>
     <string name="settings_home_sections_description">Kies welke onderdelen op de startpagina verschijnen</string>
     <string name="import_provider_spotify_desc">Koppel je account of plak een Spotify-link</string>
@@ -1498,7 +1498,7 @@
     <string name="listen_together_guest_choice_title">Samen Luisteren</string>
     <string name="updates_notifications">Updatemeldingen</string>
     <string name="csv_first_row_header">Eerste rij bevat kolomkoppen</string>
-    <string name="backup_picker_title">Metrolist-back-up terugzetten</string>
+    <string name="backup_picker_title">MasGel Music-back-up terugzetten</string>
     <string name="device_connect_device_type_desktop">Desktop</string>
     <string name="ai_translation_new_desc">Nieuwe vertaling maken</string>
     <string name="scrobble_now_playing">Updates over wat je nu afspeelt</string>
@@ -2219,7 +2219,7 @@
     <string name="settings_more_options">Meer instellingen</string>
     <string name="top_playlist_subtitle">Op basis van je luistergeschiedenis</string>
     <string name="listen_together_host_action">Host</string>
-    <string name="restore_backup_desc">Importeer een Metrolist-back-up van Android of desktop en start opnieuw</string>
+    <string name="restore_backup_desc">Importeer een MasGel Music-back-up van Android of desktop en start opnieuw</string>
     <string name="no_episode_description">Geen beschrijving beschikbaar voor deze aflevering.</string>
     <string name="album_order_original">Albumvolgorde</string>
     <string name="listen_together_enter_code_hint">Vraag je vriend om de code van 8 tekens.</string>
@@ -2302,7 +2302,7 @@
     <string name="enable_landscape_scaling_desc">Pas de schaal van de interface aan voor grotere schermen in liggende stand</string>
     <string name="ai_translation_failed_privacy">AI-vertaling geblokkeerd door privacyinstellingen</string>
     <string name="credits">Met dank aan</string>
-    <string name="create_backup_dialog_title">Metrolist-back-up maken</string>
+    <string name="create_backup_dialog_title">MasGel Music-back-up maken</string>
     <string name="menu_back">Terug</string>
     <string name="settings_artist_icon_source">Bron voor artiestenpictogram</string>
     <string name="menu_view">Beeld</string>
@@ -2551,7 +2551,7 @@
     <string name="automatic_backup_daily">Dagelijks</string>
     <string name="automatic_backup_weekly">Wekelijks</string>
     <string name="automatic_backup_monthly">Maandelijks</string>
-    <string name="automatic_backup_location">Back-ups blijven op dit apparaat. Mobiele besturingssystemen kunnen ze uitstellen. Op de desktop worden back-ups gemaakt terwijl Metrolist geopend is.</string>
+    <string name="automatic_backup_location">Back-ups blijven op dit apparaat. Mobiele besturingssystemen kunnen ze uitstellen. Op de desktop worden back-ups gemaakt terwijl MasGel Music geopend is.</string>
     <string name="automatic_backup_restore">Automatische back-up terugzetten</string>
     <string name="automatic_backup_restore_empty">Er zijn geen automatische back-ups beschikbaar.</string>
     <string name="automatic_backup_restore_desc">Kies een opgeslagen automatische back-up om terug te zetten.</string>

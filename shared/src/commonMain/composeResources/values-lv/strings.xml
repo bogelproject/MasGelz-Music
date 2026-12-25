@@ -210,8 +210,8 @@
     <string name="theme_color_rose">Rozā</string>
     <string name="theme_color_red">Sarkana</string>
     <string name="theme_color_gold">Zeltaina</string>
-    <string name="backup_unsupported_format">Šī Metrolist versija neatbalsta šo dublējuma formātu.</string>
-    <string name="backup_unsupported_database">Šī Metrolist versija neatbalsta šajā dublējumā esošo datubāzes versiju.</string>
+    <string name="backup_unsupported_format">Šī MasGel Music versija neatbalsta šo dublējuma formātu.</string>
+    <string name="backup_unsupported_database">Šī MasGel Music versija neatbalsta šajā dublējumā esošo datubāzes versiju.</string>
     <string name="backup_too_large">Dublējums pārsniedz atbalstīto lielumu vai ierakstu skaita ierobežojumu.</string>
     <string name="backup_invalid_data">Neizdevās nolasīt vai pārbaudīt dublējumu. Tas var būt bojāts vai saturēt neatbalstītus datus.</string>
     <string name="search_history_removal_failed">Neizdevās notīrīt konta meklēšanas vēsturi. Mēģini vēlreiz, kad ir savienojums ar internetu.</string>
@@ -224,7 +224,7 @@
     <string name="onboarding_migration_title">Tava 13. versijas bibliotēka ir šeit</string>
     <string name="onboarding_migration_description">Atrasta atsevišķa Metrolist datubāze. Pārcel atskaņošanas sarakstus, vēsturi, atzīmes “Patīk” un bibliotēkas datus turpat ierīcē. Ja pārcelšana neizdodas, vari atjaunot sākotnējo datubāzi.</string>
     <string name="onboarding_migration_complete_title">Tavs konts ir pārcelts</string>
-    <string name="onboarding_migration_complete_description">Tavs konts, atskaņošanas saraksti, vēsture, atzīmes “Patīk” un bibliotēkas dati ir gatavi lietošanai šajā Metrolist versijā.</string>
+    <string name="onboarding_migration_complete_description">Tavs konts, atskaņošanas saraksti, vēsture, atzīmes “Patīk” un bibliotēkas dati ir gatavi lietošanai šajā MasGel Music versijā.</string>
     <string name="onboarding_crash_reports_title">Palīdzi uzlabot MasGel Music</string>
     <string name="onboarding_crash_reports_description">Ja vēlies, kopīgo diagnostikas datus, izmantojot Sentry, lai palīdzētu mums atrast un novērst problēmas. To jebkurā laikā var mainīt iestatījumos.</string>
     <string name="onboarding_notifications_title">Atļaut paziņojumus</string>
@@ -244,7 +244,7 @@
     <string name="onboarding_settings_hint">Lai pielāgotu MasGel Music, atver iestatījumus izvēlnē augšējā labajā stūrī.</string>
     <string name="onboarding_no_saved_accounts">Netika atrasts neviens saistīts konts.</string>
     <string name="onboarding_account_picture">Lietotāja %1$s profila attēls</string>
-    <string name="onboarding_backup_picker_title">Atjaunot Metrolist dublējumu</string>
+    <string name="onboarding_backup_picker_title">Atjaunot MasGel Music dublējumu</string>
     <string name="onboarding_backup_picker_error">Neizdevās atvērt dublējuma atlasītāju: %1$s</string>
     <string name="onboarding_backup_restore_failed">Atjaunošana neizdevās: %1$s</string>
     <string name="new_badge">Jauns</string>
@@ -530,7 +530,7 @@
     <string name="add_anyway">Tomēr pievienot</string>
     <string name="play_next_desc">Pievienot rindas sākumā</string>
     <string name="lyrics_provider_better_lyrics_description">Pa vārdiem sinhronizēts TTML ar dziedātāju lomām, fona vokālu un transliterāciju, ja šie dati pieejami</string>
-    <string name="restoring_backup">Atjauno datus no dublējuma…\nMetrolist automātiski restartēsies.</string>
+    <string name="restoring_backup">Atjauno datus no dublējuma…\nMasGel Music automātiski restartēsies.</string>
     <string name="settings_library_grid_columns">Bibliotēkas režģa kolonnas</string>
     <string name="spotify_import_alert_title">Importēšana no Spotify</string>
     <string name="ai_provider">Pakalpojuma sniedzējs</string>
@@ -661,7 +661,7 @@
     <string name="restore_hidden_item_title">Rādīt atkal?</string>
     <string name="updates_notifications">Paziņojumi par atjauninājumiem</string>
     <string name="csv_first_row_header">Pirmajā rindā ir virsraksti</string>
-    <string name="backup_picker_title">Atjaunot Metrolist dublējumu</string>
+    <string name="backup_picker_title">Atjaunot MasGel Music dublējumu</string>
     <string name="cache_size_warning_message">Jaunais kešatmiņas ierobežojums ir mazāks par pašlaik aizņemto vietu (%1$s). Lai ievērotu jauno ierobežojumu, lietotne var noņemt dažus failus no %2$s. Turpināt?</string>
     <string name="downloading">Lejupielādē</string>
     <string name="device_connect_device_type_desktop">Dators</string>
@@ -837,7 +837,7 @@
     <string name="export_as_format">Eksportēt kā “%1$s”</string>
     <string name="statistics_share">Kopīgot klausīšanās statistiku</string>
     <string name="recognition_no_match_message">Šo dziesmu neizdevās atpazīt.</string>
-    <string name="backup_restore_import_desc">Atjaunot datus no Metrolist dublējuma. Pēc sekmīgas atjaunošanas lietotne tiks restartēta.</string>
+    <string name="backup_restore_import_desc">Atjaunot datus no MasGel Music dublējuma. Pēc sekmīgas atjaunošanas lietotne tiks restartēta.</string>
     <string name="settings_localization">Valoda un reģions</string>
     <string name="lyrics_text_size">Dziesmas vārdu teksta lielums</string>
     <string name="device_connect_unshareable_queue">Šajā rindā ir lokāli faili, tāpēc to nevar kopīgot.</string>
@@ -1038,7 +1038,7 @@
     <string name="statistics_date_range">%1$s – %2$s</string>
     <string name="import_default_imported_playlist_title">Importēts atskaņošanas saraksts</string>
     <string name="language_arabic">Arābu</string>
-    <string name="restore_in_progress">Atjauno datus no dublējuma…\nMetrolist automātiski restartēsies.</string>
+    <string name="restore_in_progress">Atjauno datus no dublējuma…\nMasGel Music automātiski restartēsies.</string>
     <string name="menu_select_all">Atlasīt visu</string>
     <string name="enable_landscape_scaling">Mērogošana ainavas režīmā</string>
     <string name="listen_together_pending_suggestions">Ieteikumi, kas gaida apstiprinājumu</string>
@@ -2150,7 +2150,7 @@
     <string name="removed_from_library">Noņemts no bibliotēkas</string>
     <string name="top_playlist_subtitle">Pēc tavas atskaņošanas vēstures</string>
     <string name="listen_together_host_action">Vadīt</string>
-    <string name="restore_backup_desc">Importēt Metrolist Android vai datora versijas dublējumu un restartēt lietotni</string>
+    <string name="restore_backup_desc">Importēt MasGel Music Android vai datora versijas dublējumu un restartēt lietotni</string>
     <string name="spotify_login_waiting">Gaida pierakstīšanos pakalpojumā Spotify…</string>
     <string name="no_episode_description">Šai epizodei nav pieejams apraksts.</string>
     <string name="album_order_original">Albuma secība</string>
@@ -2219,7 +2219,7 @@
     <string name="settings_log_directory_summary">Pārlūkot saglabātos žurnālfailus failu pārvaldniekā</string>
     <string name="action_login">Pierakstīties</string>
     <string name="token_login_sensitive_warning_generic">NEKOPĪGO pilnvaru.</string>
-    <string name="credits_license_desc">Uz Metrolist attiecas GPL-3.0 licence</string>
+    <string name="credits_license_desc">Uz MasGel Music attiecas GPL-3.0 licence</string>
     <string name="update_pending">Gaida atjaunināšanu</string>
     <string name="token_login_title">Pierakstīšanās pilnvara</string>
     <string name="metroeq_preset_rock">Roks</string>
@@ -2315,7 +2315,7 @@
     <string name="switch_youtube_channel">Mainīt YouTube kanālu</string>
     <string name="android_auto_pinned_playlists_count">Piesprausti: %1$d no %2$d</string>
     <string name="done">Gatavs</string>
-    <string name="create_backup_dialog_title">Izveidot Metrolist dublējumu</string>
+    <string name="create_backup_dialog_title">Izveidot MasGel Music dublējumu</string>
     <string name="menu_back">Atpakaļ</string>
     <string name="spotify_session_read_failed">Neizdevās nolasīt Spotify sesiju.</string>
     <string name="unknown_artist">Nezināms izpildītājs</string>
@@ -2416,7 +2416,7 @@
     <string name="automatic_backup_daily">Katru dienu</string>
     <string name="automatic_backup_weekly">Katru nedēļu</string>
     <string name="automatic_backup_monthly">Katru mēnesi</string>
-    <string name="automatic_backup_location">Dublējumi paliek šajā ierīcē. Mobilās operētājsistēmas var atlikt dublēšanu. Datorā dublēšana notiek, kamēr Metrolist ir atvērta.</string>
+    <string name="automatic_backup_location">Dublējumi paliek šajā ierīcē. Mobilās operētājsistēmas var atlikt dublēšanu. Datorā dublēšana notiek, kamēr MasGel Music ir atvērta.</string>
     <string name="automatic_backup_restore">Atjaunot no automātiskā dublējuma</string>
     <string name="automatic_backup_restore_empty">Nav pieejamu automātisko dublējumu.</string>
     <string name="automatic_backup_restore_desc">Izvēlies saglabātu automātisko dublējumu, no kura atjaunot datus.</string>

@@ -14,11 +14,11 @@ import com.metrolist.shared.settings.Settings
 
 val MetrolistShapes =
     Shapes(
-        extraSmall = RoundedCornerShape(16.dp),
-        small = RoundedCornerShape(20.dp),
-        medium = RoundedCornerShape(24.dp),
-        large = RoundedCornerShape(28.dp),
-        extraLarge = RoundedCornerShape(32.dp),
+        extraSmall = RoundedCornerShape(6.dp),
+        small = RoundedCornerShape(12.dp),
+        medium = RoundedCornerShape(18.dp),
+        large = RoundedCornerShape(22.dp),
+        extraLarge = RoundedCornerShape(28.dp),
     )
 
 private val LegacySmallThumbnailShape = RoundedCornerShape(4.dp)
@@ -26,11 +26,11 @@ private val EnhancedSmallThumbnailShape = RoundedCornerShape(8.dp)
 private val LegacyThumbnailShape = RoundedCornerShape(6.dp)
 private val EnhancedThumbnailShape = RoundedCornerShape(12.dp)
 private val LegacyAlbumArtShape = RoundedCornerShape(16.dp)
-private val EnhancedAlbumArtShape = RoundedCornerShape(32.dp)
+private val EnhancedAlbumArtShape = RoundedCornerShape(20.dp)
 private val LegacyGridCellShape = RoundedCornerShape(ThumbnailCornerRadius)
 
 object ComponentShapes {
-    val CardShape = RoundedCornerShape(20.dp)
+    val CardShape = RoundedCornerShape(16.dp)
     val BottomSheetShape = RoundedCornerShape(topStart = 32.dp, topEnd = 32.dp)
     val SmallThumbnailShape get() = uiEnhanced(LegacySmallThumbnailShape, EnhancedSmallThumbnailShape)
     val ThumbnailShape get() = uiEnhanced(LegacyThumbnailShape, EnhancedThumbnailShape)

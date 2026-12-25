@@ -448,9 +448,9 @@ class Settings(
 
     val isPlayerCastButtonVisible: Boolean
         get() = (castEnabled || deviceConnectEnabled) && showPlayerCastButton
-    var playerBackgroundStyle by preference(PlayerBackgroundStyle.SOLID)
+    var playerBackgroundStyle by preference(PlayerBackgroundStyle.GRADIENT)
     var sliderStyle by preference(SliderStyle.DEFAULT)
-    var sliderTrackThicknessDp by preference(SliderTrackThicknessDpKey, 5f)
+    var sliderTrackThicknessDp by preference(SliderTrackThicknessDpKey, 4f)
     var playbackSpeed by preference(PlaybackSpeedKey, 1f)
     var playbackPitch by preference(PlaybackPitchKey, 1f)
     private var tempoPitchPresetsJson by preference(TempoPitchPresetsJsonKey, "[]")
@@ -479,8 +479,8 @@ class Settings(
     var equalizerEnabled by preference(EqualizerEnabledKey, false)
     var audioBoostDb by preference(AudioBoostDbKey, 0f)
     var playerType by preference(PlayerType.MODERN)
-    var miniPlayerType by preference(MiniPlayerType.EXPRESSIVE)
-    var useRoundedRectPlayButton by preference(false)
+    var miniPlayerType by preference(MiniPlayerType.MODERN)
+    var useRoundedRectPlayButton by preference(true)
     var playerActionsAtBottom by preference(PlayerActionsAtBottomKey, false)
     var monochromePlayerControls by preference(MonochromePlayerControlsKey, false)
     var cropAlbumArt by preference(true)
@@ -493,8 +493,8 @@ class Settings(
     var multilineSongTitles by preference(MultilineSongTitlesKey, false)
     var forceBottomNavBar by preference(ForceBottomNavBarKey, false)
     var slimNavBar by preference(SlimNavBarKey, false)
-    var floatingNavBar by preference(FloatingNavBarKey, false)
-    var floatingTopBar by preference(FloatingTopBarKey, false)
+    var floatingNavBar by preference(FloatingNavBarKey, true)
+    var floatingTopBar by preference(FloatingTopBarKey, true)
     var floatingSearch by preference(false)
     var voiceSearchEnabled by preference(VoiceSearchEnabledKey, true)
 

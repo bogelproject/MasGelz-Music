@@ -267,7 +267,7 @@
     <string name="open_github_profile">Otwórz profil na GitHubie</string>
     <string name="sponsor_developer">Wesprzyj</string>
     <string name="credits_license_name">Licencja</string>
-    <string name="credits_license_desc">Aplikacja Metrolist jest dostępna na licencji GPL-3.0</string>
+    <string name="credits_license_desc">Aplikacja MasGel Music jest dostępna na licencji GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Tryb programisty jest już aktywny</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Słucha MasGel Music</string>
@@ -490,11 +490,11 @@
         <item quantity="other">Zaimportowano %1$d utworów</item>
     </plurals>
     <string name="backup_restore_export_desc">Eksportuj ustawienia, bazę danych biblioteki, playlisty, polubienia i historię odtwarzania do pliku zip</string>
-    <string name="backup_restore_import_desc">Przywróć kopię zapasową Metrolist. Aplikacja uruchomi się ponownie po pomyślnym przywróceniu.</string>
+    <string name="backup_restore_import_desc">Przywróć kopię zapasową MasGel Music. Aplikacja uruchomi się ponownie po pomyślnym przywróceniu.</string>
     <string name="backup_restore_busy">Przetwarzanie…</string>
     <string name="backup_sensitive_title">Kopia zapasowa zawiera poufne dane</string>
     <string name="backup_sensitive_message">Kopie zapasowe zawierają Twoje klucze API, dane logowania do kont, pliki cookie uwierzytelniania, tokeny sesji i inne poufne informacje. Każdy, kto ma ten plik, może uzyskać dostęp do Twoich kont. Przechowuj go w bezpiecznym miejscu i nigdy go nie udostępniaj.</string>
-    <string name="restore_in_progress">Przywracanie kopii zapasowej…\nMetrolist uruchomi się ponownie automatycznie.</string>
+    <string name="restore_in_progress">Przywracanie kopii zapasowej…\nMasGel Music uruchomi się ponownie automatycznie.</string>
     <string name="scrobble_tap_to_disconnect">Stuknij, aby rozłączyć</string>
     <string name="scrobble_enable">Scrobblowanie</string>
     <string name="scrobble_now_playing">Aktualizacje statusu Teraz odtwarzane</string>
@@ -1235,7 +1235,7 @@
     <string name="onboarding_migration_title">Twoja biblioteka v13 jest tutaj</string>
     <string name="onboarding_migration_description">Znaleziono niezależną bazę danych Metrolist. Zmigruj playlisty, historię, polubienia oraz dane biblioteki na miejscu. W razie niepowodzenia migracji możesz odzyskać oryginalną bazę danych.</string>
     <string name="onboarding_migration_complete_title">Twoje konto zostało przeniesione</string>
-    <string name="onboarding_migration_complete_description">Twoje konto, playlisty, historia, polubienia i dane biblioteki są gotowe w tej wersji Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Twoje konto, playlisty, historia, polubienia i dane biblioteki są gotowe w tej wersji MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Pomóż ulepszyć MasGel Music</string>
     <string name="onboarding_crash_reports_description">Udostępnij opcjonalne dane diagnostyczne przez Sentry, aby pomóc nam znaleźć i naprawić problemy. Możesz to zmienić w dowolnym momencie w Ustawieniach.</string>
     <string name="onboarding_notifications_title">Zezwól na powiadomienia</string>
@@ -1465,11 +1465,11 @@
     <string name="create_backup">Utwórz kopię zapasową</string>
     <string name="create_backup_desc">Eksportuj wszystkie ustawienia, konta, dane uwierzytelniające oraz dane biblioteki</string>
     <string name="restore_backup">Przywróć kopię zapasową</string>
-    <string name="restore_backup_desc">Importuj kopię zapasową Metrolist z Androida lub komputera i uruchom ponownie</string>
+    <string name="restore_backup_desc">Importuj kopię zapasową MasGel Music z Androida lub komputera i uruchom ponownie</string>
     <string name="sensitive_backup">Kopia zapasowa zawiera poufne dane</string>
     <string name="restore_backup_confirm">Przywrócić kopię zapasową?</string>
     <string name="restore">Przywróć</string>
-    <string name="restoring_backup">Przywracanie kopii zapasowej…\nMetrolist uruchomi się ponownie automatycznie.</string>
+    <string name="restoring_backup">Przywracanie kopii zapasowej…\nMasGel Music uruchomi się ponownie automatycznie.</string>
     <string name="hidden_items_count">Ukryte elementy (%1$d)</string>
     <string name="hidden_library_items">Ukryte elementy biblioteki</string>
     <string name="delete_playlist_confirm">Usunąć playlistę?</string>
@@ -1477,7 +1477,7 @@
     <string name="privacy_policy">Zapoznaj się z naszą polityką prywatności</string>
     <string name="log_in">Zaloguj</string>
     <string name="restore_from_backup">Przywróć z kopii zapasowej</string>
-    <string name="onboarding_backup_picker_title">Przywróć kopię zapasową Metrolist</string>
+    <string name="onboarding_backup_picker_title">Przywróć kopię zapasową MasGel Music</string>
     <string name="onboarding_backup_picker_error">Nie udało się otworzyć okna wyboru kopii zapasowej: %1$s</string>
     <string name="onboarding_backup_restore_failed">Nie udało się przywrócić: %1$s</string>
     <string name="edit_sidebar">Edytuj pasek boczny</string>
@@ -1576,8 +1576,8 @@
         <item quantity="other">%1$d utworów</item>
     </plurals>
     <string name="app_data">Dane aplikacji</string>
-    <string name="backup_picker_title">Przywróć kopię zapasową Metrolist</string>
-    <string name="create_backup_dialog_title">Utwórz kopię zapasową Metrolist</string>
+    <string name="backup_picker_title">Przywróć kopię zapasową MasGel Music</string>
+    <string name="create_backup_dialog_title">Utwórz kopię zapasową MasGel Music</string>
     <string name="backup_created">Kopia zapasowa utworzona</string>
     <string name="backup_failed">Niepowodzenie tworzenia kopii zapasowej: %1$s</string>
     <string name="could_not_open_file_picker">Nie można otworzyć okna wyboru pliku: %1$s</string>
@@ -2189,8 +2189,8 @@
     <string name="theme_color_rose">Różowy</string>
     <string name="theme_color_red">Czerwony</string>
     <string name="theme_color_gold">Złoty</string>
-    <string name="backup_unsupported_format">Ta wersja Metrolist nie obsługuje formatu tej kopii zapasowej.</string>
-    <string name="backup_unsupported_database">Ta wersja Metrolist nie obsługuje wersji bazy danych zawartej w tej kopii zapasowej.</string>
+    <string name="backup_unsupported_format">Ta wersja MasGel Music nie obsługuje formatu tej kopii zapasowej.</string>
+    <string name="backup_unsupported_database">Ta wersja MasGel Music nie obsługuje wersji bazy danych zawartej w tej kopii zapasowej.</string>
     <string name="backup_too_large">Kopia zapasowa przekracza obsługiwany limit rozmiaru lub liczby wpisów.</string>
     <string name="backup_invalid_data">Nie udało się odczytać lub zweryfikować kopii zapasowej. Może być uszkodzona lub zawierać nieobsługiwane dane.</string>
     <string name="search_history_removal_failed">Nie udało się wyczyścić historii wyszukiwania na koncie. Spróbuj ponownie po nawiązaniu połączenia.</string>
@@ -2683,7 +2683,7 @@
     <string name="android_auto_play_queue">Kolejka wyników wyszukiwania</string>
     <string name="android_auto_play_single_song">Tylko wybrany utwór</string>
     <string name="android_auto_play_radio">Miks radiowy wybranego utworu</string>
-    <string name="automatic_backup_location">Kopie zapasowe pozostają na tym urządzeniu. Mobilne systemy operacyjne mogą opóźniać ich tworzenie. Na komputerach kopie zapasowe są tworzone, gdy aplikacja Metrolist jest otwarta.</string>
+    <string name="automatic_backup_location">Kopie zapasowe pozostają na tym urządzeniu. Mobilne systemy operacyjne mogą opóźniać ich tworzenie. Na komputerach kopie zapasowe są tworzone, gdy aplikacja MasGel Music jest otwarta.</string>
     <string name="automatic_backup_restore">Przywróć automatyczną kopię zapasową</string>
     <string name="automatic_backup_restore_empty">Brak dostępnych automatycznych kopii zapasowych.</string>
     <string name="automatic_backup_restore_desc">Wybierz zapisaną automatyczną kopię zapasową do przywrócenia.</string>

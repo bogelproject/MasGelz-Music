@@ -274,7 +274,7 @@
     <string name="open_website">باز کردن وب‌سایت</string>
     <string name="open_github_profile">باز کردن نمایهٔ GitHub</string>
     <string name="credits_license_name">مجوز</string>
-    <string name="credits_license_desc">Metrolist با مجوز GPL-3.0 منتشر می‌شود</string>
+    <string name="credits_license_desc">MasGel Music با مجوز GPL-3.0 منتشر می‌شود</string>
     <string name="devmode_already_active" translatable="true">حالت برنامه‌نویسی از قبل فعال شده است</string>
     <string name="discord_listen_to_metrolist">گوش دادن به MasGel Music</string>
     <string name="discord_login_description">اتصال حساب Discord</string>
@@ -475,8 +475,8 @@
     <string name="theme_color_rose">صورتی</string>
     <string name="theme_color_red">قرمز</string>
     <string name="theme_color_gold">طلایی</string>
-    <string name="backup_unsupported_format">این نسخه از Metrolist از قالب این نسخهٔ پشتیبان پشتیبانی نمی‌کند.</string>
-    <string name="backup_unsupported_database">این نسخه از Metrolist از نسخهٔ پایگاه دادهٔ این پشتیبان پشتیبانی نمی‌کند.</string>
+    <string name="backup_unsupported_format">این نسخه از MasGel Music از قالب این نسخهٔ پشتیبان پشتیبانی نمی‌کند.</string>
+    <string name="backup_unsupported_database">این نسخه از MasGel Music از نسخهٔ پایگاه دادهٔ این پشتیبان پشتیبانی نمی‌کند.</string>
     <string name="backup_too_large">حجم یا تعداد مدخل‌های نسخهٔ پشتیبان از حد مجاز بیشتر است.</string>
     <string name="backup_invalid_data">خواندن یا اعتبارسنجی نسخهٔ پشتیبان ممکن نشد. شاید آسیب دیده باشد یا داده‌های پشتیبانی‌نشده داشته باشد.</string>
     <string name="search_history_removal_failed">پاک کردن سابقهٔ جستجوی حساب ممکن نشد. پس از اتصال دوباره تلاش کنید.</string>
@@ -489,7 +489,7 @@
     <string name="onboarding_migration_title">مجموعهٔ نسخهٔ ۱۳ شما اینجاست</string>
     <string name="onboarding_migration_description">یک پایگاه دادهٔ مستقل Metrolist پیدا کردیم. فهرست‌پخش‌ها، تاریخچه، آهنگ‌های پسندیده‌شده و داده‌های مجموعه را در همین محل منتقل کنید. اگر انتقال ناموفق باشد، می‌توانید پایگاه دادهٔ اصلی را بازیابی کنید.</string>
     <string name="onboarding_migration_complete_title">حساب شما منتقل شد</string>
-    <string name="onboarding_migration_complete_description">حساب، فهرست‌پخش‌ها، تاریخچه، آهنگ‌های پسندیده‌شده و داده‌های مجموعهٔ شما در این نسخه از Metrolist آماده‌اند.</string>
+    <string name="onboarding_migration_complete_description">حساب، فهرست‌پخش‌ها، تاریخچه، آهنگ‌های پسندیده‌شده و داده‌های مجموعهٔ شما در این نسخه از MasGel Music آماده‌اند.</string>
     <string name="onboarding_crash_reports_title">به بهبود MasGel Music کمک کنید</string>
     <string name="onboarding_crash_reports_description">برای کمک به پیدا کردن و رفع مشکلات، داده‌های عیب‌یابی را به‌صورت اختیاری از طریق Sentry به اشتراک بگذارید. می‌توانید هر زمان این گزینه را در تنظیمات تغییر دهید.</string>
     <string name="onboarding_notifications_title">اجازهٔ اعلان‌ها</string>
@@ -509,7 +509,7 @@
     <string name="onboarding_settings_hint">برای شخصی‌سازی MasGel Music، تنظیمات را از منوی بالا سمت راست باز کنید.</string>
     <string name="onboarding_no_saved_accounts">هیچ حساب پیوندخورده‌ای پیدا نشد.</string>
     <string name="onboarding_account_picture">تصویر نمایهٔ %1$s</string>
-    <string name="onboarding_backup_picker_title">بازیابی پشتیبان Metrolist</string>
+    <string name="onboarding_backup_picker_title">بازیابی پشتیبان MasGel Music</string>
     <string name="onboarding_backup_picker_error">باز کردن انتخابگر پشتیبان ممکن نشد: %1$s</string>
     <string name="onboarding_backup_restore_failed">بازیابی ناموفق بود: %1$s</string>
     <string name="new_badge">جدید</string>
@@ -807,7 +807,7 @@
     <string name="podcast">پادکست</string>
     <string name="play_next_desc">افزودن به ابتدای صف شما</string>
     <string name="lyrics_provider_better_lyrics_description">متن TTML با زمان‌بندی واژه‌به‌واژه و در صورت وجود، نقش خوانندگان، هم‌خوانی و نویسه‌گردانی</string>
-    <string name="restoring_backup">در حال بازیابی نسخهٔ پشتیبان شما…\nMetrolist خودکار دوباره راه‌اندازی می‌شود.</string>
+    <string name="restoring_backup">در حال بازیابی نسخهٔ پشتیبان شما…\nMasGel Music خودکار دوباره راه‌اندازی می‌شود.</string>
     <string name="settings_library_grid_columns">ستون‌های نمای شبکه‌ای مجموعه</string>
     <string name="spotify_import_alert_title">وارد کردن از Spotify</string>
     <string name="ai_provider">ارائه‌دهنده</string>
@@ -924,7 +924,7 @@
     <string name="restore_hidden_item_title">دوباره نمایش داده شود؟</string>
     <string name="updates_notifications">اعلان‌های به‌روزرسانی</string>
     <string name="csv_first_row_header">ردیف اول سرستون است</string>
-    <string name="backup_picker_title">بازیابی پشتیبان Metrolist</string>
+    <string name="backup_picker_title">بازیابی پشتیبان MasGel Music</string>
     <string name="cache_size_warning_message">سقف جدید حافظهٔ پنهان از میزان مصرف فعلی (%1$s) کمتر است. برنامه ممکن است برای رعایت سقف جدید، برخی فایل‌ها را از %2$s حذف کند. ادامه می‌دهید؟</string>
     <string name="device_connect_device_type_desktop">دسکتاپ</string>
     <string name="scrobble_enable">ثبت آهنگ‌های پخش‌شده</string>
@@ -1079,7 +1079,7 @@
     <string name="export_as_format">خروجی گرفتن با نام «%1$s»</string>
     <string name="statistics_share">اشتراک‌گذاری آمار شنیدن</string>
     <string name="recognition_no_match_message">نتوانستیم این آهنگ را شناسایی کنیم.</string>
-    <string name="backup_restore_import_desc">بازیابی نسخهٔ پشتیبان Metrolist. پس از بازیابی موفق، برنامه دوباره راه‌اندازی می‌شود.</string>
+    <string name="backup_restore_import_desc">بازیابی نسخهٔ پشتیبان MasGel Music. پس از بازیابی موفق، برنامه دوباره راه‌اندازی می‌شود.</string>
     <string name="settings_localization">زبان و منطقه</string>
     <string name="device_connect_unshareable_queue">این صف حاوی فایل‌های محلی است و نمی‌توان آن را به اشتراک گذاشت.</string>
     <string name="settings_history_playlists_desc">بر اساس سابقهٔ شنیدن شما فهرست‌پخش‌های هفتگی و ماهانه بساز. این فهرست‌ها خودکار به‌روز می‌شوند و در مجموعهٔ شما نمایش داده می‌شوند.</string>
@@ -1261,7 +1261,7 @@
     <string name="statistics_date_range">%1$s تا %2$s</string>
     <string name="import_default_imported_playlist_title">فهرست‌پخش واردشده</string>
     <string name="language_arabic">عربی</string>
-    <string name="restore_in_progress">در حال بازیابی نسخهٔ پشتیبان شما…\nMetrolist خودکار دوباره راه‌اندازی می‌شود.</string>
+    <string name="restore_in_progress">در حال بازیابی نسخهٔ پشتیبان شما…\nMasGel Music خودکار دوباره راه‌اندازی می‌شود.</string>
     <string name="menu_select_all">انتخاب همه</string>
     <string name="enable_landscape_scaling">مقیاس در حالت افقی</string>
     <string name="listen_together_pending_suggestions">پیشنهادهای در انتظار تأیید</string>
@@ -2197,7 +2197,7 @@
     <string name="removed_from_library">از مجموعه حذف شد</string>
     <string name="top_playlist_subtitle">بر اساس سابقهٔ پخش شما</string>
     <string name="listen_together_host_action">میزبانی</string>
-    <string name="restore_backup_desc">وارد کردن نسخهٔ پشتیبان اندروید یا دسکتاپ Metrolist و راه‌اندازی مجدد</string>
+    <string name="restore_backup_desc">وارد کردن نسخهٔ پشتیبان اندروید یا دسکتاپ MasGel Music و راه‌اندازی مجدد</string>
     <string name="spotify_login_waiting">در انتظار ورود به Spotify…</string>
     <string name="no_episode_description">توضیحاتی برای این قسمت در دسترس نیست.</string>
     <string name="album_order_original">ترتیب آلبوم</string>
@@ -2335,7 +2335,7 @@
     <string name="switch_youtube_channel">تغییر کانال YouTube</string>
     <string name="android_auto_pinned_playlists_count">سنجاق‌شده: %1$d از %2$d</string>
     <string name="done">انجام شد</string>
-    <string name="create_backup_dialog_title">ایجاد نسخهٔ پشتیبان Metrolist</string>
+    <string name="create_backup_dialog_title">ایجاد نسخهٔ پشتیبان MasGel Music</string>
     <string name="menu_back">بازگشت</string>
     <string name="spotify_session_read_failed">خواندن نشست Spotify ممکن نبود.</string>
     <string name="unknown_artist">هنرمند ناشناخته</string>
@@ -2476,7 +2476,7 @@
     <string name="automatic_backup_daily">روزانه</string>
     <string name="automatic_backup_weekly">هفتگی</string>
     <string name="automatic_backup_monthly">ماهانه</string>
-    <string name="automatic_backup_location">نسخه‌های پشتیبان در همین دستگاه می‌مانند. سیستم‌عامل‌های همراه ممکن است پشتیبان‌گیری را به تعویق بیندازند. در دسکتاپ، پشتیبان‌گیری هنگام باز بودن Metrolist انجام می‌شود.</string>
+    <string name="automatic_backup_location">نسخه‌های پشتیبان در همین دستگاه می‌مانند. سیستم‌عامل‌های همراه ممکن است پشتیبان‌گیری را به تعویق بیندازند. در دسکتاپ، پشتیبان‌گیری هنگام باز بودن MasGel Music انجام می‌شود.</string>
     <string name="automatic_backup_restore">بازیابی نسخهٔ پشتیبان خودکار</string>
     <string name="automatic_backup_restore_empty">نسخهٔ پشتیبان خودکاری در دسترس نیست.</string>
     <string name="automatic_backup_restore_desc">برای بازیابی، یکی از نسخه‌های پشتیبان خودکار ذخیره‌شده را انتخاب کنید.</string>

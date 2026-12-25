@@ -253,7 +253,7 @@
     <string name="open_github_profile">Otvoriť profil na GitHube</string>
     <string name="sponsor_developer">Podporiť vývojára</string>
     <string name="credits_license_name">Licencia</string>
-    <string name="credits_license_desc">Na Metrolist sa vzťahuje licencia GPL-3.0</string>
+    <string name="credits_license_desc">Na MasGel Music sa vzťahuje licencia GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Režim vývojára je už aktívny</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Vypočujte si MasGel Music</string>
@@ -480,7 +480,7 @@
     <string name="app_font_applied">Používa sa %1$s</string>
     <string name="app_font_picker_desc">Vyberte súbor TTF alebo OTF. Aplikácia MasGel Music ho skopíruje do svojho súkromného úložiska.</string>
     <string name="android_auto_pinned_playlist_mode">Prehrávanie playlistov</string>
-    <string name="restore_in_progress">Obnovovanie zálohy…\nMetrolist sa automaticky reštartuje.</string>
+    <string name="restore_in_progress">Obnovovanie zálohy…\nMasGel Music sa automaticky reštartuje.</string>
     <string name="privacy_blocklists">Zoznamy blokovaných položiek</string>
     <string name="appearance_show_home_tab">Zobraziť kartu Domov</string>
     <string name="appearance_show_uploaded_playlist">Zobraziť playlist nahraných skladieb</string>
@@ -524,7 +524,7 @@
     <string name="android_auto_driving_playlists">Playlisty na jazdu</string>
     <string name="spotify_login_page_failed">Nepodarilo sa načítať prihlásenie do Spotify: %1$s</string>
     <string name="backup_restore_export_desc">Exportujte nastavenia, databázu knižnice, playlisty, obľúbené skladby a históriu do súboru zip</string>
-    <string name="backup_restore_import_desc">Obnovte zálohu aplikácie Metrolist. Po úspešnom obnovení sa aplikácia reštartuje.</string>
+    <string name="backup_restore_import_desc">Obnovte zálohu aplikácie MasGel Music. Po úspešnom obnovení sa aplikácia reštartuje.</string>
     <string name="restore_error_unknown">Nie sú k dispozícii žiadne ďalšie podrobnosti.</string>
     <string name="restore_stage_reading_backup">Čítanie súboru zálohy</string>
     <string name="restore_stage_reading_settings">Načítavanie starších nastavení</string>
@@ -636,10 +636,10 @@
     <string name="updates_notification_title">MasGel Music %1$s je pripravený</string>
     <string name="updates_notification_text">Ťuknutím stiahnete a nainštalujete aktualizáciu</string>
     <string name="updates_channel_name">Aktualizácie aplikácie</string>
-    <string name="updates_channel_description">Oznámenia o nových verziách Metrolistu</string>
+    <string name="updates_channel_description">Oznámenia o nových verziách MasGel Musicu</string>
     <string name="updates_download_failed">Aktualizáciu sa nepodarilo stiahnuť.</string>
     <string name="updates_release_unavailable">Toto vydanie neobsahuje kompatibilný súbor APK.</string>
-    <string name="updates_release_notes_title">Čo je nové v Metroliste %1$s</string>
+    <string name="updates_release_notes_title">Čo je nové v MasGel Musice %1$s</string>
     <string name="device_connect_title">Pripojenie zariadenia</string>
     <string name="device_connect_summary">Spárujte dôveryhodné zariadenia vo svojej lokálnej sieti. Pripojenia sú šifrované.</string>
     <string name="device_connect_beta">Beta</string>
@@ -867,8 +867,8 @@
     <string name="theme_color_rose">Ružová</string>
     <string name="theme_color_red">Červená</string>
     <string name="theme_color_gold">Zlatá</string>
-    <string name="backup_unsupported_format">Táto verzia aplikácie Metrolist nepodporuje tento formát zálohy.</string>
-    <string name="backup_unsupported_database">Táto verzia aplikácie Metrolist nepodporuje verziu databázy v tejto zálohe.</string>
+    <string name="backup_unsupported_format">Táto verzia aplikácie MasGel Music nepodporuje tento formát zálohy.</string>
+    <string name="backup_unsupported_database">Táto verzia aplikácie MasGel Music nepodporuje verziu databázy v tejto zálohe.</string>
     <string name="backup_too_large">Záloha prekračuje podporovanú veľkosť alebo počet položiek.</string>
     <string name="backup_invalid_data">Zálohu sa nepodarilo prečítať alebo overiť. Môže byť poškodená alebo obsahovať nepodporované údaje.</string>
     <string name="search_history_removal_failed">Históriu vyhľadávania účtu sa nepodarilo vymazať. Skúste to znova po pripojení.</string>
@@ -881,7 +881,7 @@
     <string name="onboarding_migration_title">Vaša knižnica z verzie 13 je tu</string>
     <string name="onboarding_migration_description">Našli sme samostatnú databázu aplikácie Metrolist. Preneste playlisty, históriu, obľúbené skladby a údaje knižnice priamo v nej. Ak prenos zlyhá, môžete obnoviť pôvodnú databázu.</string>
     <string name="onboarding_migration_complete_title">Váš účet bol prenesený</string>
-    <string name="onboarding_migration_complete_description">Váš účet, playlisty, história, obľúbené skladby a údaje knižnice sú pripravené v tejto verzii aplikácie Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Váš účet, playlisty, história, obľúbené skladby a údaje knižnice sú pripravené v tejto verzii aplikácie MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Pomôžte zlepšiť MasGel Music</string>
     <string name="onboarding_crash_reports_description">Dobrovoľne zdieľajte diagnostické údaje cez Sentry a pomôžte nám nájsť a opraviť problémy. Túto voľbu môžete kedykoľvek zmeniť v Nastaveniach.</string>
     <string name="onboarding_notifications_title">Povoliť upozornenia</string>
@@ -898,7 +898,7 @@
     <string name="onboarding_finish_description">Nastavenie je dokončené. Začnite počúvať alebo najprv preneste svoj účet a údaje.</string>
     <string name="onboarding_settings_hint">Ak chcete prispôsobiť MasGel Music, otvorte Nastavenia z ponuky vpravo hore.</string>
     <string name="onboarding_account_picture">Profilový obrázok používateľa %1$s</string>
-    <string name="onboarding_backup_picker_title">Obnoviť zálohu aplikácie Metrolist</string>
+    <string name="onboarding_backup_picker_title">Obnoviť zálohu aplikácie MasGel Music</string>
     <string name="onboarding_backup_picker_error">Nepodarilo sa otvoriť výber zálohy: %1$s</string>
     <string name="onboarding_backup_restore_failed">Obnovenie zlyhalo: %1$s</string>
     <string name="new_badge">Nové</string>
@@ -1316,7 +1316,7 @@
     <string name="ai_translation_failed">Preklad pomocou AI zlyhal</string>
     <string name="follow_agent_positioning_hints">Riadiť sa pokynmi na umiestnenie podľa speváka</string>
     <string name="play_next_desc">Pridať na začiatok poradia</string>
-    <string name="restoring_backup">Obnovujú sa údaje zo zálohy…\nMetrolist sa automaticky reštartuje.</string>
+    <string name="restoring_backup">Obnovujú sa údaje zo zálohy…\nMasGel Music sa automaticky reštartuje.</string>
     <string name="settings_library_grid_columns">Počet stĺpcov mriežky knižnice</string>
     <string name="spotify_import_alert_title">Import zo Spotify</string>
     <string name="ai_provider">Poskytovateľ</string>
@@ -1393,7 +1393,7 @@
     <string name="updates_digest_failed">Kontrolný súčet stiahnutej aktualizácie sa nezhoduje s kontrolným súčtom na GitHube.</string>
     <string name="restore_hidden_item_title">Znova zobraziť?</string>
     <string name="csv_first_row_header">Prvý riadok je hlavička</string>
-    <string name="backup_picker_title">Obnoviť zálohu aplikácie Metrolist</string>
+    <string name="backup_picker_title">Obnoviť zálohu aplikácie MasGel Music</string>
     <string name="cache_size_warning_message">Nový limit medzipamäte je nižší ako aktuálne využitie (%1$s). Aplikácia môže odstrániť niektoré súbory z %2$s, aby dodržala nový limit. Pokračovať?</string>
     <string name="blocked_songs_desc">Obnoviť skladby, ktoré ste zablokovali alebo označili ako Nepáči sa mi</string>
     <string name="ai_translation_new_desc">Vytvoriť nový preklad</string>
@@ -2238,7 +2238,7 @@
     <string name="removed_from_library">Odstránené z knižnice</string>
     <string name="top_playlist_subtitle">Podľa vašej histórie prehrávania</string>
     <string name="listen_together_host_action">Vytvoriť miestnosť</string>
-    <string name="restore_backup_desc">Importovať zálohu aplikácie Metrolist z Androidu alebo počítača a reštartovať aplikáciu</string>
+    <string name="restore_backup_desc">Importovať zálohu aplikácie MasGel Music z Androidu alebo počítača a reštartovať aplikáciu</string>
     <string name="spotify_login_waiting">Čaká sa na prihlásenie do Spotify…</string>
     <string name="no_episode_description">Táto epizóda nemá opis.</string>
     <string name="album_order_original">Poradie na albume</string>
@@ -2337,7 +2337,7 @@
     <string name="ai_translation_failed_privacy">Nastavenia súkromia zablokovali preklad pomocou AI</string>
     <string name="lyrics_provider_lyrics_plus_description">Zdroj využívajúci viacero služieb s časovaním slov alebo riadkov, rozlíšením spevákov, sprievodnými vokálmi a transliteráciami</string>
     <string name="switch_youtube_channel">Prepnúť kanál YouTube</string>
-    <string name="create_backup_dialog_title">Vytvoriť zálohu aplikácie Metrolist</string>
+    <string name="create_backup_dialog_title">Vytvoriť zálohu aplikácie MasGel Music</string>
     <string name="menu_back">Späť</string>
     <string name="spotify_session_read_failed">Údaje o relácii Spotify sa nepodarilo prečítať.</string>
     <string name="unknown_artist">Neznámy interpret</string>
@@ -2513,7 +2513,7 @@
     <string name="automatic_backup_daily">Denne</string>
     <string name="automatic_backup_weekly">Týždenne</string>
     <string name="automatic_backup_monthly">Mesačne</string>
-    <string name="automatic_backup_location">Zálohy zostávajú v tomto zariadení. Mobilné operačné systémy môžu zálohovanie odložiť. Na počítači sa zálohy vytvárajú, keď je Metrolist otvorený.</string>
+    <string name="automatic_backup_location">Zálohy zostávajú v tomto zariadení. Mobilné operačné systémy môžu zálohovanie odložiť. Na počítači sa zálohy vytvárajú, keď je MasGel Music otvorený.</string>
     <string name="automatic_backup_restore">Obnoviť z automatickej zálohy</string>
     <string name="automatic_backup_restore_empty">Nie sú k dispozícii žiadne automatické zálohy.</string>
     <string name="automatic_backup_restore_desc">Vyberte uloženú automatickú zálohu, z ktorej chcete obnoviť údaje.</string>

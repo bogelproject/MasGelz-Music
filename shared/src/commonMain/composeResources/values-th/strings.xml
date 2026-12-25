@@ -378,8 +378,8 @@
     <string name="theme_color_rose">ชมพู</string>
     <string name="theme_color_red">แดง</string>
     <string name="theme_color_gold">ทอง</string>
-    <string name="backup_unsupported_format">Metrolist เวอร์ชันนี้ไม่รองรับรูปแบบข้อมูลสำรองนี้</string>
-    <string name="backup_unsupported_database">Metrolist เวอร์ชันนี้ไม่รองรับเวอร์ชันฐานข้อมูลในข้อมูลสำรองนี้</string>
+    <string name="backup_unsupported_format">MasGel Music เวอร์ชันนี้ไม่รองรับรูปแบบข้อมูลสำรองนี้</string>
+    <string name="backup_unsupported_database">MasGel Music เวอร์ชันนี้ไม่รองรับเวอร์ชันฐานข้อมูลในข้อมูลสำรองนี้</string>
     <string name="backup_too_large">ข้อมูลสำรองมีขนาดหรือจำนวนรายการเกินขีดจำกัดที่รองรับ</string>
     <string name="backup_invalid_data">อ่านหรือตรวจสอบข้อมูลสำรองไม่ได้ ไฟล์อาจเสียหายหรือมีข้อมูลที่ไม่รองรับ</string>
     <string name="search_history_removal_failed">ล้างประวัติการค้นหาของบัญชีไม่ได้ โปรดลองอีกครั้งเมื่อเชื่อมต่อแล้ว</string>
@@ -392,7 +392,7 @@
     <string name="onboarding_migration_title">คลังจาก v13 ของคุณอยู่ที่นี่</string>
     <string name="onboarding_migration_description">เราพบฐานข้อมูล Metrolist แบบแยก ย้ายเพลย์ลิสต์ ประวัติ เพลงที่ถูกใจ และข้อมูลคลังในตำแหน่งเดิมได้ คุณสามารถกู้คืนฐานข้อมูลต้นฉบับได้หากการย้ายล้มเหลว</string>
     <string name="onboarding_migration_complete_title">ย้ายบัญชีของคุณแล้ว</string>
-    <string name="onboarding_migration_complete_description">บัญชี เพลย์ลิสต์ ประวัติ เพลงที่ถูกใจ และข้อมูลคลังของคุณพร้อมใช้งานใน Metrolist เวอร์ชันนี้แล้ว</string>
+    <string name="onboarding_migration_complete_description">บัญชี เพลย์ลิสต์ ประวัติ เพลงที่ถูกใจ และข้อมูลคลังของคุณพร้อมใช้งานใน MasGel Music เวอร์ชันนี้แล้ว</string>
     <string name="onboarding_crash_reports_title">ช่วยปรับปรุง MasGel Music</string>
     <string name="onboarding_crash_reports_description">เลือกแชร์ข้อมูลวินิจฉัยผ่าน Sentry เพื่อช่วยเราค้นหาและแก้ไขปัญหา คุณเปลี่ยนตัวเลือกนี้ได้ทุกเมื่อในการตั้งค่า</string>
     <string name="onboarding_notifications_title">อนุญาตการแจ้งเตือน</string>
@@ -412,7 +412,7 @@
     <string name="onboarding_settings_hint">เปิดการตั้งค่าจากเมนูมุมขวาบนเพื่อปรับแต่ง MasGel Music</string>
     <string name="onboarding_no_saved_accounts">ไม่พบบัญชีที่เชื่อมโยง</string>
     <string name="onboarding_account_picture">รูปโปรไฟล์ของ %1$s</string>
-    <string name="onboarding_backup_picker_title">กู้คืนข้อมูลสำรอง Metrolist</string>
+    <string name="onboarding_backup_picker_title">กู้คืนข้อมูลสำรอง MasGel Music</string>
     <string name="onboarding_backup_picker_error">เปิดหน้าต่างเลือกข้อมูลสำรองไม่ได้: %1$s</string>
     <string name="onboarding_backup_restore_failed">กู้คืนไม่สำเร็จ: %1$s</string>
     <string name="new_badge">ใหม่</string>
@@ -704,7 +704,7 @@
     <string name="menu_download">ดาวน์โหลด</string>
     <string name="podcast">พอดแคสต์</string>
     <string name="lyrics_provider_better_lyrics_description">TTML ที่ซิงค์ทีละคำ พร้อมข้อมูลแยกผู้ร้อง เสียงประสาน และคำอ่านเมื่อมีให้ใช้งาน</string>
-    <string name="restoring_backup">กำลังกู้คืนข้อมูลสำรอง…\nMetrolist จะเริ่มใหม่โดยอัตโนมัติ</string>
+    <string name="restoring_backup">กำลังกู้คืนข้อมูลสำรอง…\nMasGel Music จะเริ่มใหม่โดยอัตโนมัติ</string>
     <string name="settings_library_grid_columns">จำนวนคอลัมน์ในตารางคลังเพลง</string>
     <string name="spotify_import_alert_title">การนำเข้าจาก Spotify</string>
     <string name="remove">นำออก</string>
@@ -812,7 +812,7 @@
     <string name="restore_hidden_item_title">แสดงอีกครั้งไหม</string>
     <string name="updates_notifications">การแจ้งเตือนอัปเดต</string>
     <string name="csv_first_row_header">แถวแรกเป็นส่วนหัว</string>
-    <string name="backup_picker_title">กู้คืนข้อมูลสำรอง Metrolist</string>
+    <string name="backup_picker_title">กู้คืนข้อมูลสำรอง MasGel Music</string>
     <plurals name="removed_songs_from_playlist">
         <item quantity="other">นำเพลงออกจากเพลย์ลิสต์แล้ว %1$d เพลง</item>
     </plurals>
@@ -955,7 +955,7 @@
     <string name="export_as_format">ส่งออกเป็น “%1$s”</string>
     <string name="statistics_share">แชร์สถิติการฟัง</string>
     <string name="recognition_no_match_message">เราระบุเพลงนี้ไม่ได้</string>
-    <string name="backup_restore_import_desc">กู้คืนข้อมูลสำรองของ Metrolist แอปจะเริ่มใหม่เมื่อกู้คืนสำเร็จ</string>
+    <string name="backup_restore_import_desc">กู้คืนข้อมูลสำรองของ MasGel Music แอปจะเริ่มใหม่เมื่อกู้คืนสำเร็จ</string>
     <string name="settings_localization">ภาษาและภูมิภาค</string>
     <string name="device_connect_unshareable_queue">คิวเพลงนี้มีไฟล์ในเครื่องจึงแชร์ไม่ได้</string>
     <string name="settings_history_playlists_desc">สร้างเพลย์ลิสต์รายสัปดาห์และรายเดือนจากประวัติการฟัง เพลย์ลิสต์จะอัปเดตอัตโนมัติและปรากฏในคลังเพลง</string>
@@ -1127,7 +1127,7 @@
     <plurals name="statistics_tracks">
         <item quantity="other">%1$d เพลง</item>
     </plurals>
-    <string name="restore_in_progress">กำลังกู้คืนข้อมูลสำรอง…\nMetrolist จะเริ่มใหม่โดยอัตโนมัติ</string>
+    <string name="restore_in_progress">กำลังกู้คืนข้อมูลสำรอง…\nMasGel Music จะเริ่มใหม่โดยอัตโนมัติ</string>
     <string name="menu_select_all">เลือกทั้งหมด</string>
     <string name="listen_together_pending_suggestions">เพลงแนะนำที่รออนุมัติ</string>
     <string name="import_duplicate_playlist_message">มีเพลย์ลิสต์ชื่อ “%1$s” อยู่แล้วและมี %2$d เพลง ยังต้องการนำเข้าไหม</string>
@@ -2030,7 +2030,7 @@
     <string name="removed_from_library">นำออกจากคลังเพลงแล้ว</string>
     <string name="top_playlist_subtitle">อิงจากประวัติการเล่นของคุณ</string>
     <string name="listen_together_host_action">เปิดห้อง</string>
-    <string name="restore_backup_desc">นำเข้าข้อมูลสำรองของ Metrolist จาก Android หรือเดสก์ท็อปแล้วเริ่มแอปใหม่</string>
+    <string name="restore_backup_desc">นำเข้าข้อมูลสำรองของ MasGel Music จาก Android หรือเดสก์ท็อปแล้วเริ่มแอปใหม่</string>
     <string name="spotify_login_waiting">กำลังรอการเข้าสู่ระบบ Spotify…</string>
     <string name="no_episode_description">ตอนนี้ไม่มีคำอธิบาย</string>
     <string name="album_order_original">ลำดับในอัลบั้ม</string>
@@ -2164,7 +2164,7 @@
     <string name="credits">เครดิต</string>
     <string name="android_auto_pinned_playlists_count">ปักหมุดแล้ว %1$d จาก %2$d</string>
     <string name="done">เสร็จสิ้น</string>
-    <string name="create_backup_dialog_title">สร้างข้อมูลสำรอง Metrolist</string>
+    <string name="create_backup_dialog_title">สร้างข้อมูลสำรอง MasGel Music</string>
     <string name="menu_back">ย้อนกลับ</string>
     <string name="spotify_session_read_failed">อ่านเซสชัน Spotify ไม่ได้</string>
     <string name="unknown_artist">ไม่ทราบศิลปิน</string>
@@ -2387,7 +2387,7 @@
     <string name="continue_action">ดำเนินการต่อ</string>
     <string name="ai_base_url">URL หลัก</string>
     <string name="approve">อนุมัติ</string>
-    <string name="credits_license_desc">Metrolist เผยแพร่ภายใต้สัญญาอนุญาต GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music เผยแพร่ภายใต้สัญญาอนุญาต GPL-3.0</string>
     <string name="cached_playlist">แคชแล้ว</string>
     <string name="listen_together_disconnected">ตัดการเชื่อมต่อแล้ว</string>
     <string name="ai_deepl_formality_more">เป็นทางการมากขึ้น</string>
@@ -2540,7 +2540,7 @@
     <string name="automatic_backup_daily">ทุกวัน</string>
     <string name="automatic_backup_weekly">ทุกสัปดาห์</string>
     <string name="automatic_backup_monthly">ทุกเดือน</string>
-    <string name="automatic_backup_location">ข้อมูลสำรองจะอยู่ในอุปกรณ์นี้ ระบบปฏิบัติการมือถืออาจเลื่อนเวลาสำรองข้อมูล ส่วนเดสก์ท็อปจะสำรองข้อมูลขณะเปิด Metrolist</string>
+    <string name="automatic_backup_location">ข้อมูลสำรองจะอยู่ในอุปกรณ์นี้ ระบบปฏิบัติการมือถืออาจเลื่อนเวลาสำรองข้อมูล ส่วนเดสก์ท็อปจะสำรองข้อมูลขณะเปิด MasGel Music</string>
     <string name="automatic_backup_restore">กู้คืนข้อมูลที่สำรองอัตโนมัติ</string>
     <string name="automatic_backup_restore_empty">ไม่มีข้อมูลที่สำรองอัตโนมัติ</string>
     <string name="automatic_backup_restore_desc">เลือกชุดข้อมูลที่สำรองอัตโนมัติไว้เพื่อกู้คืน</string>

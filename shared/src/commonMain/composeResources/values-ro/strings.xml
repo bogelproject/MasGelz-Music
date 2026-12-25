@@ -259,7 +259,7 @@
     <string name="open_github_profile">Deschide profilul de GitHub</string>
     <string name="sponsor_developer">Sponsorizează dezvoltatorul</string>
     <string name="credits_license_name">Licență</string>
-    <string name="credits_license_desc">Metrolist este licențiat sub GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music este licențiat sub GPL-3.0</string>
     <string name="devmode_already_active" translatable="true">Modul dezvoltator este deja activat</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Ascultă pe MasGel Music</string>
@@ -477,11 +477,11 @@
         <item quantity="other">S-au importat %1$d de piese</item>
     </plurals>
     <string name="backup_restore_export_desc">Exportă setările, baza de date a bibliotecii, playlisturile și istoricul într-un fișier zip</string>
-    <string name="backup_restore_import_desc">Restaurează un backup pentru Metrolist. Aplicația va reporni după o restaurare finalizată cu succes.</string>
+    <string name="backup_restore_import_desc">Restaurează un backup pentru MasGel Music. Aplicația va reporni după o restaurare finalizată cu succes.</string>
     <string name="backup_restore_busy">Se lucrează…</string>
     <string name="backup_sensitive_title">Backup sensibil</string>
     <string name="backup_sensitive_message">Backupul conține cheile tale API, datele de autentificare ale contului, cookie-urile de autentificare, tokenurile de sesiune și alte informații sensibile. Oricine care intră în posesia acestui fișier îți poate accesa conturile. Păstrează-l în siguranță. Nu-l partaja niciodată.</string>
-    <string name="restore_in_progress">Se restaurează backupul tău…\nMetrolist va fi repornit automat.</string>
+    <string name="restore_in_progress">Se restaurează backupul tău…\nMasGel Music va fi repornit automat.</string>
     <string name="scrobble_tap_to_disconnect">Atinge pentru a te deconecta</string>
     <string name="scrobble_enable">Scrobbling</string>
     <string name="scrobble_now_playing">Actualizări pentru Se redă acum</string>
@@ -1201,7 +1201,7 @@
     <string name="onboarding_migration_title">Biblioteca ta v13 este aici</string>
     <string name="onboarding_migration_description">Am găsit o bază de date Metrolist independentă. Migrează playlisturile, istoricul, aprecierile și datele bibliotecii în același loc. Poți să recuperezi baza de date originală dacă mirata eșuează.</string>
     <string name="onboarding_migration_complete_title">Contul tău a fost migrat</string>
-    <string name="onboarding_migration_complete_description">Contul, playlisturile, istoricul, aprecierile și datele bibliotecii tale sunt gata în această versiune a Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Contul, playlisturile, istoricul, aprecierile și datele bibliotecii tale sunt gata în această versiune a MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Ajută la îmbunătățirea MasGel Music</string>
     <string name="onboarding_crash_reports_description">Partajează diagnostice opționale prin Sentry pentru a ne ajuta să găsim și să remediem problemele. Poți modifica acest lucru oricând în Setări.</string>
     <string name="onboarding_notifications_title">Permite notificări</string>
@@ -1424,11 +1424,11 @@
     <string name="create_backup">Creează backup</string>
     <string name="create_backup_desc">Exportă toate setările, conturile, datele de autentificare și datele bibliotecii</string>
     <string name="restore_backup">Restaurează backup</string>
-    <string name="restore_backup_desc">Importă un backup Metrolist de pe Android sau desktop și repornește aplicația</string>
+    <string name="restore_backup_desc">Importă un backup MasGel Music de pe Android sau desktop și repornește aplicația</string>
     <string name="sensitive_backup">Backup sensibil</string>
     <string name="restore_backup_confirm">Restaurezi backupul?</string>
     <string name="restore">Restaurează</string>
-    <string name="restoring_backup">Se restaurează backupul…\nMetrolist se va reporni automat.</string>
+    <string name="restoring_backup">Se restaurează backupul…\nMasGel Music se va reporni automat.</string>
     <string name="hidden_items_count">Elemente ascunse (%1$d)</string>
     <string name="hidden_library_items">Elemente ascunse din bibliotecă</string>
     <string name="delete_playlist_confirm">Ștergi playlistul?</string>
@@ -1436,7 +1436,7 @@
     <string name="privacy_policy">Citește politica noastră de confidențialitate</string>
     <string name="log_in">Autentifică-te</string>
     <string name="restore_from_backup">Restabilește din backup</string>
-    <string name="onboarding_backup_picker_title">Restabilește backupul Metrolist</string>
+    <string name="onboarding_backup_picker_title">Restabilește backupul MasGel Music</string>
     <string name="onboarding_backup_picker_error">Nu s-a putut deschide selectorul pentru backup: %1$s</string>
     <string name="onboarding_backup_restore_failed">Restaurare eșuată: %1$s</string>
     <string name="edit_sidebar">Editează bară laterală</string>
@@ -1535,8 +1535,8 @@
         <item quantity="other">%1$d de melodii</item>
     </plurals>
     <string name="app_data">Date aplicație</string>
-    <string name="backup_picker_title">Restaurează un backup Metrolist</string>
-    <string name="create_backup_dialog_title">Creează un backup Metrolist</string>
+    <string name="backup_picker_title">Restaurează un backup MasGel Music</string>
+    <string name="create_backup_dialog_title">Creează un backup MasGel Music</string>
     <string name="backup_created">Backup creat</string>
     <string name="backup_failed">Backup eșuat: %1$s</string>
     <string name="could_not_open_file_picker">Nu s-a putut deschide selectorul de fișiere: %1$s</string>
@@ -2157,8 +2157,8 @@
     <string name="theme_color_rose">Roz</string>
     <string name="theme_color_red">Roșu</string>
     <string name="theme_color_gold">Auriu</string>
-    <string name="backup_unsupported_format">Acest format de backup nu este acceptat de această versiune de Metrolist.</string>
-    <string name="backup_unsupported_database">Versiunea bazei de date din aceast backup nu este acceptată de această versiune de Metrolist.</string>
+    <string name="backup_unsupported_format">Acest format de backup nu este acceptat de această versiune de MasGel Music.</string>
+    <string name="backup_unsupported_database">Versiunea bazei de date din aceast backup nu este acceptată de această versiune de MasGel Music.</string>
     <string name="backup_too_large">Backupul depășește o limită acceptată de dimensiune sau de număr de înregistrări.</string>
     <string name="backup_invalid_data">Backupul nu a putut fi citit sau validat. Poate fi deteriorat sau conține date neacceptate.</string>
     <string name="search_history_removal_failed">Nu s-a putut șterge istoricul căutărilor contului. Te rugăm să încerci din nou atunci când ești conectat.</string>
@@ -2648,7 +2648,7 @@
     <string name="automatic_backup_daily">Zilnic</string>
     <string name="automatic_backup_weekly">Săptămânal</string>
     <string name="automatic_backup_monthly">Lunar</string>
-    <string name="automatic_backup_location">Copiile de rezervă rămân pe acest dispozitiv. Sistemele de operare mobile le pot amâna. Copiile de rezervă pentru desktop rulează cât timp Metrolist este deschis.</string>
+    <string name="automatic_backup_location">Copiile de rezervă rămân pe acest dispozitiv. Sistemele de operare mobile le pot amâna. Copiile de rezervă pentru desktop rulează cât timp MasGel Music este deschis.</string>
     <string name="automatic_backup_restore">Restaurează o copie de rezervă automată</string>
     <string name="automatic_backup_restore_empty">Nu sunt disponibile copii de rezervă automate.</string>
     <string name="automatic_backup_restore_desc">Alegeți o copie de rezervă automată salvată pentru restaurare.</string>

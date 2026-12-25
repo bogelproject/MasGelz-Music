@@ -250,10 +250,10 @@
     <string name="open_github_profile">GitHub ప్రొఫైల్ తెరవండి</string>
     <string name="sponsor_developer">డెవలపర్‌కు ఆర్థిక సహాయం చేయండి</string>
     <string name="credits_license_name">లైసెన్స్</string>
-    <string name="credits_license_desc">Metrolistకు GPL-3.0 లైసెన్స్ వర్తిస్తుంది</string>
+    <string name="credits_license_desc">MasGel Musicకు GPL-3.0 లైసెన్స్ వర్తిస్తుంది</string>
     <string name="devmode_already_active" translatable="true">డెవలపర్ మోడ్ ఇప్పటికే పని చేస్తోంది</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
-    <string name="discord_listen_to_metrolist">Metrolistలో వినండి</string>
+    <string name="discord_listen_to_metrolist">MasGel Musicలో వినండి</string>
     <string name="discord_login_description">మీ Discord ఖాతాను కనెక్ట్ చేయండి</string>
     <string name="discord_rich_presence">Rich Presence</string>
     <string name="discord_state">స్థితి</string>
@@ -434,7 +434,7 @@
     <string name="available_devices">అందుబాటులో ఉన్న పరికరాలు</string>
     <string name="no_device_connected">ఏ పరికరం కనెక్ట్ కాలేదు</string>
     <string name="no_device_found">ఏ పరికరం కనుగొనబడలేదు</string>
-    <string name="no_compatible_devices">Google Cast, FCast, DLNA లేదా Metrolistకు అనుకూలమైన పరికరం కనుగొనబడలేదు.</string>
+    <string name="no_compatible_devices">Google Cast, FCast, DLNA లేదా MasGel Musicకు అనుకూలమైన పరికరం కనుగొనబడలేదు.</string>
     <string name="show_player_cast_button">కాస్ట్ బటన్</string>
     <string name="show_player_video_button">ఆడియో/వీడియో ఎంపిక</string>
     <string name="onboarding_language_lyrics_description">యాప్ భాషను, పాటల సాహిత్యం కనిపించే విధానాన్ని ఎంచుకోండి.</string>
@@ -591,8 +591,8 @@
     <string name="theme_color_rose">గులాబీ</string>
     <string name="theme_color_red">ఎరుపు</string>
     <string name="theme_color_gold">బంగారు</string>
-    <string name="backup_unsupported_format">ఈ బ్యాకప్ ఫార్మాట్‌కు Metrolist యొక్క ఈ సంస్కరణ మద్దతు ఇవ్వదు.</string>
-    <string name="backup_unsupported_database">ఈ బ్యాకప్‌లోని డేటాబేస్ సంస్కరణకు Metrolist యొక్క ఈ సంస్కరణ మద్దతు ఇవ్వదు.</string>
+    <string name="backup_unsupported_format">ఈ బ్యాకప్ ఫార్మాట్‌కు MasGel Music యొక్క ఈ సంస్కరణ మద్దతు ఇవ్వదు.</string>
+    <string name="backup_unsupported_database">ఈ బ్యాకప్‌లోని డేటాబేస్ సంస్కరణకు MasGel Music యొక్క ఈ సంస్కరణ మద్దతు ఇవ్వదు.</string>
     <string name="backup_too_large">బ్యాకప్ పరిమాణం లేదా నమోదుల సంఖ్య అనుమతించిన పరిమితిని మించింది.</string>
     <string name="backup_invalid_data">బ్యాకప్‌ను చదవలేకపోయాము లేదా ధృవీకరించలేకపోయాము. అది దెబ్బతిని ఉండవచ్చు లేదా మద్దతు లేని డేటాను కలిగి ఉండవచ్చు.</string>
     <string name="search_history_removal_failed">ఖాతా శోధన చరిత్రను తొలగించలేకపోయాము. కనెక్షన్ ఉన్నప్పుడు మళ్లీ ప్రయత్నించండి.</string>
@@ -605,7 +605,7 @@
     <string name="onboarding_migration_title">మీ v13 గ్రంథాలయం ఇక్కడ ఉంది</string>
     <string name="onboarding_migration_description">మాకు ఒక స్వతంత్ర Metrolist డేటాబేస్ కనిపించింది. ప్లేలిస్ట్‌లు, చరిత్ర, నచ్చిన పాటలు, గ్రంథాలయ డేటాను ఉన్న చోటే బదిలీ చేయండి. బదిలీ విఫలమైతే అసలు డేటాబేస్‌ను తిరిగి పొందవచ్చు.</string>
     <string name="onboarding_migration_complete_title">మీ ఖాతా బదిలీ చేయబడింది</string>
-    <string name="onboarding_migration_complete_description">మీ ఖాతా, ప్లేలిస్ట్‌లు, చరిత్ర, నచ్చిన పాటలు, గ్రంథాలయ డేటా ఈ Metrolist సంస్కరణలో సిద్ధంగా ఉన్నాయి.</string>
+    <string name="onboarding_migration_complete_description">మీ ఖాతా, ప్లేలిస్ట్‌లు, చరిత్ర, నచ్చిన పాటలు, గ్రంథాలయ డేటా ఈ MasGel Music సంస్కరణలో సిద్ధంగా ఉన్నాయి.</string>
     <string name="onboarding_crash_reports_title">MasGel Music మెరుగుదలకు సహాయపడండి</string>
     <string name="onboarding_crash_reports_description">సమస్యలను కనుగొని పరిష్కరించడంలో మాకు సహాయపడేందుకు Sentry ద్వారా నిర్ధారణ సమాచారాన్ని ఐచ్ఛికంగా పంచుకోండి. దీన్ని సెట్టింగ్‌లలో ఎప్పుడైనా మార్చవచ్చు.</string>
     <string name="onboarding_notifications_title">నోటిఫికేషన్‌లను అనుమతించండి</string>
@@ -625,7 +625,7 @@
     <string name="onboarding_settings_hint">MasGel Music‌ను మీకు నచ్చినట్లుగా మార్చుకోవడానికి ఎగువ కుడి మూలలోని మెను నుండి సెట్టింగ్‌లను తెరవండి.</string>
     <string name="onboarding_no_saved_accounts">లింక్ చేసిన ఖాతాలు ఏవీ కనుగొనబడలేదు.</string>
     <string name="onboarding_account_picture">%1$s ప్రొఫైల్ చిత్రం</string>
-    <string name="onboarding_backup_picker_title">Metrolist బ్యాకప్‌ను పునరుద్ధరించండి</string>
+    <string name="onboarding_backup_picker_title">MasGel Music బ్యాకప్‌ను పునరుద్ధరించండి</string>
     <string name="onboarding_backup_picker_error">బ్యాకప్ ఎంపిక విండోను తెరవలేకపోయాము: %1$s</string>
     <string name="onboarding_backup_restore_failed">పునరుద్ధరణ విఫలమైంది: %1$s</string>
     <string name="new_badge">కొత్తది</string>
@@ -783,7 +783,7 @@
     <string name="voice_search_setting_desc">వాయిస్‌తో వెతకడానికి మైక్రోఫోన్ బటన్ వాడండి. సమీపంలో వినిపించే సంగీతాన్ని గుర్తించడానికి నావిగేషన్‌లో శోధన బటన్‌ను నొక్కి పట్టుకోండి.</string>
     <string name="spotify_sign_in">Spotifyకి సైన్ ఇన్ చేయండి</string>
     <string name="spotify_sign_in_again">మళ్లీ సైన్ ఇన్ చేయండి</string>
-    <string name="spotify_choose_playlists_supporting">Metrolistలోకి దిగుమతి చేయాలనుకున్న ప్లేలిస్ట్‌లను ఎంచుకోండి.</string>
+    <string name="spotify_choose_playlists_supporting">MasGel Musicలోకి దిగుమతి చేయాలనుకున్న ప్లేలిస్ట్‌లను ఎంచుకోండి.</string>
     <plurals name="spotify_selected_playlist_count">
         <item quantity="one">%1$d ప్లేలిస్ట్ ఎంచుకున్నారు</item>
         <item quantity="other">%1$d ప్లేలిస్ట్‌లు ఎంచుకున్నారు</item>
@@ -807,7 +807,7 @@
         <item quantity="other">%1$d పాటలను దిగుమతి చేశాం</item>
     </plurals>
     <string name="backup_restore_export_desc">సెట్టింగ్‌లు, లైబ్రరీ డేటాబేస్, ప్లేలిస్ట్‌లు, లైక్‌లు, చరిత్రను జిప్ ఫైల్‌కు ఎగుమతి చేయండి</string>
-    <string name="backup_restore_import_desc">Metrolist బ్యాకప్‌ను పునరుద్ధరించండి. సరిగా పునరుద్ధరిస్తే యాప్ పునఃప్రారంభమవుతుంది.</string>
+    <string name="backup_restore_import_desc">MasGel Music బ్యాకప్‌ను పునరుద్ధరించండి. సరిగా పునరుద్ధరిస్తే యాప్ పునఃప్రారంభమవుతుంది.</string>
     <string name="backup_restore_busy">పని జరుగుతోంది…</string>
     <string name="foreign_import_title">ఇంకొక యాప్ నుండి దిగుమతి చేయండి</string>
     <string name="foreign_import_desc">ArchiveTune, VIVI Music, InnerTune, OuterTune, ViMusic, RiMusic, Kreate, SimpMusic, Prism, ఇతర అనుకూల యాప్‌ల నుండి లైక్‌లు, ప్లేలిస్ట్‌లు, చరిత్రను విలీనం చేయండి. BitChord, అనుకూలమైన Replay JSON బ్యాకప్‌ల నుండి వినికిడి చరిత్రను దిగుమతి చేయండి.</string>
@@ -815,7 +815,7 @@
     <string name="foreign_import_unsupported">ఈ ఫైల్ మద్దతు ఉన్న సంగీత యాప్ బ్యాకప్ కాదు</string>
     <string name="foreign_import_failed">దిగుమతి విఫలమైంది: %1$s</string>
     <string name="backup_sensitive_title">సున్నితమైన సమాచారం ఉన్న బ్యాకప్</string>
-    <string name="restore_in_progress">మీ బ్యాకప్‌ను పునరుద్ధరిస్తోంది…\nMetrolist స్వయంచాలకంగా మళ్లీ ప్రారంభమవుతుంది.</string>
+    <string name="restore_in_progress">మీ బ్యాకప్‌ను పునరుద్ధరిస్తోంది…\nMasGel Music స్వయంచాలకంగా మళ్లీ ప్రారంభమవుతుంది.</string>
     <string name="scrobble_tap_to_disconnect">డిస్‌కనెక్ట్ చేయడానికి నొక్కండి</string>
     <string name="scrobble_enable">స్క్రాబ్లింగ్</string>
     <string name="scrobble_connecting">అనుసంధానిస్తోంది…</string>
@@ -835,7 +835,7 @@
     <string name="listenbrainz_connect_title">ListenBrainzను కనెక్ట్ చేయండి</string>
     <string name="listenbrainz_user_token">వినియోగదారు టోకెన్</string>
     <string name="scrobble_create_account">ఖాతాని సృష్టించండి</string>
-    <string name="restore_database_incompatible">ఈ బ్యాకప్ డేటాబేస్ వెర్షన్ %1$dను వాడుతోంది. ఈ యాప్ వెర్షన్ %2$d వరకు మాత్రమే మద్దతిస్తుంది. Metrolistను అప్‌డేట్ చేసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="restore_database_incompatible">ఈ బ్యాకప్ డేటాబేస్ వెర్షన్ %1$dను వాడుతోంది. ఈ యాప్ వెర్షన్ %2$d వరకు మాత్రమే మద్దతిస్తుంది. MasGel Musicను అప్‌డేట్ చేసి మళ్లీ ప్రయత్నించండి.</string>
     <string name="restore_failed_detail">ఈ దశలో బ్యాకప్‌ను పునరుద్ధరించలేకపోయాం: %1$s.\n\nకారణం: %2$s</string>
     <string name="restore_error_unknown">అదనపు వివరాలు అందుబాటులో లేవు.</string>
     <string name="restore_stage_reading_backup">బ్యాకప్ ఫైల్‌ను చదువుతోంది</string>
@@ -1050,7 +1050,7 @@
     <string name="menu_download">డౌన్‌లోడ్ చేయండి</string>
     <string name="podcast">పాడ్‌కాస్ట్</string>
     <string name="play_next_desc">మీ క్యూ మొదట్లో చేర్చండి</string>
-    <string name="restoring_backup">మీ బ్యాకప్‌ను పునరుద్ధరిస్తోంది…\nMetrolist స్వయంచాలకంగా మళ్లీ ప్రారంభమవుతుంది.</string>
+    <string name="restoring_backup">మీ బ్యాకప్‌ను పునరుద్ధరిస్తోంది…\nMasGel Music స్వయంచాలకంగా మళ్లీ ప్రారంభమవుతుంది.</string>
     <string name="settings_library_grid_columns">లైబ్రరీ గ్రిడ్‌లో నిలువు వరుసలు</string>
     <string name="spotify_import_alert_title">Spotify దిగుమతి</string>
     <string name="ai_provider">ప్రొవైడర్</string>
@@ -1149,7 +1149,7 @@
     <string name="listen_together_guest_choice_title">కలిసి వినండి</string>
     <string name="updates_notifications">అప్‌డేట్ నోటిఫికేషన్‌లు</string>
     <string name="csv_first_row_header">మొదటి అడ్డు వరుసలో శీర్షికలు ఉన్నాయి</string>
-    <string name="backup_picker_title">Metrolist బ్యాకప్‌ను పునరుద్ధరించండి</string>
+    <string name="backup_picker_title">MasGel Music బ్యాకప్‌ను పునరుద్ధరించండి</string>
     <string name="cache_size_warning_message">కొత్త కాష్ పరిమితి ప్రస్తుత వినియోగం (%1$s) కంటే తక్కువ. కొత్త పరిమితికి సరిపోయేలా యాప్ %2$s నుండి కొన్ని ఫైళ్లను తీసివేయవచ్చు. కొనసాగించాలా?</string>
     <string name="device_connect_device_type_desktop">డెస్క్‌టాప్</string>
     <string name="unavailable">అందుబాటులో లేదు</string>
@@ -1473,7 +1473,7 @@
     <string name="menu_window">విండో</string>
     <string name="ai_model_api_key_needed">మోడల్‌ల జాబితాను లోడ్ చేయడానికి API కీని జోడించండి</string>
     <string name="updates_share_apk_error">పంచుకోవడానికి యాప్ APKని సిద్ధం చేయలేకపోయాం.</string>
-    <string name="settings_supported_links_overview">Metrolistలో ఏ YouTube లింక్‌లు తెరవాలో ఎంచుకోండి</string>
+    <string name="settings_supported_links_overview">MasGel Musicలో ఏ YouTube లింక్‌లు తెరవాలో ఎంచుకోండి</string>
     <string name="recognition_match_found">సరిపోలే పాట దొరికింది</string>
     <string name="device_connect_grant_permission">అనుమతి ఇవ్వండి</string>
     <string name="settings_check_releases_summary">కొత్త MasGel Music విడుదల కోసం GitHubలో తనిఖీ చేయండి</string>
@@ -1486,7 +1486,7 @@
     <string name="settings_layouts">లేఅవుట్‌లు</string>
     <string name="unlock_queue">క్యూ లాక్ తీసివేయండి</string>
     <string name="add_to_top_of_queue">మీ క్యూ మొదట్లో చేర్చండి</string>
-    <string name="discord_continue_in_browser">మీ బ్రౌజర్‌లో Discord సైన్ ఇన్ కొనసాగించండి. పూర్తయ్యాక Metrolistకు తిరిగి రండి.</string>
+    <string name="discord_continue_in_browser">మీ బ్రౌజర్‌లో Discord సైన్ ఇన్ కొనసాగించండి. పూర్తయ్యాక MasGel Musicకు తిరిగి రండి.</string>
     <string name="settings_app_layout_summary">విండోలో కంటెంట్‌కు, ప్లేయర్‌కు స్థలాన్ని ఎలా పంచాలో ఎంచుకోండి</string>
     <string name="device_connect_pair_code_message">ఈ కోడ్ %1$sలోని కోడ్‌తో సరిపోలుతుందో చూసి రెండు పరికరాల్లో ఆమోదించండి.</string>
     <string name="enable_song_cache_desc">ప్లేబ్యాక్ సమయంలో పాటలను స్వయంచాలకంగా కాష్ చేయండి</string>
@@ -1743,7 +1743,7 @@
     <string name="density_slightly_large">కొంచెం పెద్దది (115%)</string>
     <string name="ai_setup_browser_failed">బ్రౌజర్‌ను తెరవలేకపోయాం. మళ్లీ ప్రయత్నించండి.</string>
     <string name="ai_setup_verify_description">పూర్తయింది నొక్కితే మీరు ఎంచుకున్న ఉచిత మోడల్‌కు చిన్న నమూనా పంపబడుతుంది. పరీక్ష విజయవంతమైతేనే అనువాదం ఆన్ అవుతుంది.</string>
-    <string name="account_keyring_required">మీ ఖాతాను పునరుద్ధరించడానికి Metrolistకు సిస్టమ్ కీరింగ్ యాక్సెస్ అవసరం. కీరింగ్‌ను అన్‌లాక్ చేయండి. MasGel Music స్వయంచాలకంగా మళ్లీ ప్రయత్నిస్తుంది.</string>
+    <string name="account_keyring_required">మీ ఖాతాను పునరుద్ధరించడానికి MasGel Musicకు సిస్టమ్ కీరింగ్ యాక్సెస్ అవసరం. కీరింగ్‌ను అన్‌లాక్ చేయండి. MasGel Music స్వయంచాలకంగా మళ్లీ ప్రయత్నిస్తుంది.</string>
     <string name="language_chinese">చైనీస్</string>
     <string name="settings_quick_add_summary">Android Autoలో ప్లేలిస్ట్‌లో చేర్చండి బటన్‌కు వాడే ప్లేలిస్ట్</string>
     <string name="ai_provider_group_custom">అనుకూల ఎండ్‌పాయింట్‌లు</string>
@@ -1779,7 +1779,7 @@
     <string name="settings_player_layout_summary">ముఖచిత్రం, ప్లేబ్యాక్ నియంత్రణల అమరిక మార్చండి</string>
     <string name="saved_to_library">లైబ్రరీలో సేవ్ అయింది</string>
     <string name="no_bio_title">జీవిత విశేషాలు అందుబాటులో లేవు</string>
-    <string name="account_linux_keyring_required">మీ ఖాతాను పునరుద్ధరించడానికి Metrolistకు సిస్టమ్ కీరింగ్ అవసరం. libsecret-tools లేదా మీ డిస్ట్రిబ్యూషన్‌లో secret-tool అందించే ప్యాకేజీని ఇన్‌స్టాల్ చేయండి. కీరింగ్ నడుస్తోందని, అన్‌లాక్ అయి ఉందని నిర్ధారించుకోండి. MasGel Music స్వయంచాలకంగా మళ్లీ ప్రయత్నిస్తుంది.</string>
+    <string name="account_linux_keyring_required">మీ ఖాతాను పునరుద్ధరించడానికి MasGel Musicకు సిస్టమ్ కీరింగ్ అవసరం. libsecret-tools లేదా మీ డిస్ట్రిబ్యూషన్‌లో secret-tool అందించే ప్యాకేజీని ఇన్‌స్టాల్ చేయండి. కీరింగ్ నడుస్తోందని, అన్‌లాక్ అయి ఉందని నిర్ధారించుకోండి. MasGel Music స్వయంచాలకంగా మళ్లీ ప్రయత్నిస్తుంది.</string>
     <string name="widget_recognizer_name">సంగీత గుర్తింపు సాధనం</string>
     <string name="device_connect_name_label">పరికరం పేరు</string>
     <string name="compact_rounded">చిన్నగా, గుండ్రని మూలలతో</string>
@@ -1972,7 +1972,7 @@
     <string name="settings_color_hex">హెక్స్ రంగు</string>
     <string name="menu_shuffle_off">ఆఫ్</string>
     <string name="device_connect_account_unresolved">ఖాతా గుర్తింపు అందుబాటులో లేదు. రెండు పరికరాల్లో మళ్లీ సైన్ ఇన్ చేసి ఒకే YouTube ఛానెల్‌ను ఎంచుకోండి.</string>
-    <string name="ai_setup_account_description">సాహిత్యాన్ని అనువదించే AI మోడల్‌లకు OpenRouter Metrolistను కనెక్ట్ చేస్తుంది.</string>
+    <string name="ai_setup_account_description">సాహిత్యాన్ని అనువదించే AI మోడల్‌లకు OpenRouter MasGel Musicను కనెక్ట్ చేస్తుంది.</string>
     <string name="menu_copy_link">లింక్‌ను కాపీ చేయండి</string>
     <string name="device_connect_pair_code_accessibility">జత చేసే కోడ్: %1$s</string>
     <string name="deselect_all">అన్నింటి ఎంపికను రద్దు చేయండి</string>
@@ -2145,7 +2145,7 @@
     <string name="export_failed">ప్లేలిస్ట్‌ను ఎగుమతి చేయలేకపోయాం</string>
     <string name="clear_collection_confirm">%1$sను క్లియర్ చేయాలా?</string>
     <string name="language_korean">కొరియన్</string>
-    <string name="side_menu_welcome">Metrolistకు స్వాగతం</string>
+    <string name="side_menu_welcome">MasGel Musicకు స్వాగతం</string>
     <string name="settings_auto_playlist_summary">ఈ స్వయంచాలక ప్లేలిస్ట్‌ను మీ లైబ్రరీలో చూపించండి</string>
     <string name="video_stats_video_codec">వీడియో కోడెక్</string>
     <string name="crossfade">క్రాస్‌ఫేడ్</string>
@@ -2179,7 +2179,7 @@
     <string name="media_details">మీడియా వివరాలు</string>
     <string name="album_save_to_account">YouTube Musicలో సేవ్ చేయండి</string>
     <string name="channel_switch_browse_hint">YouTube Music పేజీలో ప్రొఫైల్ చిత్రం మెనూ తెరిచి మీ ఛానెల్‌ను ఎంచుకోండి. తర్వాత %1$s ఎంచుకోండి.</string>
-    <string name="play_on_app">Metrolistలో ప్లే చేయండి</string>
+    <string name="play_on_app">MasGel Musicలో ప్లే చేయండి</string>
     <string name="video_stats_current_fps">ప్రస్తుత FPS</string>
     <string name="drag_to_reorder_x">%1$s క్రమం మార్చడానికి లాగండి</string>
     <string name="ai_test_connection_running">పరీక్షిస్తోంది…</string>
@@ -2242,7 +2242,7 @@
     <string name="removed_from_library">లైబ్రరీ నుండి తీసివేశాం</string>
     <string name="top_playlist_subtitle">మీ ప్లేబ్యాక్ చరిత్ర ఆధారంగా</string>
     <string name="listen_together_host_action">హోస్ట్ చేయండి</string>
-    <string name="restore_backup_desc">Android లేదా డెస్క్‌టాప్ Metrolist బ్యాకప్‌ను దిగుమతి చేసి మళ్లీ ప్రారంభించండి</string>
+    <string name="restore_backup_desc">Android లేదా డెస్క్‌టాప్ MasGel Music బ్యాకప్‌ను దిగుమతి చేసి మళ్లీ ప్రారంభించండి</string>
     <string name="spotify_login_waiting">Spotify సైన్ ఇన్ కోసం వేచి ఉంది…</string>
     <string name="no_episode_description">ఈ ఎపిసోడ్‌కు వివరణ అందుబాటులో లేదు.</string>
     <string name="album_order_original">ఆల్బమ్ క్రమం</string>
@@ -2327,7 +2327,7 @@
     <string name="sensitive_backup">సున్నితమైన సమాచారం ఉన్న బ్యాకప్</string>
     <string name="import_error_empty_input">ఇన్‌పుట్ ఖాళీగా ఉండకూడదు</string>
     <string name="stored_remove_selected_message">ఎంచుకున్న ఆడియో ఫైళ్లు నిల్వ నుండి తొలగించబడతాయి.</string>
-    <string name="settings_notification_access_summary">Metrolistకు Android ఏ నోటిఫికేషన్‌లు అనుమతించాలో ఎంచుకోండి</string>
+    <string name="settings_notification_access_summary">MasGel Musicకు Android ఏ నోటిఫికేషన్‌లు అనుమతించాలో ఎంచుకోండి</string>
     <string name="device_connect_enable">ప్రారంభించండి</string>
     <string name="updates_nightly_builds">నైట్లీ బిల్డ్‌లు</string>
     <string name="listen_together_disconnected">డిస్‌కనెక్ట్ అయింది</string>
@@ -2368,7 +2368,7 @@
     <string name="credits">కృతజ్ఞతలు</string>
     <string name="switch_youtube_channel">YouTube ఛానెల్ మార్చండి</string>
     <string name="done">పూర్తయింది</string>
-    <string name="create_backup_dialog_title">Metrolist బ్యాకప్ సృష్టించండి</string>
+    <string name="create_backup_dialog_title">MasGel Music బ్యాకప్ సృష్టించండి</string>
     <string name="menu_back">వెనక్కి</string>
     <string name="spotify_session_read_failed">Spotify సెషన్‌ను చదవలేకపోయాం.</string>
     <string name="unknown_artist">తెలియని కళాకారుడు</string>
@@ -2415,7 +2415,7 @@
     <string name="search_online_short">ఆన్‌లైన్</string>
     <string name="clipboard_copy_failed">క్లిప్‌బోర్డ్‌కు కాపీ చేయలేకపోయాం</string>
     <string name="lyrics_search_online_query">%1$s %2$s పాట సాహిత్యం</string>
-    <string name="playlist_cover_local">Metrolistలో మాత్రమే</string>
+    <string name="playlist_cover_local">MasGel Musicలో మాత్రమే</string>
     <string name="playlist_cover_local_description">YouTube Musicలో మార్చకుండా ఈ పరికరంలో ముఖచిత్రాన్ని మార్చండి.</string>
     <string name="playlist_cover_youtube">YouTube Musicతో సమకాలీకరించండి</string>
     <string name="sleep_timer_end_of_playlist">ప్లేలిస్ట్ ముగింపు</string>
@@ -2477,7 +2477,7 @@
     <string name="automatic_backup_daily">రోజూ</string>
     <string name="automatic_backup_weekly">వారానికోసారి</string>
     <string name="automatic_backup_monthly">నెలకోసారి</string>
-    <string name="automatic_backup_location">బ్యాకప్‌లు ఈ పరికరంలోనే ఉంటాయి. మొబైల్ ఆపరేటింగ్ సిస్టమ్‌లు వాటిని వాయిదా వేయవచ్చు. డెస్క్‌టాప్‌లో Metrolist తెరిచి ఉన్నప్పుడు బ్యాకప్‌లు జరుగుతాయి.</string>
+    <string name="automatic_backup_location">బ్యాకప్‌లు ఈ పరికరంలోనే ఉంటాయి. మొబైల్ ఆపరేటింగ్ సిస్టమ్‌లు వాటిని వాయిదా వేయవచ్చు. డెస్క్‌టాప్‌లో MasGel Music తెరిచి ఉన్నప్పుడు బ్యాకప్‌లు జరుగుతాయి.</string>
     <string name="automatic_backup_restore">స్వయంచాలక బ్యాకప్‌ను పునరుద్ధరించండి</string>
     <string name="automatic_backup_restore_empty">స్వయంచాలక బ్యాకప్‌లేవీ అందుబాటులో లేవు.</string>
     <string name="automatic_backup_restore_desc">పునరుద్ధరించడానికి సేవ్ చేసిన స్వయంచాలక బ్యాకప్‌ను ఎంచుకోండి.</string>
@@ -2594,7 +2594,7 @@
     <string name="account_logout_message">ఈ పరికరంలో మీ YouTube Music ఖాతా నుండి సైన్ అవుట్ అవుతారు. డౌన్‌లోడ్ చేసిన కంటెంట్, స్థానిక కంటెంట్ అందుబాటులోనే ఉంటాయి.</string>
     <string name="account_downloading_nightly_update">నైట్లీ అప్‌డేట్‌ను డౌన్‌లోడ్ చేస్తోంది</string>
     <string name="account_nightly_update_available">కొత్త నైట్లీ బిల్డ్ అందుబాటులో ఉంది</string>
-    <string name="webview_runtime_unavailable">అంతర్నిర్మిత బ్రౌజర్‌ను ప్రారంభించలేకపోయాం. Microsoft Edge WebView2 Runtimeను ఇన్‌స్టాల్ చేయండి లేదా రిపేర్ చేయండి. ఆ తర్వాత Metrolistను మళ్లీ ప్రారంభించండి.</string>
+    <string name="webview_runtime_unavailable">అంతర్నిర్మిత బ్రౌజర్‌ను ప్రారంభించలేకపోయాం. Microsoft Edge WebView2 Runtimeను ఇన్‌స్టాల్ చేయండి లేదా రిపేర్ చేయండి. ఆ తర్వాత MasGel Musicను మళ్లీ ప్రారంభించండి.</string>
     <string name="settings_seconds_value">%1$d సెకన్లు</string>
     <string name="offset_ms">%1$d మి.సె.</string>
     <string name="go_forward">ముందుకు వెళ్లండి</string>
@@ -2657,7 +2657,7 @@
     <string name="youtube_request_failed">YouTube Music నుండి కంటెంట్ లోడ్ చేయలేకపోయాం. మళ్లీ ప్రయత్నించండి.</string>
     <string name="youtube_request_failed_http">YouTube Music అభ్యర్థనను పూర్తి చేయలేకపోయింది (HTTP %1$d). తర్వాత మళ్లీ ప్రయత్నించండి.</string>
     <string name="artist_about_title">కళాకారుడి గురించి</string>
-    <string name="settings_stop_on_close_summary">ఇటీవలి యాప్‌ల నుండి Metrolistను స్వైప్ చేసి తీసివేసినప్పుడు ప్లేబ్యాక్ ఆపండి. Android TVలో యాప్ నుండి బయటకు వెళ్లినప్పుడు కూడా ప్లేబ్యాక్ పాజ్ అవుతుంది.</string>
+    <string name="settings_stop_on_close_summary">ఇటీవలి యాప్‌ల నుండి MasGel Musicను స్వైప్ చేసి తీసివేసినప్పుడు ప్లేబ్యాక్ ఆపండి. Android TVలో యాప్ నుండి బయటకు వెళ్లినప్పుడు కూడా ప్లేబ్యాక్ పాజ్ అవుతుంది.</string>
     <string name="settings_resume_prompt_summary">యాప్ మూసివేసినప్పుడు ప్లేబ్యాక్ జరుగుతుంటేనే వర్తిస్తుంది</string>
     <string name="lyrics_share_square_image">చదరపు చిత్రం</string>
     <string name="lyrics_share_story_image">స్టోరీ చిత్రం</string>

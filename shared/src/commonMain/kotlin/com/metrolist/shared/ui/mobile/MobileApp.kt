@@ -2070,7 +2070,7 @@ fun MobileApp(
                 )
             }
 
-            SupportPrompt()
+            // No upstream promotional donation prompt in the MasGel distribution.
 
             PopupVisibility(visible = showContinuePlaybackPrompt) {
                 AlertDialog(

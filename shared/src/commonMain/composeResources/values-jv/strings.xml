@@ -332,7 +332,7 @@
     <string name="support_prompt_message">Sengkuyung pangembangan MasGel Music kanthi nyengkuyung para pangembangé. Tutul jenengé kanggo mbukak kaca dhukungané.</string>
     <string name="support_prompt_never_show">Aja ditampilaké manèh</string>
     <string name="credits_license_name">Lisènsi</string>
-    <string name="credits_license_desc">Metrolist nganggo lisènsi GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music nganggo lisènsi GPL-3.0</string>
     <string name="credits_collaborators_section">Para mitra</string>
     <string name="credits_leads_section">Pangarsa</string>
     <string name="credits_creator_section">Pangripta</string>
@@ -627,7 +627,7 @@
         <item quantity="other">Wis ngimpor %1$d trek</item>
     </plurals>
     <string name="backup_restore_export_desc">Èkspor setèlan, basis data koleksi, dhaptar lagu, lagu sing disenengi, lan riwayat menyang berkas zip</string>
-    <string name="backup_restore_import_desc">Pulihaké serepan Metrolist. Aplikasi bakal diwiwiti manèh sawisé kasil dipulihaké.</string>
+    <string name="backup_restore_import_desc">Pulihaké serepan MasGel Music. Aplikasi bakal diwiwiti manèh sawisé kasil dipulihaké.</string>
     <string name="backup_restore_busy">Lagi diprosès…</string>
     <string name="automatic_backup">Serepan otomatis</string>
     <string name="automatic_backup_description">Gawé serepan lokal kanthi otomatis lan simpen 10 salinan paling anyar.</string>
@@ -635,7 +635,7 @@
     <string name="automatic_backup_daily">Saben dina</string>
     <string name="automatic_backup_weekly">Saben minggu</string>
     <string name="automatic_backup_monthly">Saben sasi</string>
-    <string name="automatic_backup_location">Serepan tetep ana ing piranti iki. Sistem operasi seluler bisa nundha gawé serepan. Ing desktop, serepan digawé nalika Metrolist mbukak.</string>
+    <string name="automatic_backup_location">Serepan tetep ana ing piranti iki. Sistem operasi seluler bisa nundha gawé serepan. Ing desktop, serepan digawé nalika MasGel Music mbukak.</string>
     <string name="automatic_backup_restore">Pulihaké serepan otomatis</string>
     <string name="automatic_backup_restore_empty">Ora ana serepan otomatis sing kasedhiya.</string>
     <string name="automatic_backup_restore_desc">Pilih serepan otomatis sing wis disimpen kanggo dipulihaké.</string>
@@ -651,7 +651,7 @@
     <string name="foreign_import_error_generic">Serepan ora bisa diimpor</string>
     <string name="backup_sensitive_title">Serepan mawa data sensitif</string>
     <string name="backup_sensitive_message">Serepan ngemot kunci API, data aksès akun, cookie autentikasi, token sési, lan katrangan sensitif liyané. Sapa waé sing duwé berkas iki bisa ngaksès akunmu. Simpen ing panggonan sing aman. Aja dibagèkaké marang sapa waé.</string>
-    <string name="restore_in_progress">Lagi mulihaké serepanmu…\nMetrolist bakal diwiwiti manèh kanthi otomatis.</string>
+    <string name="restore_in_progress">Lagi mulihaké serepanmu…\nMasGel Music bakal diwiwiti manèh kanthi otomatis.</string>
     <string name="scrobble_tap_to_disconnect">Tutul kanggo medhot sambungan</string>
     <string name="scrobble_enable">Uripaké scrobbling</string>
     <string name="scrobble_now_playing">Panganyaran status Lagi diputer</string>
@@ -1567,7 +1567,7 @@
     <string name="onboarding_migration_title">Koleksimu saka v13 ana ing kéné</string>
     <string name="onboarding_migration_description">Kita nemokaké basis data Metrolist sing kapisah. Pindhah dhaptar lagu, riwayat, tandha seneng, lan data koleksi ing panggonan sing padha. Yèn gagal, basis data asli bisa kokpulihaké.</string>
     <string name="onboarding_migration_complete_title">Akunmu wis dipindhah</string>
-    <string name="onboarding_migration_complete_description">Akun, dhaptar lagu, riwayat, tandha seneng, lan data koleksimu wis siyap ing Metrolist vèrsi iki.</string>
+    <string name="onboarding_migration_complete_description">Akun, dhaptar lagu, riwayat, tandha seneng, lan data koleksimu wis siyap ing MasGel Music vèrsi iki.</string>
     <string name="onboarding_crash_reports_title">Mbantu ndandani MasGel Music</string>
     <string name="onboarding_crash_reports_description">Kowé bisa milih mbagèkaké data diagnostik liwat Sentry kanggo mbantu kita nggolèki lan ngrampungi masalah. Pilihan iki bisa kokowahi kapan waé ing Setèlan.</string>
     <string name="onboarding_notifications_title">Idinaké kabar</string>
@@ -1801,11 +1801,11 @@
     <string name="create_backup">Gawé serepan</string>
     <string name="create_backup_desc">Èkspor kabèh setèlan, akun, data aksès, lan data koleksi</string>
     <string name="restore_backup">Pulihaké serepan</string>
-    <string name="restore_backup_desc">Impor serepan Metrolist Android utawa desktop banjur wiwiti manèh</string>
+    <string name="restore_backup_desc">Impor serepan MasGel Music Android utawa desktop banjur wiwiti manèh</string>
     <string name="sensitive_backup">Serepan mawa data sensitif</string>
     <string name="restore_backup_confirm">Pulihaké serepan?</string>
     <string name="restore">Pulihaké</string>
-    <string name="restoring_backup">Lagi mulihaké serepanmu…\nMetrolist bakal diwiwiti manèh kanthi otomatis.</string>
+    <string name="restoring_backup">Lagi mulihaké serepanmu…\nMasGel Music bakal diwiwiti manèh kanthi otomatis.</string>
     <string name="hidden_items_count">Item sing didhelikaké (%1$d)</string>
     <string name="hidden_library_items">Item koleksi sing didhelikaké</string>
     <string name="delete_playlist_confirm">Busak dhaptar lagu?</string>
@@ -1813,7 +1813,7 @@
     <string name="privacy_policy">Waca kabijakan privasi kita</string>
     <string name="log_in">Mlebu</string>
     <string name="restore_from_backup">Pulihaké saka serepan</string>
-    <string name="onboarding_backup_picker_title">Pulihaké serepan Metrolist</string>
+    <string name="onboarding_backup_picker_title">Pulihaké serepan MasGel Music</string>
     <string name="onboarding_backup_picker_error">Ora bisa mbukak pamilih serepan: %1$s</string>
     <string name="onboarding_backup_restore_failed">Gagal mulihaké: %1$s</string>
     <string name="edit_sidebar">Sunting bilah sisih</string>
@@ -1922,8 +1922,8 @@
         <item quantity="other">%1$d lagu</item>
     </plurals>
     <string name="app_data">Data aplikasi</string>
-    <string name="backup_picker_title">Pulihaké serepan Metrolist</string>
-    <string name="create_backup_dialog_title">Gawé serepan Metrolist</string>
+    <string name="backup_picker_title">Pulihaké serepan MasGel Music</string>
+    <string name="create_backup_dialog_title">Gawé serepan MasGel Music</string>
     <string name="backup_created">Serepan wis digawé</string>
     <string name="backup_failed">Gagal gawé serepan: %1$s</string>
     <string name="could_not_open_file_picker">Ora bisa mbukak pamilih berkas: %1$s</string>
@@ -2515,8 +2515,8 @@
     <string name="theme_color_rose">Abang mawar</string>
     <string name="theme_color_red">Abang</string>
     <string name="theme_color_gold">Emas</string>
-    <string name="backup_unsupported_format">Metrolist vèrsi iki ora ndhukung format serepan iki.</string>
-    <string name="backup_unsupported_database">Metrolist vèrsi iki ora ndhukung vèrsi basis data ing serepan iki.</string>
+    <string name="backup_unsupported_format">MasGel Music vèrsi iki ora ndhukung format serepan iki.</string>
+    <string name="backup_unsupported_database">MasGel Music vèrsi iki ora ndhukung vèrsi basis data ing serepan iki.</string>
     <string name="backup_too_large">Serepan ngluwihi wates ukuran utawa cacah item sing didhukung.</string>
     <string name="backup_invalid_data">Serepan ora bisa diwaca utawa dipriksa kesahané. Bisa waé rusak utawa ngemot data sing ora didhukung.</string>
     <string name="search_history_removal_failed">Ora bisa mbusak riwayat panggolèkan akun. Coba manèh yèn wis nyambung.</string>

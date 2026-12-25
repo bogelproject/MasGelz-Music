@@ -255,7 +255,7 @@
     <string name="open_github_profile">GitHub profilini aç</string>
     <string name="sponsor_developer">Geliştiriciye destek ol</string>
     <string name="credits_license_name">Lisans</string>
-    <string name="credits_license_desc">Metrolist, GPL-3.0 ile lisanslanmıştır</string>
+    <string name="credits_license_desc">MasGel Music, GPL-3.0 ile lisanslanmıştır</string>
     <string name="devmode_already_active">Geliştirici modu zaten etkin</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">MasGel Music'i dinle</string>
@@ -468,11 +468,11 @@
         <item quantity="other">%1$d parça içe aktarıldı</item>
     </plurals>
     <string name="backup_restore_export_desc">Ayarları, kütüphane veritabanını, çalma listelerini, beğenileri ve geçmişi bir zip dosyasına aktarın</string>
-    <string name="backup_restore_import_desc">Bir Metrolist yedeğini geri yükleyin. Başarılı bir geri yüklemeden sonra uygulama yeniden başlatılacaktır.</string>
+    <string name="backup_restore_import_desc">Bir MasGel Music yedeğini geri yükleyin. Başarılı bir geri yüklemeden sonra uygulama yeniden başlatılacaktır.</string>
     <string name="backup_restore_busy">İşlem sürüyor…</string>
     <string name="backup_sensitive_title">Hassas yedekleme</string>
     <string name="backup_sensitive_message">Yedekler; API anahtarlarınızı, hesap kimlik bilgilerinizi, kimlik doğrulama çerezlerinizi, oturum belirteçlerinizi ve diğer hassas bilgileri içerir. Bu dosyaya sahip olan herkes hesaplarınıza erişebilir. Güvenli bir yerde saklayın. Asla paylaşmayın.</string>
-    <string name="restore_in_progress">Yedeğiniz geri yükleniyor…\nMetrolist otomatik olarak yeniden başlatılacak.</string>
+    <string name="restore_in_progress">Yedeğiniz geri yükleniyor…\nMasGel Music otomatik olarak yeniden başlatılacak.</string>
     <string name="scrobble_tap_to_disconnect">Bağlantıyı kesmek için dokunun</string>
     <string name="scrobble_enable">Scrobble’ı etkinleştir</string>
     <string name="scrobble_now_playing">Şu anda çalan parça güncellemeleri</string>
@@ -1169,7 +1169,7 @@
     <string name="onboarding_migration_title">v13 kütüphaneniz burada</string>
     <string name="onboarding_migration_description">Bağımsız bir Metrolist veritabanı bulundu. Çalma listelerini, geçmişi, beğenileri ve kitaplık verilerini yerinde taşıyın. Taşıma başarısız olursa orijinal veritabanını kurtarabilirsiniz.</string>
     <string name="onboarding_migration_complete_title">Hesabınız taşındı</string>
-    <string name="onboarding_migration_complete_description">Hesabınız, çalma listeleriniz, geçmişiniz, beğenileriniz ve kütüphane verileriniz Metrolist’in bu sürümünde hazır.</string>
+    <string name="onboarding_migration_complete_description">Hesabınız, çalma listeleriniz, geçmişiniz, beğenileriniz ve kütüphane verileriniz MasGel Music’in bu sürümünde hazır.</string>
     <string name="onboarding_crash_reports_title">MasGel Music’i geliştirmeye yardımcı olun</string>
     <string name="onboarding_crash_reports_description">Sorunları daha hızlı bulup düzeltmemize yardımcı olmak için Sentry aracılığıyla isteğe bağlı tanılama verilerini paylaşın. Bunu istediğiniz zaman Ayarlar’dan değiştirebilirsiniz.</string>
     <string name="onboarding_notifications_title">Bildirimlere izin verin</string>
@@ -1395,11 +1395,11 @@
     <string name="create_backup">Yedek oluştur</string>
     <string name="create_backup_desc">Tüm ayarları, hesapları, kimlik bilgilerini ve kütüphane verilerini dışa aktarın</string>
     <string name="restore_backup">Yedeği geri yükle</string>
-    <string name="restore_backup_desc">Bir Android veya masaüstü Metrolist yedeğini içe aktarın ve yeniden başlatın</string>
+    <string name="restore_backup_desc">Bir Android veya masaüstü MasGel Music yedeğini içe aktarın ve yeniden başlatın</string>
     <string name="sensitive_backup">Hassas yedek</string>
     <string name="restore_backup_confirm">Yedek geri yüklensin mi?</string>
     <string name="restore">Geri yükle</string>
-    <string name="restoring_backup">Yedeğiniz geri yükleniyor…\nMetrolist otomatik olarak yeniden başlatılacak.</string>
+    <string name="restoring_backup">Yedeğiniz geri yükleniyor…\nMasGel Music otomatik olarak yeniden başlatılacak.</string>
     <string name="hidden_items_count">Gizlenen ögeler (%1$d)</string>
     <string name="hidden_library_items">Gizlenen kütüphane ögeleri</string>
     <string name="delete_playlist_confirm">Çalma listesi silinsin mi?</string>
@@ -1407,7 +1407,7 @@
     <string name="privacy_policy">Gizlilik politikamızı okuyun</string>
     <string name="log_in">Giriş yap</string>
     <string name="restore_from_backup">Yedekten geri yükle</string>
-    <string name="onboarding_backup_picker_title">Metrolist yedeğini geri yükle</string>
+    <string name="onboarding_backup_picker_title">MasGel Music yedeğini geri yükle</string>
     <string name="onboarding_backup_picker_error">Yedek seçici açılamadı: %1$s</string>
     <string name="onboarding_backup_restore_failed">Geri yükleme başarısız oldu: %1$s</string>
     <string name="edit_sidebar">Kenar çubuğunu düzenle</string>
@@ -1505,8 +1505,8 @@
         <item quantity="other">%1$d şarkı</item>
     </plurals>
     <string name="app_data">Uygulama verileri</string>
-    <string name="backup_picker_title">Metrolist yedeğini geri yükle</string>
-    <string name="create_backup_dialog_title">Metrolist yedeği oluştur</string>
+    <string name="backup_picker_title">MasGel Music yedeğini geri yükle</string>
+    <string name="create_backup_dialog_title">MasGel Music yedeği oluştur</string>
     <string name="backup_created">Yedek oluşturuldu</string>
     <string name="backup_failed">Yedekleme başarısız: %1$s</string>
     <string name="could_not_open_file_picker">Dosya seçici açılamadı: %1$s</string>
@@ -1919,8 +1919,8 @@
     <string name="theme_color_rose">Gül pembesi</string>
     <string name="theme_color_red">Kırmızı</string>
     <string name="theme_color_gold">Altın</string>
-    <string name="backup_unsupported_format">Bu yedek biçimi Metrolist'in bu sürümü tarafından desteklenmiyor.</string>
-    <string name="backup_unsupported_database">Bu yedekteki veritabanı sürümü Metrolist'in bu sürümü tarafından desteklenmiyor.</string>
+    <string name="backup_unsupported_format">Bu yedek biçimi MasGel Music'in bu sürümü tarafından desteklenmiyor.</string>
+    <string name="backup_unsupported_database">Bu yedekteki veritabanı sürümü MasGel Music'in bu sürümü tarafından desteklenmiyor.</string>
     <string name="backup_too_large">Yedek, desteklenen boyut veya kayıt sayısı sınırını aşıyor.</string>
     <string name="backup_invalid_data">Yedek okunamadı veya doğrulanamadı. Hasarlı olabilir ya da desteklenmeyen veriler içeriyor olabilir.</string>
     <string name="search_history_removal_failed">Hesabın arama geçmişi temizlenemedi. Bağlantı kurulduğunda lütfen yeniden deneyin.</string>
@@ -2623,7 +2623,7 @@
     <string name="automatic_backup_daily">Günlük</string>
     <string name="automatic_backup_weekly">Haftalık</string>
     <string name="automatic_backup_monthly">Aylık</string>
-    <string name="automatic_backup_location">Yedekler bu cihazda kalır. Mobil işletim sistemleri yedeklemeyi erteleyebilir. Masaüstünde yedekleme Metrolist açıkken yapılır.</string>
+    <string name="automatic_backup_location">Yedekler bu cihazda kalır. Mobil işletim sistemleri yedeklemeyi erteleyebilir. Masaüstünde yedekleme MasGel Music açıkken yapılır.</string>
     <string name="automatic_backup_restore">Otomatik alınmış bir yedeği geri yükle</string>
     <string name="automatic_backup_restore_empty">Otomatik yedek bulunamadı.</string>
     <string name="automatic_backup_restore_desc">Geri yüklemek için kayıtlı bir otomatik yedek seçin.</string>

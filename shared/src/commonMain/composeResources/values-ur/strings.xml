@@ -208,8 +208,8 @@
     <string name="theme_color_rose">گلابی</string>
     <string name="theme_color_red">سرخ</string>
     <string name="theme_color_gold">سنہری</string>
-    <string name="backup_unsupported_format">Metrolist کا یہ ورژن اس بیک اپ فارمیٹ کو سپورٹ نہیں کرتا۔</string>
-    <string name="backup_unsupported_database">Metrolist کا یہ ورژن اس بیک اپ کے ڈیٹابیس ورژن کو سپورٹ نہیں کرتا۔</string>
+    <string name="backup_unsupported_format">MasGel Music کا یہ ورژن اس بیک اپ فارمیٹ کو سپورٹ نہیں کرتا۔</string>
+    <string name="backup_unsupported_database">MasGel Music کا یہ ورژن اس بیک اپ کے ڈیٹابیس ورژن کو سپورٹ نہیں کرتا۔</string>
     <string name="backup_too_large">بیک اپ کا سائز یا اس میں اندراجات کی تعداد مقررہ حد سے زیادہ ہے۔</string>
     <string name="backup_invalid_data">بیک اپ پڑھا یا تصدیق نہیں کیا جا سکا۔ یہ خراب ہو سکتا ہے یا اس میں ایسا ڈیٹا ہو سکتا ہے جسے ایپ سپورٹ نہیں کرتی۔</string>
     <string name="search_history_removal_failed">اکاؤنٹ کی تلاش کی سرگزشت صاف نہیں ہو سکی۔ انٹرنیٹ سے جڑ کر دوبارہ کوشش کریں۔</string>
@@ -222,7 +222,7 @@
     <string name="onboarding_migration_title">آپ کی v13 لائبریری یہاں ہے</string>
     <string name="onboarding_migration_description">ہمیں Metrolist کا ایک الگ ڈیٹابیس ملا ہے۔ پلے لسٹس، سرگزشت، پسند کردہ گانے اور لائبریری کا ڈیٹا اسی جگہ منتقل کریں۔ منتقلی ناکام ہونے پر آپ اصل ڈیٹابیس بحال کر سکتے ہیں۔</string>
     <string name="onboarding_migration_complete_title">آپ کا اکاؤنٹ منتقل ہو گیا</string>
-    <string name="onboarding_migration_complete_description">آپ کا اکاؤنٹ، پلے لسٹس، سرگزشت، پسند کردہ گانے اور لائبریری کا ڈیٹا Metrolist کے اس ورژن میں تیار ہیں۔</string>
+    <string name="onboarding_migration_complete_description">آپ کا اکاؤنٹ، پلے لسٹس، سرگزشت، پسند کردہ گانے اور لائبریری کا ڈیٹا MasGel Music کے اس ورژن میں تیار ہیں۔</string>
     <string name="onboarding_crash_reports_title">MasGel Music کو بہتر بنانے میں مدد کریں</string>
     <string name="onboarding_crash_reports_description">مسائل تلاش کرنے اور حل کرنے میں ہماری مدد کے لیے Sentry کے ذریعے اختیاری تشخیصی معلومات شیئر کریں۔ آپ اسے کسی بھی وقت ترتیبات میں تبدیل کر سکتے ہیں۔</string>
     <string name="onboarding_notifications_title">اطلاعات کی اجازت دیں</string>
@@ -242,7 +242,7 @@
     <string name="onboarding_settings_hint">MasGel Music کو اپنی مرضی کے مطابق بنانے کے لیے اوپر دائیں جانب مینو سے ترتیبات کھولیں۔</string>
     <string name="onboarding_no_saved_accounts">کوئی منسلک اکاؤنٹ نہیں ملا۔</string>
     <string name="onboarding_account_picture">%1$s کی پروفائل تصویر</string>
-    <string name="onboarding_backup_picker_title">Metrolist کا بیک اپ بحال کریں</string>
+    <string name="onboarding_backup_picker_title">MasGel Music کا بیک اپ بحال کریں</string>
     <string name="onboarding_backup_picker_error">بیک اپ منتخب کرنے کی ونڈو نہیں کھل سکی: %1$s</string>
     <string name="onboarding_backup_restore_failed">بحالی ناکام ہو گئی: %1$s</string>
     <string name="new_badge">نیا</string>
@@ -586,7 +586,7 @@
     <string name="add_anyway">پھر بھی شامل کریں</string>
     <string name="play_next_desc">اپنی قطار کے شروع میں شامل کریں</string>
     <string name="lyrics_provider_better_lyrics_description">ہر لفظ کے وقت کے ساتھ TTML، اور دستیاب ہونے پر گلوکاروں کے کردار، پس منظر کی آوازیں اور نقل حرفی</string>
-    <string name="restoring_backup">آپ کا بیک اپ بحال ہو رہا ہے…\nMetrolist خود بخود دوبارہ شروع ہو گا۔</string>
+    <string name="restoring_backup">آپ کا بیک اپ بحال ہو رہا ہے…\nMasGel Music خود بخود دوبارہ شروع ہو گا۔</string>
     <string name="settings_library_grid_columns">لائبریری گرڈ کے کالم</string>
     <string name="spotify_import_alert_title">Spotify سے درآمد</string>
     <string name="ai_provider">فراہم کنندہ</string>
@@ -711,7 +711,7 @@
     <string name="restore_hidden_item_title">دوبارہ دکھائیں؟</string>
     <string name="updates_notifications">اپ ڈیٹ کی اطلاعات</string>
     <string name="csv_first_row_header">پہلی قطار میں سرخیاں ہیں</string>
-    <string name="backup_picker_title">Metrolist کا بیک اپ بحال کریں</string>
+    <string name="backup_picker_title">MasGel Music کا بیک اپ بحال کریں</string>
     <string name="cache_size_warning_message">کیش کی نئی حد موجودہ استعمال (%1$s) سے کم ہے۔ نئی حد پر رہنے کے لیے ایپ %2$s سے کچھ فائلیں ہٹا سکتی ہے۔ جاری رکھیں؟</string>
     <string name="downloading">ڈاؤن لوڈ ہو رہا ہے</string>
     <string name="device_connect_device_type_desktop">ڈیسک ٹاپ</string>
@@ -883,7 +883,7 @@
     <string name="export_as_format">“%1$s” کی صورت میں برآمد کریں</string>
     <string name="statistics_share">سننے کے اعداد و شمار شیئر کریں</string>
     <string name="recognition_no_match_message">یہ گانا شناخت نہیں ہو سکا۔</string>
-    <string name="backup_restore_import_desc">Metrolist کا بیک اپ بحال کریں۔ کامیاب بحالی کے بعد ایپ دوبارہ شروع ہو گی۔</string>
+    <string name="backup_restore_import_desc">MasGel Music کا بیک اپ بحال کریں۔ کامیاب بحالی کے بعد ایپ دوبارہ شروع ہو گی۔</string>
     <string name="settings_localization">زبان اور علاقہ</string>
     <string name="lyrics_text_size">بول کے متن کا سائز</string>
     <string name="device_connect_unshareable_queue">اس قطار میں مقامی فائلیں ہیں اس لیے اسے شیئر نہیں کیا جا سکتا۔</string>
@@ -1081,7 +1081,7 @@
     <string name="statistics_date_range">%1$s تا %2$s</string>
     <string name="import_default_imported_playlist_title">درآمد کردہ پلے لسٹ</string>
     <string name="language_arabic">عربی</string>
-    <string name="restore_in_progress">آپ کا بیک اپ بحال ہو رہا ہے…\nMetrolist خود بخود دوبارہ شروع ہو گا۔</string>
+    <string name="restore_in_progress">آپ کا بیک اپ بحال ہو رہا ہے…\nMasGel Music خود بخود دوبارہ شروع ہو گا۔</string>
     <string name="menu_select_all">سب منتخب کریں</string>
     <string name="enable_landscape_scaling">افقی موڈ میں پیمانہ</string>
     <string name="listen_together_pending_suggestions">زیر التوا تجاویز</string>
@@ -2156,7 +2156,7 @@
     <string name="removed_from_library">لائبریری سے ہٹا دیا گیا</string>
     <string name="top_playlist_subtitle">آپ کی پلے بیک سرگزشت کی بنیاد پر</string>
     <string name="listen_together_host_action">میزبانی کریں</string>
-    <string name="restore_backup_desc">Android یا ڈیسک ٹاپ کا Metrolist بیک اپ درآمد کریں اور ایپ دوبارہ شروع کریں</string>
+    <string name="restore_backup_desc">Android یا ڈیسک ٹاپ کا MasGel Music بیک اپ درآمد کریں اور ایپ دوبارہ شروع کریں</string>
     <string name="spotify_login_waiting">Spotify سائن ان کا انتظار ہے…</string>
     <string name="no_episode_description">اس قسط کی تفصیل دستیاب نہیں۔</string>
     <string name="album_order_original">البم کی ترتیب</string>
@@ -2221,7 +2221,7 @@
     <string name="duration">دورانیہ</string>
     <string name="action_login">لاگ ان کریں</string>
     <string name="token_login_sensitive_warning_generic">ٹوکن ہرگز کسی سے شیئر نہ کریں۔</string>
-    <string name="credits_license_desc">Metrolist کا لائسنس GPL-3.0 ہے</string>
+    <string name="credits_license_desc">MasGel Music کا لائسنس GPL-3.0 ہے</string>
     <string name="update_pending">اپ ڈیٹ زیر التوا ہے</string>
     <string name="token_login_title">لاگ ان ٹوکن</string>
     <string name="metroeq_preset_rock">راک</string>
@@ -2315,7 +2315,7 @@
     <string name="switch_youtube_channel">YouTube چینل بدلیں</string>
     <string name="android_auto_pinned_playlists_count">پن کی گئی: %2$d میں سے %1$d</string>
     <string name="done">ہو گیا</string>
-    <string name="create_backup_dialog_title">Metrolist کا بیک اپ بنائیں</string>
+    <string name="create_backup_dialog_title">MasGel Music کا بیک اپ بنائیں</string>
     <string name="menu_back">واپس</string>
     <string name="spotify_session_read_failed">Spotify کا سیشن پڑھا نہیں جا سکا۔</string>
     <string name="unknown_artist">نامعلوم فنکار</string>
@@ -2476,7 +2476,7 @@
     <string name="automatic_backup_daily">روزانہ</string>
     <string name="automatic_backup_weekly">ہفتہ وار</string>
     <string name="automatic_backup_monthly">ماہانہ</string>
-    <string name="automatic_backup_location">بیک اپ اسی ڈیوائس پر رہتے ہیں۔ موبائل آپریٹنگ سسٹم انہیں مؤخر کر سکتے ہیں۔ ڈیسک ٹاپ پر بیک اپ اس وقت بنتے ہیں جب Metrolist کھلا ہو۔</string>
+    <string name="automatic_backup_location">بیک اپ اسی ڈیوائس پر رہتے ہیں۔ موبائل آپریٹنگ سسٹم انہیں مؤخر کر سکتے ہیں۔ ڈیسک ٹاپ پر بیک اپ اس وقت بنتے ہیں جب MasGel Music کھلا ہو۔</string>
     <string name="automatic_backup_restore">خودکار بیک اپ بحال کریں</string>
     <string name="automatic_backup_restore_empty">کوئی خودکار بیک اپ دستیاب نہیں۔</string>
     <string name="automatic_backup_restore_desc">بحال کرنے کے لیے کوئی محفوظ شدہ خودکار بیک اپ منتخب کریں۔</string>

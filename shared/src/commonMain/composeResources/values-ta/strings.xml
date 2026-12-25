@@ -374,8 +374,8 @@
     <string name="theme_color_rose">இளஞ்சிவப்பு</string>
     <string name="theme_color_red">சிவப்பு</string>
     <string name="theme_color_gold">பொன்னிறம்</string>
-    <string name="backup_unsupported_format">இந்தக் காப்புப்பிரதி வடிவத்தை Metrolist இன் இந்தப் பதிப்பு ஆதரிக்கவில்லை.</string>
-    <string name="backup_unsupported_database">இந்தக் காப்புப்பிரதியில் உள்ள தரவுத்தளப் பதிப்பை Metrolist இன் இந்தப் பதிப்பு ஆதரிக்கவில்லை.</string>
+    <string name="backup_unsupported_format">இந்தக் காப்புப்பிரதி வடிவத்தை MasGel Music இன் இந்தப் பதிப்பு ஆதரிக்கவில்லை.</string>
+    <string name="backup_unsupported_database">இந்தக் காப்புப்பிரதியில் உள்ள தரவுத்தளப் பதிப்பை MasGel Music இன் இந்தப் பதிப்பு ஆதரிக்கவில்லை.</string>
     <string name="backup_too_large">காப்புப்பிரதி ஆதரிக்கப்படும் அளவு அல்லது பதிவுகளின் எண்ணிக்கை வரம்பை மீறுகிறது.</string>
     <string name="backup_invalid_data">காப்புப்பிரதியைப் படிக்கவோ சரிபார்க்கவோ முடியவில்லை. அது சேதமடைந்திருக்கலாம் அல்லது ஆதரிக்கப்படாத தரவைக் கொண்டிருக்கலாம்.</string>
     <string name="search_history_removal_failed">கணக்கின் தேடல் வரலாற்றை அழிக்க முடியவில்லை. இணையத்தில் இணைந்ததும் மீண்டும் முயற்சிக்கவும்.</string>
@@ -388,7 +388,7 @@
     <string name="onboarding_migration_title">உங்கள் v13 நூலகம் இங்கே உள்ளது</string>
     <string name="onboarding_migration_description">தனித்த Metrolist தரவுத்தளத்தைக் கண்டறிந்தோம். பாடல் பட்டியல்கள், வரலாறு, விருப்பங்கள் மற்றும் நூலகத் தரவை அதே இடத்தில் மாற்றவும். மாற்றம் தோல்வியுற்றால் அசல் தரவுத்தளத்தை மீட்டெடுக்கலாம்.</string>
     <string name="onboarding_migration_complete_title">உங்கள் கணக்கு மாற்றப்பட்டது</string>
-    <string name="onboarding_migration_complete_description">உங்கள் கணக்கு, பாடல் பட்டியல்கள், வரலாறு, விருப்பங்கள் மற்றும் நூலகத் தரவு இந்த Metrolist பதிப்பில் தயாராக உள்ளன.</string>
+    <string name="onboarding_migration_complete_description">உங்கள் கணக்கு, பாடல் பட்டியல்கள், வரலாறு, விருப்பங்கள் மற்றும் நூலகத் தரவு இந்த MasGel Music பதிப்பில் தயாராக உள்ளன.</string>
     <string name="onboarding_crash_reports_title">MasGel Music-ஐ மேம்படுத்த உதவுங்கள்</string>
     <string name="onboarding_crash_reports_description">சிக்கல்களைக் கண்டறிந்து சரிசெய்ய உதவ, விருப்பப்பட்டால் Sentry வழியாகக் கண்டறிதல் தரவைப் பகிரவும். இதை எந்த நேரத்திலும் அமைப்புகளில் மாற்றலாம்.</string>
     <string name="onboarding_notifications_title">அறிவிப்புகளை அனுமதி</string>
@@ -408,7 +408,7 @@
     <string name="onboarding_settings_hint">MasGel Music-ஐத் தனிப்பயனாக்க, மேல் வலதுபுற மெனுவிலிருந்து அமைப்புகளைத் திறக்கவும்.</string>
     <string name="onboarding_no_saved_accounts">இணைக்கப்பட்ட கணக்குகள் எதுவும் கிடைக்கவில்லை.</string>
     <string name="onboarding_account_picture">%1$s இன் சுயவிவரப் படம்</string>
-    <string name="onboarding_backup_picker_title">Metrolist காப்புப்பிரதியை மீட்டெடு</string>
+    <string name="onboarding_backup_picker_title">MasGel Music காப்புப்பிரதியை மீட்டெடு</string>
     <string name="onboarding_backup_picker_error">காப்புப்பிரதித் தேர்வியைத் திறக்க முடியவில்லை: %1$s</string>
     <string name="onboarding_backup_restore_failed">மீட்டெடுக்க முடியவில்லை: %1$s</string>
     <string name="new_badge">புதியது</string>
@@ -663,7 +663,7 @@
     <string name="podcast">பாட்காஸ்ட்</string>
     <string name="play_next_desc">வரிசையின் தொடக்கத்தில் சேர்</string>
     <string name="lyrics_provider_better_lyrics_description">சொல் வாரியாக ஒத்திசைத்த TTML. கிடைத்தால் பாடகர் பங்குகள், பின்னணிக் குரல்கள் மற்றும் ஒலிபெயர்ப்புகளும் அடங்கும்</string>
-    <string name="restoring_backup">உங்கள் காப்புப்பிரதி மீட்டெடுக்கப்படுகிறது…\nMetrolist தானாக மீண்டும் தொடங்கும்.</string>
+    <string name="restoring_backup">உங்கள் காப்புப்பிரதி மீட்டெடுக்கப்படுகிறது…\nMasGel Music தானாக மீண்டும் தொடங்கும்.</string>
     <string name="settings_library_grid_columns">நூலகக் கட்டத்தின் நெடுவரிசைகள்</string>
     <string name="spotify_import_alert_title">Spotify இறக்குமதி</string>
     <string name="ai_provider">வழங்குநர்</string>
@@ -790,7 +790,7 @@
     <string name="restore_hidden_item_title">மீண்டும் காட்டவா?</string>
     <string name="updates_notifications">புதுப்பிப்பு அறிவிப்புகள்</string>
     <string name="csv_first_row_header">முதல் வரி தலைப்பு</string>
-    <string name="backup_picker_title">Metrolist காப்புப்பிரதியை மீட்டெடு</string>
+    <string name="backup_picker_title">MasGel Music காப்புப்பிரதியை மீட்டெடு</string>
     <string name="cache_size_warning_message">புதிய வரம்பு தற்போதைய பயன்பாட்டை விடக் குறைவு (%1$s). புதிய வரம்புக்குள் இருக்கச் செயலி %2$s இலிருந்து சில கோப்புகளை அகற்றலாம். தொடரவா?</string>
     <string name="device_connect_device_type_desktop">கணினி</string>
     <string name="scrobble_enable">கேட்ட பாடல்களைப் பதிவுசெய்தல்</string>
@@ -953,7 +953,7 @@
     <string name="export_as_format">“%1$s” என ஏற்றுமதி செய்</string>
     <string name="statistics_share">கேட்ட இசையின் புள்ளிவிவரங்களைப் பகிர்</string>
     <string name="recognition_no_match_message">இந்தப் பாடலை அடையாளம் காண முடியவில்லை.</string>
-    <string name="backup_restore_import_desc">Metrolist காப்புப்பிரதியை மீட்டெடு. மீட்டெடுத்ததும் செயலி மீண்டும் தொடங்கும்.</string>
+    <string name="backup_restore_import_desc">MasGel Music காப்புப்பிரதியை மீட்டெடு. மீட்டெடுத்ததும் செயலி மீண்டும் தொடங்கும்.</string>
     <string name="settings_localization">மொழியும் பகுதியும்</string>
     <string name="lyrics_text_size">பாடல் வரிகளின் எழுத்தளவு</string>
     <string name="device_connect_unshareable_queue">இந்த வரிசையில் உள்ளூர்க் கோப்புகள் இருப்பதால் பகிர முடியாது.</string>
@@ -1012,7 +1012,7 @@
     <string name="ai_translation_failed_key">AI மொழிபெயர்ப்பு தோல்வியடைந்தது: செல்லாத அல்லது காலாவதியான விசை</string>
     <string name="listen_together_log_kicked_from_room">அறையிலிருந்து வெளியேற்றப்பட்டீர்கள்</string>
     <string name="yeah">ஆம்!</string>
-    <string name="settings_updates_available_description">Metrolistக்குப் புதிய புதுப்பிப்பு கிடைக்கிறது</string>
+    <string name="settings_updates_available_description">MasGel Musicக்குப் புதிய புதுப்பிப்பு கிடைக்கிறது</string>
     <string name="appearance_slim_bottom_nav">மெலிதான கீழ் வழிசெலுத்தல் பட்டி</string>
     <string name="menu_increase_volume">ஒலி அளவை உயர்த்து</string>
     <string name="ai_translation_for_track">இந்தப் பாடலுக்கான AI மொழிபெயர்ப்பு</string>
@@ -1143,7 +1143,7 @@
     <string name="statistics_date_range">%1$s முதல் %2$s வரை</string>
     <string name="import_default_imported_playlist_title">இறக்குமதி செய்த பாடல் பட்டியல்</string>
     <string name="language_arabic">அரபு</string>
-    <string name="restore_in_progress">உங்கள் காப்புப்பிரதி மீட்டெடுக்கப்படுகிறது…\nMetrolist தானாக மீண்டும் தொடங்கும்.</string>
+    <string name="restore_in_progress">உங்கள் காப்புப்பிரதி மீட்டெடுக்கப்படுகிறது…\nMasGel Music தானாக மீண்டும் தொடங்கும்.</string>
     <string name="menu_select_all">அனைத்தையும் தேர்ந்தெடு</string>
     <string name="enable_landscape_scaling">கிடைமட்ட அளவாக்கம்</string>
     <string name="listen_together_pending_suggestions">நிலுவையிலுள்ள பரிந்துரைகள்</string>
@@ -1219,7 +1219,7 @@
     <string name="unlock_queue">வரிசைப் பூட்டைத் திற</string>
     <string name="add_to_top_of_queue">வரிசையின் தொடக்கத்தில் சேர்</string>
     <string name="appearance_play_videos_in_mini_player" tools:ignore="MissingTranslation">சிறு இசைப்பானில் வீடியோக்களை இயக்கு</string>
-    <string name="discord_continue_in_browser">உலாவியில் Discord உள்நுழைவைத் தொடரவும். முடிந்ததும் Metrolistக்குத் திரும்பவும்.</string>
+    <string name="discord_continue_in_browser">உலாவியில் Discord உள்நுழைவைத் தொடரவும். முடிந்ததும் MasGel Musicக்குத் திரும்பவும்.</string>
     <string name="settings_app_layout_summary">உள்ளடக்கமும் இசைப்பானும் சாளரத்தைப் பகிரும் முறையைத் தேர்ந்தெடு</string>
     <string name="device_connect_pair_code_message">%1$s இல் இதே குறியீடு உள்ளதா என உறுதிசெய்து இரு சாதனங்களிலும் ஒப்புதல் அளிக்கவும்.</string>
     <string name="enable_song_cache_desc">இயக்கத்தின்போது பாடல்களைத் தானாகத் தற்காலிகமாகச் சேமி</string>
@@ -1533,7 +1533,7 @@
     <string name="density_slightly_large">சற்றுப் பெரிது (115%)</string>
     <string name="ai_setup_browser_failed">உலாவியைத் திறக்க முடியவில்லை. மீண்டும் முயலவும்.</string>
     <string name="ai_setup_verify_description">“முடிந்தது” என்பதை அழுத்தினால் நீங்கள் தேர்ந்தெடுத்த இலவச மாதிரிக்குச் சிறிய சோதனை உரை அனுப்பப்படும். சோதனை வெற்றிபெற்ற பிறகே மொழிபெயர்ப்பு இயக்கப்படும்.</string>
-    <string name="account_keyring_required">உங்கள் கணக்கை மீட்டெடுக்க Metrolistக்குக் கணினியின் விசைத்தொகுப்பை அணுக வேண்டும். விசைத்தொகுப்பின் பூட்டைத் திறக்கவும். MasGel Music தானாக மீண்டும் முயலும்.</string>
+    <string name="account_keyring_required">உங்கள் கணக்கை மீட்டெடுக்க MasGel Musicக்குக் கணினியின் விசைத்தொகுப்பை அணுக வேண்டும். விசைத்தொகுப்பின் பூட்டைத் திறக்கவும். MasGel Music தானாக மீண்டும் முயலும்.</string>
     <string name="language_chinese">சீனம்</string>
     <string name="settings_quick_add_summary">Android Auto இல் “பாடல் பட்டியலில் சேர்” பொத்தானுக்கான பாடல் பட்டியல்</string>
     <string name="ai_provider_group_custom">தனிப்பயன் முனையங்கள்</string>
@@ -1582,7 +1582,7 @@
     <string name="saved_to_library">நூலகத்தில் சேமிக்கப்பட்டது</string>
     <string name="no_bio_title">வாழ்க்கைக் குறிப்பு இல்லை</string>
     <string name="app_font_downloading">%1$s பதிவிறங்குகிறது…</string>
-    <string name="account_linux_keyring_required">உங்கள் கணக்கை மீட்டெடுக்க Metrolistக்குக் கணினி விசைத்தொகுப்பு தேவை. libsecret-tools அல்லது உங்கள் இயக்க முறைமையில் secret-tool வழங்கும் தொகுப்பை நிறுவவும். விசைத்தொகுப்பு இயங்குவதையும் அதன் பூட்டு திறந்திருப்பதையும் உறுதிசெய்யவும். MasGel Music தானாக மீண்டும் முயலும்.</string>
+    <string name="account_linux_keyring_required">உங்கள் கணக்கை மீட்டெடுக்க MasGel Musicக்குக் கணினி விசைத்தொகுப்பு தேவை. libsecret-tools அல்லது உங்கள் இயக்க முறைமையில் secret-tool வழங்கும் தொகுப்பை நிறுவவும். விசைத்தொகுப்பு இயங்குவதையும் அதன் பூட்டு திறந்திருப்பதையும் உறுதிசெய்யவும். MasGel Music தானாக மீண்டும் முயலும்.</string>
     <string name="widget_recognizer_name">இசை அடையாளங்காட்டி</string>
     <string name="device_connect_name_label">சாதனப் பெயர்</string>
     <string name="compact_rounded">சிறிய வட்ட வடிவம்</string>
@@ -2179,7 +2179,7 @@
     <string name="removed_from_library">நூலகத்திலிருந்து அகற்றப்பட்டது</string>
     <string name="top_playlist_subtitle">நீங்கள் இயக்கிய வரலாற்றின் அடிப்படையில்</string>
     <string name="listen_together_host_action">நடத்து</string>
-    <string name="restore_backup_desc">Android அல்லது கணினிக்கான Metrolist காப்புப்பிரதியை இறக்குமதி செய்து மீண்டும் தொடங்கு</string>
+    <string name="restore_backup_desc">Android அல்லது கணினிக்கான MasGel Music காப்புப்பிரதியை இறக்குமதி செய்து மீண்டும் தொடங்கு</string>
     <string name="spotify_login_waiting">Spotify உள்நுழைவுக்காகக் காத்திருக்கிறது…</string>
     <string name="no_episode_description">இந்த அத்தியாயத்துக்கு விளக்கம் இல்லை.</string>
     <string name="album_order_original">ஆல்ப வரிசை</string>
@@ -2245,7 +2245,7 @@
     <string name="duration">கால அளவு</string>
     <string name="settings_log_directory_summary">சேமித்த பதிவுக் கோப்புகளைக் கோப்பு மேலாளரில் உலாவு</string>
     <string name="token_login_sensitive_warning_generic">டோக்கனை யாருடனும் பகிர வேண்டாம்.</string>
-    <string name="credits_license_desc">Metrolist GPL-3.0 உரிமத்தின் கீழ் வழங்கப்படுகிறது</string>
+    <string name="credits_license_desc">MasGel Music GPL-3.0 உரிமத்தின் கீழ் வழங்கப்படுகிறது</string>
     <string name="update_pending">புதுப்பிப்பு நிலுவையில் உள்ளது</string>
     <string name="token_login_title">உள்நுழைவு டோக்கன்</string>
     <string name="metroeq_preset_rock">ராக்</string>
@@ -2275,7 +2275,7 @@
     <string name="sensitive_backup">தனிப்பட்ட தரவுள்ள காப்புப்பிரதி</string>
     <string name="import_error_empty_input">உள்ளீடு காலியாக இருக்கக்கூடாது</string>
     <string name="stored_remove_selected_message">தேர்ந்தெடுத்த சேமிக்கப்பட்ட ஒலிக் கோப்புகள் நீக்கப்படும்.</string>
-    <string name="settings_notification_access_summary">Metrolistக்கு Android அனுமதிக்கும் அறிவிப்புகளைத் தேர்ந்தெடு</string>
+    <string name="settings_notification_access_summary">MasGel Musicக்கு Android அனுமதிக்கும் அறிவிப்புகளைத் தேர்ந்தெடு</string>
     <string name="app_icon_original">அசல்</string>
     <string name="device_connect_enable">இயக்கு</string>
     <string name="updates_nightly_builds">இரவுப் பதிப்புகள்</string>
@@ -2331,7 +2331,7 @@
     <string name="switch_youtube_channel">YouTube சேனலை மாற்று</string>
     <string name="android_auto_pinned_playlists_count">பொருத்தியவை: %2$d இல் %1$d</string>
     <string name="done">முடிந்தது</string>
-    <string name="create_backup_dialog_title">Metrolist காப்புப்பிரதியை உருவாக்கு</string>
+    <string name="create_backup_dialog_title">MasGel Music காப்புப்பிரதியை உருவாக்கு</string>
     <string name="menu_back">பின்செல்</string>
     <string name="spotify_session_read_failed">Spotify அமர்வைப் படிக்க முடியவில்லை.</string>
     <string name="unknown_artist">தெரியாத கலைஞர்</string>
@@ -2474,7 +2474,7 @@
     <string name="automatic_backup_daily">தினமும்</string>
     <string name="automatic_backup_weekly">வாரந்தோறும்</string>
     <string name="automatic_backup_monthly">மாதந்தோறும்</string>
-    <string name="automatic_backup_location">காப்புப்பிரதிகள் இந்தச் சாதனத்திலேயே இருக்கும். மொபைல் இயக்க முறைமைகள் இவற்றைத் தாமதப்படுத்தலாம். கணினியில் Metrolist திறந்திருக்கும்போது காப்புப்பிரதி எடுக்கப்படும்.</string>
+    <string name="automatic_backup_location">காப்புப்பிரதிகள் இந்தச் சாதனத்திலேயே இருக்கும். மொபைல் இயக்க முறைமைகள் இவற்றைத் தாமதப்படுத்தலாம். கணினியில் MasGel Music திறந்திருக்கும்போது காப்புப்பிரதி எடுக்கப்படும்.</string>
     <string name="automatic_backup_restore">தானியங்கு காப்புப்பிரதியை மீட்டெடு</string>
     <string name="automatic_backup_restore_empty">தானியங்கு காப்புப்பிரதிகள் இல்லை.</string>
     <string name="automatic_backup_restore_desc">மீட்டெடுக்கச் சேமித்த தானியங்குக் காப்புப்பிரதியைத் தேர்ந்தெடுக்கவும்.</string>

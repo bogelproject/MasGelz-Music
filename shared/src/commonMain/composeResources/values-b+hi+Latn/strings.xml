@@ -251,7 +251,7 @@
     <string name="open_github_profile">GitHub profile kholein</string>
     <string name="sponsor_developer">Developer ko sponsor karein</string>
     <string name="credits_license_name">License</string>
-    <string name="credits_license_desc">Metrolist GPL-3.0 license ke antargat aata hai.</string>
+    <string name="credits_license_desc">MasGel Music GPL-3.0 license ke antargat aata hai.</string>
     <string name="devmode_already_active" translatable="true">Developer mode pehle se chalu hai</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">MasGel Music par sunein</string>
@@ -462,11 +462,11 @@
         <item quantity="other">%1$d gaane import hue</item>
     </plurals>
     <string name="backup_restore_export_desc">Settings, library ka database, playlists, likes aur history ek ZIP file mein export karein</string>
-    <string name="backup_restore_import_desc">Metrolist ka backup restore karein. Restore hone ke baad app phir se shuru hoga.</string>
+    <string name="backup_restore_import_desc">MasGel Music ka backup restore karein. Restore hone ke baad app phir se shuru hoga.</string>
     <string name="backup_restore_busy">Kaam chal raha hai…</string>
     <string name="backup_sensitive_title">Samwedansheel backup</string>
     <string name="backup_sensitive_message">Backup mein aapki API keys, account ki login jaankari, authentication cookies, session tokens aur doosri samvedansheel jaankari hoti hai. Jiske paas bhi yeh file hogi, woh aapke accounts khol sakta hai. Ise surakshit rakhein. Kabhi kisi se share na karein.</string>
-    <string name="restore_in_progress">Aapka backup restore ho raha hai…\nMetrolist apne aap phir se shuru hoga.</string>
+    <string name="restore_in_progress">Aapka backup restore ho raha hai…\nMasGel Music apne aap phir se shuru hoga.</string>
     <string name="scrobble_tap_to_disconnect">Disconnect karne ke liye tap karein</string>
     <string name="scrobble_enable">Scrobbling</string>
     <string name="scrobble_now_playing">Abhi chal rahe gaane ke updates</string>
@@ -801,8 +801,8 @@
     <string name="theme_color_rose">Gulabi</string>
     <string name="theme_color_red">Laal</string>
     <string name="theme_color_gold">Sunehra</string>
-    <string name="backup_unsupported_format">Metrolist ka yeh version is backup format ko support nahi karta.</string>
-    <string name="backup_unsupported_database">Is backup mein database ka version Metrolist ke is version mein samarthit nahi hai.</string>
+    <string name="backup_unsupported_format">MasGel Music ka yeh version is backup format ko support nahi karta.</string>
+    <string name="backup_unsupported_database">Is backup mein database ka version MasGel Music ke is version mein samarthit nahi hai.</string>
     <string name="backup_too_large">Backup ka aakar ya entries ki sankhya tay seema se zyada hai.</string>
     <string name="backup_invalid_data">Backup padha ya satyapit nahi kiya ja saka. Yeh kharab ho sakta hai ya ismein asamarthit data ho sakta hai.</string>
     <string name="search_history_removal_failed">Account ki search history saaf nahi ho payi. Internet se judne par dobara koshish karein.</string>
@@ -815,7 +815,7 @@
     <string name="onboarding_migration_title">Aapki v13 library yahan hai</string>
     <string name="onboarding_migration_description">Hamein Metrolist ka ek alag database mila hai. Playlists, history, likes aur library ka data yahin migrate karein. Migration fail hone par aap asli database wapas laa sakte hain.</string>
     <string name="onboarding_migration_complete_title">Aapka khata migrate ho gaya</string>
-    <string name="onboarding_migration_complete_description">Aapka account, playlists, history, likes aur library ka data Metrolist ke is version mein taiyaar hain.</string>
+    <string name="onboarding_migration_complete_description">Aapka account, playlists, history, likes aur library ka data MasGel Music ke is version mein taiyaar hain.</string>
     <string name="onboarding_crash_reports_title">MasGel Music ko behtar banane mein madad karein</string>
     <string name="onboarding_crash_reports_description">Samasyaon ko dhoondhne aur theek karne mein hamari madad ke liye Sentry se vaikalpik diagnostic jaankari saajha karein. Aap ise kabhi bhi Settings mein badal sakte hain.</string>
     <string name="onboarding_notifications_title">Suchnaon ki anumati dein</string>
@@ -835,7 +835,7 @@
     <string name="onboarding_settings_hint">MasGel Music ko apne hisaab se badalne ke liye upar daayein menu se Settings kholein.</string>
     <string name="onboarding_no_saved_accounts">Koi juda hua khata nahi mila.</string>
     <string name="onboarding_account_picture">%1$s ki profile tasveer</string>
-    <string name="onboarding_backup_picker_title">Metrolist ka backup vapas layein</string>
+    <string name="onboarding_backup_picker_title">MasGel Music ka backup vapas layein</string>
     <string name="onboarding_backup_picker_error">Backup chunne ka vikalp khul nahi saka: %1$s</string>
     <string name="onboarding_backup_restore_failed">Backup vapas nahi laya ja saka: %1$s</string>
     <string name="new_badge">Naya</string>
@@ -1095,7 +1095,7 @@
     <string name="menu_download">Download karein</string>
     <string name="podcast">Podcast</string>
     <string name="play_next_desc">Apni kataar mein sabse upar jodein</string>
-    <string name="restoring_backup">Aapka backup restore ho raha hai…\nMetrolist apne aap phir se shuru hoga.</string>
+    <string name="restoring_backup">Aapka backup restore ho raha hai…\nMasGel Music apne aap phir se shuru hoga.</string>
     <string name="settings_library_grid_columns">Library grid mein columns</string>
     <string name="spotify_import_alert_title">Spotify se import</string>
     <string name="ai_provider">Provider</string>
@@ -1190,7 +1190,7 @@
     <string name="listen_together">Saath sunein</string>
     <string name="restore_hidden_item_title">Phir dikhayein?</string>
     <string name="csv_first_row_header">Pehli row mein headings hain</string>
-    <string name="backup_picker_title">Metrolist ka backup vapas layein</string>
+    <string name="backup_picker_title">MasGel Music ka backup vapas layein</string>
     <string name="cache_size_warning_message">Cache ki nayi seema abhi istemal ho rahi jagah (%1$s) se kam hai. Is seema mein rehne ke liye app %2$s se kuch files hata sakta hai. Aage badhein?</string>
     <string name="downloading">Download ho raha hai</string>
     <string name="device_connect_device_type_desktop">Desktop</string>
@@ -2260,7 +2260,7 @@
     <string name="removed_from_library">Library se hata diya</string>
     <string name="top_playlist_subtitle">Aapki sunne ki history ke hisaab se</string>
     <string name="listen_together_host_action">Mezbaani karein</string>
-    <string name="restore_backup_desc">Android ya desktop ka Metrolist backup import karke app phir shuru karein</string>
+    <string name="restore_backup_desc">Android ya desktop ka MasGel Music backup import karke app phir shuru karein</string>
     <string name="spotify_login_waiting">Spotify mein sign-in ka intezaar hai…</string>
     <string name="no_episode_description">Is episode ka vivaran uplabdh nahi hai.</string>
     <string name="album_order_original">Album ka kram</string>
@@ -2381,7 +2381,7 @@
     <string name="credits">Shrey</string>
     <string name="switch_youtube_channel">YouTube channel badlein</string>
     <string name="done">Ho gaya</string>
-    <string name="create_backup_dialog_title">Metrolist ka backup banayein</string>
+    <string name="create_backup_dialog_title">MasGel Music ka backup banayein</string>
     <string name="menu_back">Vapas</string>
     <string name="spotify_session_read_failed">Spotify session padha nahi ja saka.</string>
     <string name="unknown_artist">Anjaan kalakar</string>
@@ -2481,7 +2481,7 @@
     <string name="automatic_backup_daily">Roz</string>
     <string name="automatic_backup_weekly">Har hafte</string>
     <string name="automatic_backup_monthly">Har mahine</string>
-    <string name="automatic_backup_location">Backup isi device par rehte hain. Mobile ka operating system backup lene mein deri kar sakta hai. Desktop par Metrolist khula hone par backup liya jaata hai.</string>
+    <string name="automatic_backup_location">Backup isi device par rehte hain. Mobile ka operating system backup lene mein deri kar sakta hai. Desktop par MasGel Music khula hone par backup liya jaata hai.</string>
     <string name="automatic_backup_restore">Automatic backup restore karein</string>
     <string name="automatic_backup_restore_empty">Koi automatic backup uplabdh nahi hai.</string>
     <string name="automatic_backup_restore_desc">Restore karne ke liye save kiya hua automatic backup chunein.</string>

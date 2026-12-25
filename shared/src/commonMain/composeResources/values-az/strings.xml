@@ -342,7 +342,7 @@
     <string name="support_prompt_message">Tərtibatçılara dəstək verməklə MasGel Music-in inkişafına kömək edin. Dəstək səhifəsini açmaq üçün tərtibatçının adına toxunun.</string>
     <string name="support_prompt_never_show">Bir daha göstərmə</string>
     <string name="credits_license_name">Lisenziya</string>
-    <string name="credits_license_desc">Metrolist GPL-3.0 lisenziyası ilə yayımlanır</string>
+    <string name="credits_license_desc">MasGel Music GPL-3.0 lisenziyası ilə yayımlanır</string>
     <string name="credits_collaborators_section">Əməkdaşlar</string>
     <string name="credits_leads_section">Rəhbərlər</string>
     <string name="credits_creator_section">Yaradıcı</string>
@@ -642,7 +642,7 @@
         <item quantity="other">%1$d trek idxal edildi</item>
     </plurals>
     <string name="backup_restore_export_desc">Ayarları, kitabxananın verilənlər bazasını, pleylistləri, bəyənmələri və tarixçəni ZIP faylına ixrac et</string>
-    <string name="backup_restore_import_desc">Metrolist ehtiyat nüsxəsini bərpa edin. Bərpa uğurla tamamlandıqdan sonra tətbiq yenidən başlayacaq.</string>
+    <string name="backup_restore_import_desc">MasGel Music ehtiyat nüsxəsini bərpa edin. Bərpa uğurla tamamlandıqdan sonra tətbiq yenidən başlayacaq.</string>
     <string name="backup_restore_busy">İcra olunur…</string>
     <string name="automatic_backup">Avtomatik ehtiyat nüsxə</string>
     <string name="automatic_backup_description">Ehtiyat nüsxəni avtomatik olaraq bu cihazda saxla və son 10 nüsxəni qoru.</string>
@@ -650,7 +650,7 @@
     <string name="automatic_backup_daily">Hər gün</string>
     <string name="automatic_backup_weekly">Hər həftə</string>
     <string name="automatic_backup_monthly">Hər ay</string>
-    <string name="automatic_backup_location">Ehtiyat nüsxələr bu cihazda qalır. Mobil əməliyyat sistemləri onların yaradılmasını təxirə sala bilər. Masaüstündə ehtiyat nüsxələr Metrolist açıq olarkən yaradılır.</string>
+    <string name="automatic_backup_location">Ehtiyat nüsxələr bu cihazda qalır. Mobil əməliyyat sistemləri onların yaradılmasını təxirə sala bilər. Masaüstündə ehtiyat nüsxələr MasGel Music açıq olarkən yaradılır.</string>
     <string name="automatic_backup_restore">Avtomatik ehtiyat nüsxəni bərpa et</string>
     <string name="automatic_backup_restore_empty">Avtomatik ehtiyat nüsxə yoxdur.</string>
     <string name="automatic_backup_restore_desc">Bərpa etmək üçün saxlanmış avtomatik ehtiyat nüsxəni seçin.</string>
@@ -666,7 +666,7 @@
     <string name="foreign_import_error_generic">Ehtiyat nüsxəni idxal etmək mümkün olmadı</string>
     <string name="backup_sensitive_title">Məxfi məlumatlar olan ehtiyat nüsxə</string>
     <string name="backup_sensitive_message">Ehtiyat nüsxələrdə API açarlarınız, hesaba giriş məlumatlarınız, autentifikasiya kukiləri, sessiya tokenləri və digər məxfi məlumatlar var. Bu faylı əldə edən hər kəs hesablarınıza daxil ola bilər. Onu təhlükəsiz yerdə saxlayın. Heç vaxt paylaşmayın.</string>
-    <string name="restore_in_progress">Ehtiyat nüsxəniz bərpa olunur…\nMetrolist avtomatik olaraq yenidən başlayacaq.</string>
+    <string name="restore_in_progress">Ehtiyat nüsxəniz bərpa olunur…\nMasGel Music avtomatik olaraq yenidən başlayacaq.</string>
     <string name="scrobble_tap_to_disconnect">Bağlantını kəsmək üçün toxunun</string>
     <string name="scrobble_enable">Dinləmələrin göndərilməsi</string>
     <string name="scrobble_now_playing">Oxudulan mahnı barədə yeniləmələr</string>
@@ -1606,7 +1606,7 @@
     <string name="onboarding_migration_title">13-cü versiyadakı kitabxananız buradadır</string>
     <string name="onboarding_migration_description">Ayrıca Metrolist verilənlər bazası tapıldı. Pleylistləri, tarixçəni, bəyənmələri və kitabxana məlumatlarını yerindəcə köçürün. Köçürmə alınmasa, ilkin verilənlər bazasını bərpa edə bilərsiniz.</string>
     <string name="onboarding_migration_complete_title">Hesabınız köçürüldü</string>
-    <string name="onboarding_migration_complete_description">Hesabınız, pleylistləriniz, tarixçəniz, bəyənmələriniz və kitabxana məlumatlarınız Metrolist-in bu versiyasında hazırdır.</string>
+    <string name="onboarding_migration_complete_description">Hesabınız, pleylistləriniz, tarixçəniz, bəyənmələriniz və kitabxana məlumatlarınız MasGel Music-in bu versiyasında hazırdır.</string>
     <string name="onboarding_crash_reports_title">MasGel Music-i təkmilləşdirməyə kömək edin</string>
     <string name="onboarding_crash_reports_description">Problemləri tapıb düzəltməyimizə kömək etmək üçün istəsəniz, Sentry vasitəsilə diaqnostika məlumatlarını paylaşın. Seçiminizi istənilən vaxt Ayarlarda dəyişə bilərsiniz.</string>
     <string name="onboarding_notifications_title">Bildirişlərə icazə ver</string>
@@ -1842,11 +1842,11 @@
     <string name="create_backup">Ehtiyat nüsxə yarat</string>
     <string name="create_backup_desc">Bütün ayarları, hesabları, giriş və kitabxana məlumatlarını ixrac et</string>
     <string name="restore_backup">Ehtiyat nüsxəni bərpa et</string>
-    <string name="restore_backup_desc">Android və ya masaüstü Metrolist ehtiyat nüsxəsini idxal et və yenidən başlat</string>
+    <string name="restore_backup_desc">Android və ya masaüstü MasGel Music ehtiyat nüsxəsini idxal et və yenidən başlat</string>
     <string name="sensitive_backup">Məxfi məlumatlar olan ehtiyat nüsxə</string>
     <string name="restore_backup_confirm">Ehtiyat nüsxə bərpa edilsin?</string>
     <string name="restore">Bərpa et</string>
-    <string name="restoring_backup">Ehtiyat nüsxəniz bərpa olunur…\nMetrolist avtomatik olaraq yenidən başlayacaq.</string>
+    <string name="restoring_backup">Ehtiyat nüsxəniz bərpa olunur…\nMasGel Music avtomatik olaraq yenidən başlayacaq.</string>
     <string name="hidden_items_count">Gizli elementlər (%1$d)</string>
     <string name="hidden_library_items">Kitabxanada gizlədilənlər</string>
     <string name="delete_playlist_confirm">Pleylist silinsin?</string>
@@ -1854,7 +1854,7 @@
     <string name="privacy_policy">Məxfilik siyasətimizi oxuyun</string>
     <string name="log_in">Daxil ol</string>
     <string name="restore_from_backup">Ehtiyat nüsxədən bərpa et</string>
-    <string name="onboarding_backup_picker_title">Metrolist ehtiyat nüsxəsini bərpa et</string>
+    <string name="onboarding_backup_picker_title">MasGel Music ehtiyat nüsxəsini bərpa et</string>
     <string name="onboarding_backup_picker_error">Ehtiyat nüsxə seçicisini açmaq mümkün olmadı: %1$s</string>
     <string name="onboarding_backup_restore_failed">Bərpa alınmadı: %1$s</string>
     <string name="edit_sidebar">Yan paneli redaktə et</string>
@@ -1965,8 +1965,8 @@
         <item quantity="other">%1$d mahnı</item>
     </plurals>
     <string name="app_data">Tətbiq məlumatları</string>
-    <string name="backup_picker_title">Metrolist ehtiyat nüsxəsini bərpa et</string>
-    <string name="create_backup_dialog_title">Metrolist ehtiyat nüsxəsi yarat</string>
+    <string name="backup_picker_title">MasGel Music ehtiyat nüsxəsini bərpa et</string>
+    <string name="create_backup_dialog_title">MasGel Music ehtiyat nüsxəsi yarat</string>
     <string name="backup_created">Ehtiyat nüsxə yaradıldı</string>
     <string name="backup_failed">Ehtiyat nüsxə yaratmaq alınmadı: %1$s</string>
     <string name="could_not_open_file_picker">Fayl seçicisini açmaq mümkün olmadı: %1$s</string>
@@ -2564,8 +2564,8 @@
     <string name="theme_color_rose">Çəhrayı</string>
     <string name="theme_color_red">Qırmızı</string>
     <string name="theme_color_gold">Qızılı</string>
-    <string name="backup_unsupported_format">Metrolist-in bu versiyası bu ehtiyat nüsxə formatını dəstəkləmir.</string>
-    <string name="backup_unsupported_database">Metrolist-in bu versiyası ehtiyat nüsxədəki verilənlər bazasının versiyasını dəstəkləmir.</string>
+    <string name="backup_unsupported_format">MasGel Music-in bu versiyası bu ehtiyat nüsxə formatını dəstəkləmir.</string>
+    <string name="backup_unsupported_database">MasGel Music-in bu versiyası ehtiyat nüsxədəki verilənlər bazasının versiyasını dəstəkləmir.</string>
     <string name="backup_too_large">Ehtiyat nüsxənin ölçüsü və ya qeydlərin sayı dəstəklənən həddi aşır.</string>
     <string name="backup_invalid_data">Ehtiyat nüsxəni oxumaq və ya yoxlamaq mümkün olmadı. O, zədələnmiş ola bilər və ya dəstəklənməyən məlumatlar ehtiva edə bilər.</string>
     <string name="search_history_removal_failed">Hesabın axtarış tarixçəsini təmizləmək mümkün olmadı. Bağlantı olduqda yenidən cəhd edin.</string>

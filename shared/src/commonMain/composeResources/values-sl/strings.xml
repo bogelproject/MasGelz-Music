@@ -266,7 +266,7 @@
     <string name="open_github_profile">Odpri GitHub profil</string>
     <string name="sponsor_developer">Sponzoriraj razvijalca</string>
     <string name="credits_license_name">Licenca</string>
-    <string name="credits_license_desc">Metrolist je licenciran pod licenco GPL-3.0.</string>
+    <string name="credits_license_desc">MasGel Music je licenciran pod licenco GPL-3.0.</string>
     <string name="devmode_already_active" translatable="true">Način za razvijalce je že aktiven</string>
     <string name="discord_enable_rich_presence">Omogoči Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Poslušajte MasGel Music</string>
@@ -497,8 +497,8 @@
     <string name="theme_color_rose">Rožnata</string>
     <string name="theme_color_red">Rdeča</string>
     <string name="theme_color_gold">Zlata</string>
-    <string name="backup_unsupported_format">Ta različica aplikacije Metrolist ne podpira oblike te varnostne kopije.</string>
-    <string name="backup_unsupported_database">Ta različica aplikacije Metrolist ne podpira različice zbirke podatkov v tej varnostni kopiji.</string>
+    <string name="backup_unsupported_format">Ta različica aplikacije MasGel Music ne podpira oblike te varnostne kopije.</string>
+    <string name="backup_unsupported_database">Ta različica aplikacije MasGel Music ne podpira različice zbirke podatkov v tej varnostni kopiji.</string>
     <string name="backup_too_large">Varnostna kopija presega dovoljeno velikost ali število vnosov.</string>
     <string name="backup_invalid_data">Varnostne kopije ni bilo mogoče prebrati ali preveriti. Morda je poškodovana ali vsebuje nepodprte podatke.</string>
     <string name="search_history_removal_failed">Zgodovine iskanja računa ni bilo mogoče počistiti. Poskusite znova, ko boste povezani.</string>
@@ -511,7 +511,7 @@
     <string name="onboarding_migration_title">Vaša knjižnica iz različice v13 je tukaj</string>
     <string name="onboarding_migration_description">Našli smo samostojno podatkovno zbirko Metrolist. Na mestu preselite sezname predvajanja, zgodovino poslušanja, všečke in podatke knjižnice. Če selitev ne uspe, lahko obnovite izvirno podatkovno zbirko.</string>
     <string name="onboarding_migration_complete_title">Vaš račun je bil preseljen</string>
-    <string name="onboarding_migration_complete_description">Vaš račun, seznami predvajanja, zgodovina poslušanja, všečki in podatki knjižnice so pripravljeni v tej različici aplikacije Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Vaš račun, seznami predvajanja, zgodovina poslušanja, všečki in podatki knjižnice so pripravljeni v tej različici aplikacije MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Pomagajte izboljšati MasGel Music</string>
     <string name="onboarding_crash_reports_description">Po želji delite diagnostične podatke prek storitve Sentry, da nam pomagate najti in odpraviti težave. To lahko kadar koli spremenite v Nastavitvah.</string>
     <string name="onboarding_notifications_title">Dovoli obvestila</string>
@@ -531,7 +531,7 @@
     <string name="onboarding_settings_hint">Za prilagoditev aplikacije MasGel Music odprite Nastavitve v meniju zgoraj desno.</string>
     <string name="onboarding_no_saved_accounts">Najden ni bil noben povezan račun.</string>
     <string name="onboarding_account_picture">Profilna slika uporabnika %1$s</string>
-    <string name="onboarding_backup_picker_title">Obnovi varnostno kopijo Metrolist</string>
+    <string name="onboarding_backup_picker_title">Obnovi varnostno kopijo MasGel Music</string>
     <string name="onboarding_backup_picker_error">Izbirnika varnostne kopije ni bilo mogoče odpreti: %1$s</string>
     <string name="onboarding_backup_restore_failed">Obnovitev ni uspela: %1$s</string>
     <string name="new_badge">Novo</string>
@@ -779,7 +779,7 @@
     <string name="podcast">Podkast</string>
     <string name="play_next_desc">Dodaj na začetek čakalne vrste</string>
     <string name="lyrics_provider_better_lyrics_description">TTML s sinhronizacijo po besedah, vlogami pevcev, spremljevalnimi vokali in prečrkovanjem, kadar so na voljo</string>
-    <string name="restoring_backup">Obnavljanje varnostne kopije…\nMetrolist se bo samodejno znova zagnal.</string>
+    <string name="restoring_backup">Obnavljanje varnostne kopije…\nMasGel Music se bo samodejno znova zagnal.</string>
     <string name="settings_library_grid_columns">Stolpci mreže knjižnice</string>
     <string name="spotify_import_alert_title">Uvoz iz storitve Spotify</string>
     <string name="ai_provider">Ponudnik</string>
@@ -897,7 +897,7 @@
     <string name="restore_hidden_item_title">Želite znova prikazati?</string>
     <string name="updates_notifications">Obvestila o posodobitvah</string>
     <string name="csv_first_row_header">Prva vrstica je glava</string>
-    <string name="backup_picker_title">Obnovi varnostno kopijo Metrolist</string>
+    <string name="backup_picker_title">Obnovi varnostno kopijo MasGel Music</string>
     <string name="cache_size_warning_message">Nova omejitev predpomnilnika je manjša od trenutne porabe (%1$s). Aplikacija lahko iz »%2$s« odstrani nekaj datotek, da ne preseže nove omejitve. Želite nadaljevati?</string>
     <string name="device_connect_device_type_desktop">Računalnik</string>
     <string name="scrobble_enable">Beleženje poslušanja</string>
@@ -1050,7 +1050,7 @@
     <string name="export_as_format">Izvozi kot »%1$s«</string>
     <string name="statistics_share">Deli statistiko poslušanja</string>
     <string name="recognition_no_match_message">Te skladbe ni bilo mogoče prepoznati.</string>
-    <string name="backup_restore_import_desc">Obnovite varnostno kopijo aplikacije Metrolist. Po uspešni obnovitvi se bo aplikacija znova zagnala.</string>
+    <string name="backup_restore_import_desc">Obnovite varnostno kopijo aplikacije MasGel Music. Po uspešni obnovitvi se bo aplikacija znova zagnala.</string>
     <string name="settings_localization">Jezik in regija</string>
     <string name="device_connect_unshareable_queue">Te čakalne vrste ni mogoče deliti, ker vsebuje lokalne datoteke.</string>
     <string name="settings_history_playlists_desc">Ustvari tedenske in mesečne sezname predvajanja iz zgodovine poslušanja. Seznami se samodejno osvežujejo in so prikazani v knjižnici.</string>
@@ -1227,7 +1227,7 @@
     <string name="statistics_date_range">%1$s – %2$s</string>
     <string name="import_default_imported_playlist_title">Uvožen seznam predvajanja</string>
     <string name="language_arabic">Arabščina</string>
-    <string name="restore_in_progress">Obnavljanje varnostne kopije…\nMetrolist se bo samodejno znova zagnal.</string>
+    <string name="restore_in_progress">Obnavljanje varnostne kopije…\nMasGel Music se bo samodejno znova zagnal.</string>
     <string name="menu_select_all">Izberi vse</string>
     <string name="enable_landscape_scaling">Merilo v ležečem načinu</string>
     <string name="listen_together_pending_suggestions">Predlogi, ki čakajo na odobritev</string>
@@ -2173,7 +2173,7 @@
     <string name="removed_from_library">Odstranjeno iz knjižnice</string>
     <string name="top_playlist_subtitle">Na podlagi vaše zgodovine predvajanja</string>
     <string name="listen_together_host_action">Ustvari sobo</string>
-    <string name="restore_backup_desc">Uvozi varnostno kopijo aplikacije Metrolist iz Androida ali računalnika in znova zaženi aplikacijo</string>
+    <string name="restore_backup_desc">Uvozi varnostno kopijo aplikacije MasGel Music iz Androida ali računalnika in znova zaženi aplikacijo</string>
     <string name="spotify_login_waiting">Čakanje na prijavo v Spotify…</string>
     <string name="no_episode_description">Za to epizodo ni opisa.</string>
     <string name="album_order_original">Vrstni red na albumu</string>
@@ -2318,7 +2318,7 @@
     <string name="switch_youtube_channel">Zamenjaj kanal v YouTubu</string>
     <string name="android_auto_pinned_playlists_count">Pripeto: %1$d od %2$d</string>
     <string name="done">Končano</string>
-    <string name="create_backup_dialog_title">Ustvari varnostno kopijo aplikacije Metrolist</string>
+    <string name="create_backup_dialog_title">Ustvari varnostno kopijo aplikacije MasGel Music</string>
     <string name="menu_back">Nazaj</string>
     <string name="spotify_session_read_failed">Seje Spotify ni bilo mogoče prebrati.</string>
     <string name="unknown_artist">Neznan izvajalec</string>
@@ -2509,7 +2509,7 @@
     <string name="automatic_backup_daily">Dnevno</string>
     <string name="automatic_backup_weekly">Tedensko</string>
     <string name="automatic_backup_monthly">Mesečno</string>
-    <string name="automatic_backup_location">Varnostne kopije ostanejo v tej napravi. Mobilni operacijski sistemi lahko kopiranje preložijo. V računalniku kopiranje poteka, ko je Metrolist odprt.</string>
+    <string name="automatic_backup_location">Varnostne kopije ostanejo v tej napravi. Mobilni operacijski sistemi lahko kopiranje preložijo. V računalniku kopiranje poteka, ko je MasGel Music odprt.</string>
     <string name="automatic_backup_restore">Obnovi samodejno varnostno kopijo</string>
     <string name="automatic_backup_restore_empty">Samodejnih varnostnih kopij ni na voljo.</string>
     <string name="automatic_backup_restore_desc">Izberite shranjeno samodejno varnostno kopijo za obnovitev.</string>

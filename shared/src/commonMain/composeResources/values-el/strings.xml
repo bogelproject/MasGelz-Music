@@ -382,8 +382,8 @@
     <string name="theme_color_rose">Ροζ</string>
     <string name="theme_color_red">Κόκκινο</string>
     <string name="theme_color_gold">Χρυσό</string>
-    <string name="backup_unsupported_format">Η μορφή αυτού του αντιγράφου ασφαλείας δεν υποστηρίζεται από αυτή την έκδοση του Metrolist.</string>
-    <string name="backup_unsupported_database">Η έκδοση της βάσης δεδομένων σε αυτό το αντίγραφο ασφαλείας δεν υποστηρίζεται από αυτή την έκδοση του Metrolist.</string>
+    <string name="backup_unsupported_format">Η μορφή αυτού του αντιγράφου ασφαλείας δεν υποστηρίζεται από αυτή την έκδοση του MasGel Music.</string>
+    <string name="backup_unsupported_database">Η έκδοση της βάσης δεδομένων σε αυτό το αντίγραφο ασφαλείας δεν υποστηρίζεται από αυτή την έκδοση του MasGel Music.</string>
     <string name="backup_too_large">Το αντίγραφο ασφαλείας υπερβαίνει το υποστηριζόμενο όριο μεγέθους ή πλήθους καταχωρίσεων.</string>
     <string name="backup_invalid_data">Δεν ήταν δυνατή η ανάγνωση ή η επικύρωση του αντιγράφου ασφαλείας. Ενδέχεται να είναι κατεστραμμένο ή να περιέχει μη υποστηριζόμενα δεδομένα.</string>
     <string name="search_history_removal_failed">Δεν ήταν δυνατή η εκκαθάριση του ιστορικού αναζήτησης του λογαριασμού. Δοκιμάστε ξανά όταν συνδεθείτε.</string>
@@ -396,7 +396,7 @@
     <string name="onboarding_migration_title">Η βιβλιοθήκη σας από την v13 είναι εδώ</string>
     <string name="onboarding_migration_description">Βρήκαμε μια ανεξάρτητη βάση δεδομένων του Metrolist. Μεταφέρετε επιτόπου τις λίστες αναπαραγωγής, το ιστορικό, τις επισημάνσεις «Μου αρέσει» και τα δεδομένα της βιβλιοθήκης. Μπορείτε να ανακτήσετε την αρχική βάση δεδομένων αν η μεταφορά αποτύχει.</string>
     <string name="onboarding_migration_complete_title">Ο λογαριασμός σας μεταφέρθηκε</string>
-    <string name="onboarding_migration_complete_description">Ο λογαριασμός σας, οι λίστες αναπαραγωγής, το ιστορικό, οι επισημάνσεις «Μου αρέσει» και τα δεδομένα της βιβλιοθήκης σας είναι έτοιμα σε αυτή την έκδοση του Metrolist.</string>
+    <string name="onboarding_migration_complete_description">Ο λογαριασμός σας, οι λίστες αναπαραγωγής, το ιστορικό, οι επισημάνσεις «Μου αρέσει» και τα δεδομένα της βιβλιοθήκης σας είναι έτοιμα σε αυτή την έκδοση του MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Βοηθήστε στη βελτίωση του MasGel Music</string>
     <string name="onboarding_crash_reports_description">Μοιραστείτε προαιρετικά διαγνωστικά δεδομένα μέσω του Sentry για να μας βοηθήσετε να εντοπίζουμε και να διορθώνουμε προβλήματα. Μπορείτε να το αλλάξετε οποιαδήποτε στιγμή στις Ρυθμίσεις.</string>
     <string name="onboarding_notifications_title">Να επιτρέπονται οι ειδοποιήσεις</string>
@@ -416,7 +416,7 @@
     <string name="onboarding_settings_hint">Ανοίξτε τις Ρυθμίσεις από το μενού επάνω δεξιά για να προσαρμόσετε το MasGel Music.</string>
     <string name="onboarding_no_saved_accounts">Δεν βρέθηκαν συνδεδεμένοι λογαριασμοί.</string>
     <string name="onboarding_account_picture">Εικόνα προφίλ του χρήστη %1$s</string>
-    <string name="onboarding_backup_picker_title">Επαναφορά αντιγράφου ασφαλείας του Metrolist</string>
+    <string name="onboarding_backup_picker_title">Επαναφορά αντιγράφου ασφαλείας του MasGel Music</string>
     <string name="onboarding_backup_picker_error">Δεν ήταν δυνατό το άνοιγμα της επιλογής αντιγράφου ασφαλείας: %1$s</string>
     <string name="onboarding_backup_restore_failed">Η επαναφορά απέτυχε: %1$s</string>
     <string name="new_badge">Νέο</string>
@@ -713,7 +713,7 @@
     <string name="podcast">Podcast</string>
     <string name="play_next_desc">Προσθήκη στην αρχή της ουράς σας</string>
     <string name="lyrics_provider_better_lyrics_description">TTML με συγχρονισμό ανά λέξη, ρόλους τραγουδιστών, δεύτερες φωνές και μεταγραφές, όταν διατίθενται</string>
-    <string name="restoring_backup">Επαναφορά του αντιγράφου ασφαλείας σας…\nΤο Metrolist θα επανεκκινηθεί αυτόματα.</string>
+    <string name="restoring_backup">Επαναφορά του αντιγράφου ασφαλείας σας…\nΤο MasGel Music θα επανεκκινηθεί αυτόματα.</string>
     <string name="settings_library_grid_columns">Στήλες πλέγματος βιβλιοθήκης</string>
     <string name="spotify_import_alert_title">Εισαγωγή από το Spotify</string>
     <string name="ai_provider">Πάροχος</string>
@@ -825,7 +825,7 @@
     <string name="restore_hidden_item_title">Να εμφανιστεί ξανά;</string>
     <string name="updates_notifications">Ειδοποιήσεις ενημερώσεων</string>
     <string name="csv_first_row_header">Η πρώτη γραμμή είναι κεφαλίδα</string>
-    <string name="backup_picker_title">Επαναφορά αντιγράφου ασφαλείας του Metrolist</string>
+    <string name="backup_picker_title">Επαναφορά αντιγράφου ασφαλείας του MasGel Music</string>
     <string name="cache_size_warning_message">Το νέο όριο κρυφής μνήμης είναι μικρότερο από τον χώρο που χρησιμοποιείται τώρα (%1$s). Η εφαρμογή ενδέχεται να αφαιρέσει ορισμένα αρχεία από το %2$s για να τηρήσει το νέο όριο. Συνέχεια;</string>
     <string name="device_connect_device_type_desktop">Υπολογιστής</string>
     <string name="scrobble_enable">Καταγραφή ακροάσεων</string>
@@ -976,7 +976,7 @@
     <string name="export_as_format">Εξαγωγή ως «%1$s»</string>
     <string name="statistics_share">Κοινοποίηση στατιστικών ακρόασης</string>
     <string name="recognition_no_match_message">Δεν μπορέσαμε να αναγνωρίσουμε αυτό το τραγούδι.</string>
-    <string name="backup_restore_import_desc">Επαναφορά αντιγράφου ασφαλείας του Metrolist. Η εφαρμογή θα επανεκκινηθεί μετά την επιτυχή επαναφορά.</string>
+    <string name="backup_restore_import_desc">Επαναφορά αντιγράφου ασφαλείας του MasGel Music. Η εφαρμογή θα επανεκκινηθεί μετά την επιτυχή επαναφορά.</string>
     <string name="settings_localization">Γλώσσα και περιοχή</string>
     <string name="device_connect_unshareable_queue">Η ουρά περιέχει τοπικά αρχεία και δεν μπορεί να κοινοποιηθεί.</string>
     <string name="settings_history_playlists_desc">Δημιουργήστε εβδομαδιαίες και μηνιαίες λίστες από το ιστορικό ακρόασής σας. Ανανεώνονται αυτόματα και εμφανίζονται στη βιβλιοθήκη σας.</string>
@@ -2104,7 +2104,7 @@
     <string name="removed_from_library">Αφαιρέθηκε από τη βιβλιοθήκη</string>
     <string name="top_playlist_subtitle">Με βάση το ιστορικό αναπαραγωγής σας</string>
     <string name="listen_together_host_action">Φιλοξενία</string>
-    <string name="restore_backup_desc">Εισαγωγή αντιγράφου ασφαλείας του Metrolist από Android ή υπολογιστή και επανεκκίνηση</string>
+    <string name="restore_backup_desc">Εισαγωγή αντιγράφου ασφαλείας του MasGel Music από Android ή υπολογιστή και επανεκκίνηση</string>
     <string name="spotify_login_waiting">Αναμονή σύνδεσης στο Spotify…</string>
     <string name="no_episode_description">Δεν υπάρχει διαθέσιμη περιγραφή για αυτό το επεισόδιο.</string>
     <string name="album_order_original">Σειρά άλμπουμ</string>
@@ -2244,7 +2244,7 @@
     <string name="switch_youtube_channel">Αλλαγή καναλιού YouTube</string>
     <string name="android_auto_pinned_playlists_count">Καρφιτσωμένες: %1$d από %2$d</string>
     <string name="done">Τέλος</string>
-    <string name="create_backup_dialog_title">Δημιουργία αντιγράφου ασφαλείας του Metrolist</string>
+    <string name="create_backup_dialog_title">Δημιουργία αντιγράφου ασφαλείας του MasGel Music</string>
     <string name="menu_back">Πίσω</string>
     <string name="spotify_session_read_failed">Αδυναμία ανάγνωσης της συνεδρίας Spotify.</string>
     <string name="unknown_artist">Άγνωστος καλλιτέχνης</string>
@@ -2319,7 +2319,7 @@
     <string name="discord_state">Κατάσταση</string>
     <string name="new_episodes">Νέα επεισόδια</string>
     <string name="continue_action">Συνέχεια</string>
-    <string name="credits_license_desc">Το Metrolist διατίθεται με την άδεια GPL-3.0</string>
+    <string name="credits_license_desc">Το MasGel Music διατίθεται με την άδεια GPL-3.0</string>
     <string name="lyrics_line_spacing">Διάστιχο στίχων</string>
     <string name="play_pause">Αναπαραγωγή/παύση</string>
     <string name="album_art">Εξώφυλλο άλμπουμ</string>
@@ -2476,7 +2476,7 @@
     <string name="automatic_backup_daily">Καθημερινά</string>
     <string name="automatic_backup_weekly">Εβδομαδιαία</string>
     <string name="automatic_backup_monthly">Μηνιαία</string>
-    <string name="automatic_backup_location">Τα αντίγραφα ασφαλείας παραμένουν σε αυτή τη συσκευή. Τα λειτουργικά συστήματα κινητών ενδέχεται να αναβάλουν τη δημιουργία τους. Σε υπολογιστές δημιουργούνται όσο το Metrolist είναι ανοιχτό.</string>
+    <string name="automatic_backup_location">Τα αντίγραφα ασφαλείας παραμένουν σε αυτή τη συσκευή. Τα λειτουργικά συστήματα κινητών ενδέχεται να αναβάλουν τη δημιουργία τους. Σε υπολογιστές δημιουργούνται όσο το MasGel Music είναι ανοιχτό.</string>
     <string name="automatic_backup_restore">Επαναφορά αυτόματου αντιγράφου ασφαλείας</string>
     <string name="automatic_backup_restore_empty">Δεν υπάρχουν διαθέσιμα αυτόματα αντίγραφα ασφαλείας.</string>
     <string name="automatic_backup_restore_desc">Επιλέξτε ένα αποθηκευμένο αυτόματο αντίγραφο ασφαλείας για επαναφορά.</string>

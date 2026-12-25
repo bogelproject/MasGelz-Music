@@ -251,7 +251,7 @@
     <string name="open_github_profile">GitHub प्रोफाइल खोल्नुहोस्</string>
     <string name="sponsor_developer">विकासकर्तालाई प्रायोजन गर्नुहोस्</string>
     <string name="credits_license_name">लाइसेन्स</string>
-    <string name="credits_license_desc">Metrolist ले GPL-3.0 अन्तर्गत लाइसेन्स पाएको छ</string>
+    <string name="credits_license_desc">MasGel Music ले GPL-3.0 अन्तर्गत लाइसेन्स पाएको छ</string>
     <string name="devmode_already_active" translatable="true">डेभलपर मोड पहिले नै सक्रिय छ</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">MasGel Music सुन्नुहोस्</string>
@@ -464,11 +464,11 @@
         <item quantity="other">%1$d वटा ट्र्याक आयात गरिए</item>
     </plurals>
     <string name="backup_restore_export_desc">सेटिङ्गहरू, लाइब्रेरी डेटाबेस, प्लेलिस्टहरू, लाइकहरू, र इतिहासलाई जिप फाइलमा निर्यात गर्नुहोस्</string>
-    <string name="backup_restore_import_desc">Metrolist को ब्याकअप पुनर्स्थापना गर्नुहोस्। सफल पुनर्स्थापना पछि एप पुनः सुरु हुनेछ।</string>
+    <string name="backup_restore_import_desc">MasGel Music को ब्याकअप पुनर्स्थापना गर्नुहोस्। सफल पुनर्स्थापना पछि एप पुनः सुरु हुनेछ।</string>
     <string name="backup_restore_busy">काम भइरहेको छ…</string>
     <string name="backup_sensitive_title">संवेदनशील ब्याकअप</string>
     <string name="backup_sensitive_message">ब्याकअपमा तपाईंका API कुञ्जीहरू, खाता प्रमाणहरू, प्रमाणीकरण कुकीहरू, सेसन टोकनहरू र अन्य संवेदनशील जानकारीहरू समावेश हुन्छन्। यो फाइल भएको जोसुकैले पनि तपाईंका खाताहरूमा पहुँच गर्न सक्नेछ। यसलाई सुरक्षित रूपमा भण्डारण गर्नुहोस् र कहिल्यै शेयर नगर्नुहोस्।</string>
-    <string name="restore_in_progress">तपाईंको ब्याकअप पुनर्स्थापना हुँदैछ…\nMetrolist स्वतः पुनः सुरु हुनेछ।</string>
+    <string name="restore_in_progress">तपाईंको ब्याकअप पुनर्स्थापना हुँदैछ…\nMasGel Music स्वतः पुनः सुरु हुनेछ।</string>
     <string name="scrobble_tap_to_disconnect">विच्छेद गर्न थिच्नुहोस्</string>
     <string name="scrobble_enable">स्क्रोबलिङ</string>
     <string name="scrobble_now_playing">अहिले बजिरहेको ट्र्याकका अपडेटहरू</string>
@@ -1081,8 +1081,8 @@
     <string name="theme_color_rose">गुलाबी</string>
     <string name="theme_color_red">रातो</string>
     <string name="theme_color_gold">सुनौलो</string>
-    <string name="backup_unsupported_format">Metrolist को यस संस्करणले यो ब्याकअप ढाँचालाई समर्थन गर्दैन।</string>
-    <string name="backup_unsupported_database">Metrolist को यस संस्करणले यो ब्याकअपमा भएको डेटाबेस संस्करणलाई समर्थन गर्दैन।</string>
+    <string name="backup_unsupported_format">MasGel Music को यस संस्करणले यो ब्याकअप ढाँचालाई समर्थन गर्दैन।</string>
+    <string name="backup_unsupported_database">MasGel Music को यस संस्करणले यो ब्याकअपमा भएको डेटाबेस संस्करणलाई समर्थन गर्दैन।</string>
     <string name="backup_too_large">ब्याकअपको आकार वा प्रविष्टिहरूको सङ्ख्या समर्थित सीमाभन्दा बढी छ।</string>
     <string name="backup_invalid_data">ब्याकअप पढ्न वा प्रमाणित गर्न सकिएन। यो बिग्रिएको हुन सक्छ वा यसमा असमर्थित डेटा हुन सक्छ।</string>
     <string name="search_history_removal_failed">खाताको खोज इतिहास हटाउन सकिएन। जडान भएपछि फेरि प्रयास गर्नुहोस्।</string>
@@ -1094,7 +1094,7 @@
     <string name="onboarding_welcome_description">पहिलो पटक सुन्नुअघि गोपनीयता र प्रणालीका अनुमतिहरू सेट गर्नुहोस्।</string>
     <string name="onboarding_migration_title">तपाईंको v13 लाइब्रेरी यहाँ छ</string>
     <string name="onboarding_migration_complete_title">तपाईंको खाता स्थानान्तरण भयो</string>
-    <string name="onboarding_migration_complete_description">तपाईंको खाता, प्लेलिस्टहरू, सुनाइ इतिहास, लाइकहरू र लाइब्रेरीको डेटा Metrolist को यस संस्करणमा तयार छन्।</string>
+    <string name="onboarding_migration_complete_description">तपाईंको खाता, प्लेलिस्टहरू, सुनाइ इतिहास, लाइकहरू र लाइब्रेरीको डेटा MasGel Music को यस संस्करणमा तयार छन्।</string>
     <string name="onboarding_crash_reports_title">MasGel Music सुधार्न मद्दत गर्नुहोस्</string>
     <string name="onboarding_notifications_description">प्लेब्याक र डाउनलोडका लागि सूचनाहरू सक्रिय गर्नुहोस्।</string>
     <string name="onboarding_migrate_library">मेरो लाइब्रेरी स्थानान्तरण गर्नुहोस्</string>
@@ -1110,7 +1110,7 @@
     <string name="onboarding_settings_hint">MasGel Music लाई आफूअनुकूल बनाउन माथिल्लो दायाँपट्टिको मेनुबाट सेटिङ्स खोल्नुहोस्।</string>
     <string name="onboarding_no_saved_accounts">कुनै जोडिएका खाताहरू भेटिएनन्।</string>
     <string name="onboarding_account_picture">%1$s को प्रोफाइल तस्बिर</string>
-    <string name="onboarding_backup_picker_title">Metrolist ब्याकअप पुनर्स्थापना गर्नुहोस्</string>
+    <string name="onboarding_backup_picker_title">MasGel Music ब्याकअप पुनर्स्थापना गर्नुहोस्</string>
     <string name="onboarding_backup_picker_error">ब्याकअप छनोट गर्ने विन्डो खोल्न सकिएन: %1$s</string>
     <string name="onboarding_backup_restore_failed">पुनर्स्थापना असफल भयो: %1$s</string>
     <string name="new_badge">नयाँ</string>
@@ -1346,7 +1346,7 @@
     <string name="menu_download">डाउनलोड गर्नुहोस्</string>
     <string name="podcast">पोडकास्ट</string>
     <string name="play_next_desc">आफ्नो क्युको सुरुमा थप्नुहोस्</string>
-    <string name="restoring_backup">तपाईंको ब्याकअप पुनर्स्थापना हुँदैछ…\nMetrolist स्वतः पुनः सुरु हुनेछ।</string>
+    <string name="restoring_backup">तपाईंको ब्याकअप पुनर्स्थापना हुँदैछ…\nMasGel Music स्वतः पुनः सुरु हुनेछ।</string>
     <string name="settings_library_grid_columns">लाइब्रेरी ग्रिडका स्तम्भहरू</string>
     <string name="spotify_import_alert_title">Spotify बाट आयात</string>
     <string name="ai_provider">प्रदायक</string>
@@ -1424,7 +1424,7 @@
     <string name="listen_together">सँगै सुन्नुहोस्</string>
     <string name="restore_hidden_item_title">फेरि देखाउने हो?</string>
     <string name="csv_first_row_header">पहिलो पङ्क्तिमा शीर्षकहरू छन्</string>
-    <string name="backup_picker_title">Metrolist ब्याकअप पुनर्स्थापना गर्नुहोस्</string>
+    <string name="backup_picker_title">MasGel Music ब्याकअप पुनर्स्थापना गर्नुहोस्</string>
     <string name="downloading">डाउनलोड हुँदै</string>
     <string name="unavailable">उपलब्ध छैन</string>
     <string name="blocked_songs_desc">तपाईंले मन नपराएका वा अवरुद्ध गरेका गीतहरू फिर्ता ल्याउनुहोस्</string>
@@ -2300,7 +2300,7 @@
     <string name="removed_from_library">लाइब्रेरीबाट हटाइयो</string>
     <string name="top_playlist_subtitle">तपाईंको सुनाइ इतिहासका आधारमा</string>
     <string name="listen_together_host_action">होस्ट गर्नुहोस्</string>
-    <string name="restore_backup_desc">Android वा डेस्कटपको Metrolist ब्याकअप आयात गरेर पुनः सुरु गर्नुहोस्</string>
+    <string name="restore_backup_desc">Android वा डेस्कटपको MasGel Music ब्याकअप आयात गरेर पुनः सुरु गर्नुहोस्</string>
     <string name="spotify_login_waiting">Spotify मा लग इन हुने प्रतीक्षा गर्दै…</string>
     <string name="no_episode_description">यो एपिसोडको विवरण उपलब्ध छैन।</string>
     <string name="album_order_original">एल्बमको क्रम</string>
@@ -2403,7 +2403,7 @@
     <string name="discord_logout">लग आउट</string>
     <string name="credits">श्रेय</string>
     <string name="switch_youtube_channel">YouTube च्यानल बदल्नुहोस्</string>
-    <string name="create_backup_dialog_title">Metrolist को ब्याकअप बनाउनुहोस्</string>
+    <string name="create_backup_dialog_title">MasGel Music को ब्याकअप बनाउनुहोस्</string>
     <string name="menu_back">फर्कनुहोस्</string>
     <string name="spotify_session_read_failed">Spotify को सत्र पढ्न सकिएन।</string>
     <string name="unknown_artist">अज्ञात कलाकार</string>
@@ -2494,7 +2494,7 @@
     <string name="automatic_backup_daily">दैनिक</string>
     <string name="automatic_backup_weekly">साप्ताहिक</string>
     <string name="automatic_backup_monthly">मासिक</string>
-    <string name="automatic_backup_location">ब्याकअपहरू यही डिभाइसमा रहन्छन्। मोबाइलको अपरेटिङ सिस्टमले ब्याकअप पछिका लागि सार्न सक्छ। डेस्कटपमा Metrolist खुला हुँदा ब्याकअप हुन्छ।</string>
+    <string name="automatic_backup_location">ब्याकअपहरू यही डिभाइसमा रहन्छन्। मोबाइलको अपरेटिङ सिस्टमले ब्याकअप पछिका लागि सार्न सक्छ। डेस्कटपमा MasGel Music खुला हुँदा ब्याकअप हुन्छ।</string>
     <string name="automatic_backup_restore">स्वचालित ब्याकअप पुनर्स्थापना गर्नुहोस्</string>
     <string name="automatic_backup_restore_empty">कुनै स्वचालित ब्याकअप उपलब्ध छैन।</string>
     <string name="automatic_backup_restore_desc">पुनर्स्थापना गर्न सेभ गरिएको स्वचालित ब्याकअप छान्नुहोस्।</string>

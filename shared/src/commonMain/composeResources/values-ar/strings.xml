@@ -496,8 +496,8 @@
     <string name="theme_color_rose">وردي</string>
     <string name="theme_color_red">أحمر</string>
     <string name="theme_color_gold">ذهبي</string>
-    <string name="backup_unsupported_format">تنسيق هذه النسخة الاحتياطية غير مدعوم في هذا الإصدار من Metrolist.</string>
-    <string name="backup_unsupported_database">إصدار قاعدة البيانات في هذه النسخة الاحتياطية غير مدعوم في هذا الإصدار من Metrolist.</string>
+    <string name="backup_unsupported_format">تنسيق هذه النسخة الاحتياطية غير مدعوم في هذا الإصدار من MasGel Music.</string>
+    <string name="backup_unsupported_database">إصدار قاعدة البيانات في هذه النسخة الاحتياطية غير مدعوم في هذا الإصدار من MasGel Music.</string>
     <string name="backup_too_large">تتجاوز النسخة الاحتياطية الحد المسموح للحجم أو عدد الإدخالات.</string>
     <string name="backup_invalid_data">تعذرت قراءة النسخة الاحتياطية أو التحقّق من صحتها. قد تكون تالفة أو تحتوي على بيانات غير مدعومة.</string>
     <string name="search_history_removal_failed">تعذر مسح سجل البحث في الحساب. حاول مجددًا عند الاتصال.</string>
@@ -510,7 +510,7 @@
     <string name="onboarding_migration_title">مكتبتك من الإصدار 13 موجودة هنا</string>
     <string name="onboarding_migration_description">عثرنا على قاعدة بيانات مستقلة لـ Metrolist. انقل قوائم التشغيل والسجل والإعجابات وبيانات المكتبة في مكانها. يمكنك استعادة قاعدة البيانات الأصلية إذا فشل النقل.</string>
     <string name="onboarding_migration_complete_title">تم نقل حسابك</string>
-    <string name="onboarding_migration_complete_description">حسابك وقوائم التشغيل والسجل والإعجابات وبيانات مكتبتك جاهزة في هذا الإصدار من Metrolist.</string>
+    <string name="onboarding_migration_complete_description">حسابك وقوائم التشغيل والسجل والإعجابات وبيانات مكتبتك جاهزة في هذا الإصدار من MasGel Music.</string>
     <string name="onboarding_crash_reports_title">ساعد في تحسين MasGel Music</string>
     <string name="onboarding_crash_reports_description">شارك بيانات تشخيصية اختيارية عبر Sentry لمساعدتنا في العثور على المشكلات وإصلاحها. يمكنك تغيير ذلك في أي وقت من الإعدادات.</string>
     <string name="onboarding_notifications_title">السماح بالإشعارات</string>
@@ -530,7 +530,7 @@
     <string name="onboarding_settings_hint">افتح الإعدادات من القائمة في أعلى اليمين لتخصيص MasGel Music.</string>
     <string name="onboarding_no_saved_accounts">لم يُعثر على حسابات مرتبطة.</string>
     <string name="onboarding_account_picture">صورة الملف الشخصي لـ %1$s</string>
-    <string name="onboarding_backup_picker_title">استعادة نسخة Metrolist الاحتياطية</string>
+    <string name="onboarding_backup_picker_title">استعادة نسخة MasGel Music الاحتياطية</string>
     <string name="onboarding_backup_picker_error">تعذر فتح أداة اختيار النسخة الاحتياطية: %1$s</string>
     <string name="onboarding_backup_restore_failed">فشلت الاستعادة: %1$s</string>
     <string name="new_badge">جديد</string>
@@ -850,7 +850,7 @@
     <string name="menu_download">تنزيل</string>
     <string name="podcast">بودكاست</string>
     <string name="lyrics_provider_better_lyrics_description">كلمات TTML متزامنة حسب الكلمة مع أدوار المؤدّين، والأصوات الخلفية، والنقل الصوتي عند توفره</string>
-    <string name="restoring_backup">جارٍ استعادة نسختك الاحتياطية…\nسيُعاد تشغيل Metrolist تلقائيًا.</string>
+    <string name="restoring_backup">جارٍ استعادة نسختك الاحتياطية…\nسيُعاد تشغيل MasGel Music تلقائيًا.</string>
     <string name="settings_library_grid_columns">أعمدة شبكة المكتبة</string>
     <string name="spotify_import_alert_title">استيراد Spotify</string>
     <string name="remove">إزالة</string>
@@ -955,7 +955,7 @@
     <string name="restore_hidden_item_title">عَرض مرة أُخرى؟</string>
     <string name="updates_notifications">إشعارات التحديث</string>
     <string name="csv_first_row_header">يحتوي الصف الأول على عناوين الأعمدة</string>
-    <string name="backup_picker_title">استعادة نسخة Metrolist الاحتياطية</string>
+    <string name="backup_picker_title">استعادة نسخة MasGel Music الاحتياطية</string>
     <string name="cache_size_warning_message">حد التخزين المؤقت الجديد أصغر من الاستخدام الحالي (%1$s). قد يزيل التطبيق بعض الملفات من %2$s للوصول إلى الحد الجديد. هل تريد المتابعة؟</string>
     <string name="device_connect_device_type_desktop">سطح المكتب</string>
     <string name="scrobble_enable">تسجيل الاستماع</string>
@@ -1093,7 +1093,7 @@
     <string name="export_as_format">تصدير بصيغة %1$s</string>
     <string name="statistics_share">مشاركة إحصاءات الاستماع</string>
     <string name="recognition_no_match_message">تعذّر علينا التعرّف على هذه الأغنية.</string>
-    <string name="backup_restore_import_desc">استعد نسخة احتياطية من Metrolist. سيُعاد تشغيل التطبيق بعد استعادة ناجحة.</string>
+    <string name="backup_restore_import_desc">استعد نسخة احتياطية من MasGel Music. سيُعاد تشغيل التطبيق بعد استعادة ناجحة.</string>
     <string name="settings_localization">اللغة والمنطقة</string>
     <string name="device_connect_unshareable_queue">تحتوي قائمة الانتظار هذه على ملفات محلية ولا يمكن مشاركتها.</string>
     <string name="updates_date">التاريخ</string>
@@ -2130,7 +2130,7 @@
     <string name="removed_from_library">أُزيل من المكتبة</string>
     <string name="top_playlist_subtitle">استنادًا إلى سجل تشغيلك</string>
     <string name="listen_together_host_action">استضافة</string>
-    <string name="restore_backup_desc">استورد نسخة احتياطية من Metrolist على Android أو سطح المكتب وأعد التشغيل</string>
+    <string name="restore_backup_desc">استورد نسخة احتياطية من MasGel Music على Android أو سطح المكتب وأعد التشغيل</string>
     <string name="spotify_login_waiting">بانتظار تسجيل الدخول إلى Spotify…</string>
     <string name="no_episode_description">لا يوجد وصف متاح لهذه الحلقة.</string>
     <string name="album_order_original">ترتيب الألبوم</string>
@@ -2187,7 +2187,7 @@
     <string name="shortcuts_music_video">فيديو موسيقي</string>
     <string name="duration">المدة</string>
     <string name="token_login_sensitive_warning_generic">لا تشارك الرمز.</string>
-    <string name="credits_license_desc">Metrolist مرخص تحت GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music مرخص تحت GPL-3.0</string>
     <string name="update_pending">تحديث معلّق</string>
     <string name="token_login_title">رمز تسجيل الدخول</string>
     <string name="metroeq_preset_rock">روك</string>
@@ -2269,7 +2269,7 @@
     <string name="switch_youtube_channel">تبديل قناة YouTube</string>
     <string name="android_auto_pinned_playlists_count">المثبتة: %1$d من أصل %2$d</string>
     <string name="done">تم</string>
-    <string name="create_backup_dialog_title">إنشاء نسخة Metrolist احتياطية</string>
+    <string name="create_backup_dialog_title">إنشاء نسخة MasGel Music احتياطية</string>
     <string name="menu_back">رجوع</string>
     <string name="spotify_session_read_failed">تعذّرت قراءة جلسة Spotify.</string>
     <string name="unknown_artist">فنان غير معروف</string>
@@ -2598,7 +2598,7 @@
     <string name="automatic_backup_daily">يوميًا</string>
     <string name="automatic_backup_weekly">أسبوعيًا</string>
     <string name="automatic_backup_monthly">شهريًا</string>
-    <string name="automatic_backup_location">تبقى النسخ الاحتياطية على هذا الجهاز. قد تؤجّلها أنظمة التشغيل المحمولة. تعمل نسخ سطح المكتب أثناء فتح Metrolist.</string>
+    <string name="automatic_backup_location">تبقى النسخ الاحتياطية على هذا الجهاز. قد تؤجّلها أنظمة التشغيل المحمولة. تعمل نسخ سطح المكتب أثناء فتح MasGel Music.</string>
     <string name="automatic_backup_restore">استعادة نسخة احتياطية تلقائية</string>
     <string name="automatic_backup_restore_empty">لا توجد نسخ احتياطية تلقائية متاحة.</string>
     <string name="automatic_backup_restore_desc">اختر نسخة احتياطية تلقائية محفوظة لاستعادتها.</string>

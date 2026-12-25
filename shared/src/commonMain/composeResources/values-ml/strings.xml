@@ -374,8 +374,8 @@
     <string name="theme_color_rose">റോസ്</string>
     <string name="theme_color_red">ചുവപ്പ്</string>
     <string name="theme_color_gold">സ്വർണ്ണനിറം</string>
-    <string name="backup_unsupported_format">ഈ ബാക്കപ്പ് ഫോർമാറ്റിനെ Metrolist-ന്റെ ഈ പതിപ്പ് പിന്തുണയ്ക്കുന്നില്ല.</string>
-    <string name="backup_unsupported_database">ഈ ബാക്കപ്പിലെ ഡാറ്റാബേസ് പതിപ്പിനെ Metrolist-ന്റെ ഈ പതിപ്പ് പിന്തുണയ്ക്കുന്നില്ല.</string>
+    <string name="backup_unsupported_format">ഈ ബാക്കപ്പ് ഫോർമാറ്റിനെ MasGel Music-ന്റെ ഈ പതിപ്പ് പിന്തുണയ്ക്കുന്നില്ല.</string>
+    <string name="backup_unsupported_database">ഈ ബാക്കപ്പിലെ ഡാറ്റാബേസ് പതിപ്പിനെ MasGel Music-ന്റെ ഈ പതിപ്പ് പിന്തുണയ്ക്കുന്നില്ല.</string>
     <string name="backup_too_large">ബാക്കപ്പിന്റെ വലുപ്പമോ അതിലെ ഇനങ്ങളുടെ എണ്ണമോ അനുവദനീയമായ പരിധി കവിയുന്നു.</string>
     <string name="backup_invalid_data">ബാക്കപ്പ് വായിക്കാനോ സാധുത പരിശോധിക്കാനോ കഴിഞ്ഞില്ല. അത് കേടായിരിക്കാം അല്ലെങ്കിൽ പിന്തുണയ്ക്കാത്ത ഡാറ്റ അടങ്ങിയിരിക്കാം.</string>
     <string name="search_history_removal_failed">അക്കൗണ്ടിന്റെ തിരയൽ ചരിത്രം മായ്ക്കാനായില്ല. ഇന്റർനെറ്റിൽ കണക്റ്റ് ചെയ്തശേഷം വീണ്ടും ശ്രമിക്കുക.</string>
@@ -388,7 +388,7 @@
     <string name="onboarding_migration_title">നിങ്ങളുടെ v13 ലൈബ്രറി ഇവിടെയുണ്ട്</string>
     <string name="onboarding_migration_description">ഒരു സ്വതന്ത്ര Metrolist ഡാറ്റാബേസ് കണ്ടെത്തി. പ്ലേലിസ്റ്റുകൾ, ചരിത്രം, ഇഷ്ടപ്പെട്ടവ, ലൈബ്രറി ഡാറ്റ എന്നിവ അതേ സ്ഥാനത്ത് മാറ്റുക. മാറ്റം പരാജയപ്പെട്ടാൽ യഥാർത്ഥ ഡാറ്റാബേസ് വീണ്ടെടുക്കാം.</string>
     <string name="onboarding_migration_complete_title">നിങ്ങളുടെ അക്കൗണ്ട് മാറ്റിയിരിക്കുന്നു</string>
-    <string name="onboarding_migration_complete_description">നിങ്ങളുടെ അക്കൗണ്ട്, പ്ലേലിസ്റ്റുകൾ, ചരിത്രം, ഇഷ്ടപ്പെട്ടവ, ലൈബ്രറി ഡാറ്റ എന്നിവ Metrolist-ന്റെ ഈ പതിപ്പിൽ തയ്യാറാണ്.</string>
+    <string name="onboarding_migration_complete_description">നിങ്ങളുടെ അക്കൗണ്ട്, പ്ലേലിസ്റ്റുകൾ, ചരിത്രം, ഇഷ്ടപ്പെട്ടവ, ലൈബ്രറി ഡാറ്റ എന്നിവ MasGel Music-ന്റെ ഈ പതിപ്പിൽ തയ്യാറാണ്.</string>
     <string name="onboarding_crash_reports_title">MasGel Music മെച്ചപ്പെടുത്താൻ സഹായിക്കുക</string>
     <string name="onboarding_crash_reports_description">പ്രശ്നങ്ങൾ കണ്ടെത്താനും പരിഹരിക്കാനും ഞങ്ങളെ സഹായിക്കാൻ Sentry വഴി പരിശോധനാ വിവരങ്ങൾ ഇഷ്ടാനുസരണം പങ്കിടുക. ക്രമീകരണങ്ങളിൽ ഇത് എപ്പോൾ വേണമെങ്കിലും മാറ്റാം.</string>
     <string name="onboarding_notifications_title">അറിയിപ്പുകൾ അനുവദിക്കുക</string>
@@ -408,7 +408,7 @@
     <string name="onboarding_settings_hint">MasGel Music ഇഷ്ടാനുസൃതമാക്കാൻ മുകളിൽ വലതുവശത്തെ മെനുവിൽ നിന്ന് ക്രമീകരണങ്ങൾ തുറക്കുക.</string>
     <string name="onboarding_no_saved_accounts">ലിങ്ക് ചെയ്ത അക്കൗണ്ടുകളൊന്നും കണ്ടെത്തിയില്ല.</string>
     <string name="onboarding_account_picture">%1$s-ന്റെ പ്രൊഫൈൽ ചിത്രം</string>
-    <string name="onboarding_backup_picker_title">Metrolist ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുക</string>
+    <string name="onboarding_backup_picker_title">MasGel Music ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുക</string>
     <string name="onboarding_backup_picker_error">ബാക്കപ്പ് തിരഞ്ഞെടുക്കാനുള്ള വിൻഡോ തുറക്കാനായില്ല: %1$s</string>
     <string name="onboarding_backup_restore_failed">പുനഃസ്ഥാപിക്കൽ പരാജയപ്പെട്ടു: %1$s</string>
     <string name="new_badge">പുതിയത്</string>
@@ -664,7 +664,7 @@
     <string name="podcast">പോഡ്‌കാസ്റ്റ്</string>
     <string name="play_next_desc">ക്യൂവിന്റെ തുടക്കത്തിൽ ചേർക്കുക</string>
     <string name="lyrics_provider_better_lyrics_description">ഓരോ വാക്കിനും സമയം ക്രമീകരിച്ച TTML. ലഭ്യമെങ്കിൽ ആരാണ് പാടുന്നത് എന്ന വിവരവും പശ്ചാത്തല ആലാപനവും ലിപ്യന്തരണവും ഉൾപ്പെടും</string>
-    <string name="restoring_backup">ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുന്നു…\nMetrolist സ്വയമേവ പുനരാരംഭിക്കും.</string>
+    <string name="restoring_backup">ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുന്നു…\nMasGel Music സ്വയമേവ പുനരാരംഭിക്കും.</string>
     <string name="settings_library_grid_columns">ലൈബ്രറി ഗ്രിഡിലെ കോളങ്ങൾ</string>
     <string name="spotify_import_alert_title">Spotify ഇറക്കുമതി</string>
     <string name="ai_provider">ദാതാവ്</string>
@@ -791,7 +791,7 @@
     <string name="restore_hidden_item_title">വീണ്ടും കാണിക്കണോ?</string>
     <string name="updates_notifications">അപ്‌ഡേറ്റ് അറിയിപ്പുകൾ</string>
     <string name="csv_first_row_header">ആദ്യ വരി തലക്കെട്ടാണ്</string>
-    <string name="backup_picker_title">Metrolist ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുക</string>
+    <string name="backup_picker_title">MasGel Music ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുക</string>
     <string name="cache_size_warning_message">പുതിയ കാഷ് പരിധി നിലവിലെ ഉപയോഗത്തേക്കാൾ (%1$s) കുറവാണ്. പുതിയ പരിധിയിൽ ഒതുങ്ങാൻ ആപ്പ് %2$s-ൽ നിന്ന് ചില ഫയലുകൾ നീക്കിയേക്കാം. തുടരണോ?</string>
     <string name="device_connect_device_type_desktop">ഡെസ്ക്ടോപ്പ്</string>
     <string name="scrobble_enable">സ്ക്രോബ്ലിങ്</string>
@@ -954,7 +954,7 @@
     <string name="export_as_format">“%1$s” ആയി കയറ്റുമതി ചെയ്യുക</string>
     <string name="statistics_share">കേൾവിയുടെ സ്ഥിതിവിവരക്കണക്കുകൾ പങ്കിടുക</string>
     <string name="recognition_no_match_message">ഈ പാട്ട് തിരിച്ചറിയാനായില്ല.</string>
-    <string name="backup_restore_import_desc">Metrolist ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുക. പൂർത്തിയായാൽ ആപ്പ് പുനരാരംഭിക്കും.</string>
+    <string name="backup_restore_import_desc">MasGel Music ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുക. പൂർത്തിയായാൽ ആപ്പ് പുനരാരംഭിക്കും.</string>
     <string name="settings_localization">ഭാഷയും പ്രദേശവും</string>
     <string name="lyrics_text_size">പാട്ടുവരികളുടെ അക്ഷരവലുപ്പം</string>
     <string name="device_connect_unshareable_queue">ഈ ക്യൂവിൽ ലോക്കൽ ഫയലുകളുള്ളതിനാൽ പങ്കിടാനാവില്ല.</string>
@@ -1145,7 +1145,7 @@
     <string name="statistics_date_range">%1$s മുതൽ %2$s വരെ</string>
     <string name="import_default_imported_playlist_title">ഇറക്കുമതി ചെയ്ത പ്ലേലിസ്റ്റ്</string>
     <string name="language_arabic">അറബി</string>
-    <string name="restore_in_progress">ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുന്നു…\nMetrolist സ്വയമേവ പുനരാരംഭിക്കും.</string>
+    <string name="restore_in_progress">ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുന്നു…\nMasGel Music സ്വയമേവ പുനരാരംഭിക്കും.</string>
     <string name="menu_select_all">എല്ലാം തിരഞ്ഞെടുക്കുക</string>
     <string name="enable_landscape_scaling">ലാൻഡ്സ്കേപ്പ് സ്കെയിലിങ്</string>
     <string name="listen_together_pending_suggestions">തീരുമാനമാകാത്ത നിർദേശങ്ങൾ</string>
@@ -2184,7 +2184,7 @@
     <string name="removed_from_library">ലൈബ്രറിയിൽ നിന്ന് നീക്കി</string>
     <string name="top_playlist_subtitle">നിങ്ങളുടെ പ്ലേബാക്ക് ചരിത്രത്തെ അടിസ്ഥാനമാക്കി</string>
     <string name="listen_together_host_action">റൂം തുടങ്ങുക</string>
-    <string name="restore_backup_desc">Android അല്ലെങ്കിൽ ഡെസ്ക്ടോപ്പ് Metrolist ബാക്കപ്പ് ഇറക്കുമതി ചെയ്ത് പുനരാരംഭിക്കുക</string>
+    <string name="restore_backup_desc">Android അല്ലെങ്കിൽ ഡെസ്ക്ടോപ്പ് MasGel Music ബാക്കപ്പ് ഇറക്കുമതി ചെയ്ത് പുനരാരംഭിക്കുക</string>
     <string name="spotify_login_waiting">Spotify-യിൽ സൈൻ ഇൻ ചെയ്യാൻ കാത്തിരിക്കുന്നു…</string>
     <string name="no_episode_description">ഈ എപ്പിസോഡിന് വിവരണം ലഭ്യമല്ല.</string>
     <string name="album_order_original">ആൽബത്തിലെ ക്രമം</string>
@@ -2250,7 +2250,7 @@
     <string name="duration">ദൈർഘ്യം</string>
     <string name="settings_log_directory_summary">സേവ് ചെയ്ത ലോഗ് ഫയലുകൾ ഫയൽ മാനേജറിൽ കാണുക</string>
     <string name="token_login_sensitive_warning_generic">ടോക്കൺ ഒരിക്കലും പങ്കിടരുത്.</string>
-    <string name="credits_license_desc">Metrolist-ന്റെ ലൈസൻസ് GPL-3.0 ആണ്</string>
+    <string name="credits_license_desc">MasGel Music-ന്റെ ലൈസൻസ് GPL-3.0 ആണ്</string>
     <string name="update_pending">അപ്‌ഡേറ്റ് ബാക്കിയുണ്ട്</string>
     <string name="token_login_title">ലോഗിൻ ടോക്കൺ</string>
     <string name="metroeq_preset_rock">റോക്ക്</string>
@@ -2337,7 +2337,7 @@
     <string name="switch_youtube_channel">YouTube ചാനൽ മാറ്റുക</string>
     <string name="android_auto_pinned_playlists_count">പിൻ ചെയ്തത്: %2$d-ൽ %1$d</string>
     <string name="done">പൂർത്തിയായി</string>
-    <string name="create_backup_dialog_title">Metrolist ബാക്കപ്പ് സൃഷ്ടിക്കുക</string>
+    <string name="create_backup_dialog_title">MasGel Music ബാക്കപ്പ് സൃഷ്ടിക്കുക</string>
     <string name="menu_back">പിന്നിലേക്ക്</string>
     <string name="spotify_session_read_failed">Spotify സെഷൻ വായിക്കാനായില്ല.</string>
     <string name="unknown_artist">അജ്ഞാത കലാകാരൻ</string>
@@ -2474,7 +2474,7 @@
     <string name="automatic_backup_daily">ദിവസവും</string>
     <string name="automatic_backup_weekly">ആഴ്ചതോറും</string>
     <string name="automatic_backup_monthly">മാസംതോറും</string>
-    <string name="automatic_backup_location">ബാക്കപ്പുകൾ ഈ ഉപകരണത്തിൽ തന്നെ സൂക്ഷിക്കും. മൊബൈൽ ഓപ്പറേറ്റിങ് സിസ്റ്റങ്ങൾ ബാക്കപ്പ് വൈകിച്ചേക്കാം. ഡെസ്ക്ടോപ്പിൽ Metrolist തുറന്നിരിക്കുമ്പോഴാണ് ബാക്കപ്പ് എടുക്കുന്നത്.</string>
+    <string name="automatic_backup_location">ബാക്കപ്പുകൾ ഈ ഉപകരണത്തിൽ തന്നെ സൂക്ഷിക്കും. മൊബൈൽ ഓപ്പറേറ്റിങ് സിസ്റ്റങ്ങൾ ബാക്കപ്പ് വൈകിച്ചേക്കാം. ഡെസ്ക്ടോപ്പിൽ MasGel Music തുറന്നിരിക്കുമ്പോഴാണ് ബാക്കപ്പ് എടുക്കുന്നത്.</string>
     <string name="automatic_backup_restore">സ്വയമേവ എടുത്ത ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുക</string>
     <string name="automatic_backup_restore_empty">സ്വയമേവ എടുത്ത ബാക്കപ്പുകളൊന്നും ലഭ്യമല്ല.</string>
     <string name="automatic_backup_restore_desc">പുനഃസ്ഥാപിക്കാൻ സ്വയമേവ സേവ് ചെയ്ത ഒരു ബാക്കപ്പ് തിരഞ്ഞെടുക്കുക.</string>

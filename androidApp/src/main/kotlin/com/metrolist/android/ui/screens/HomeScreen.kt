@@ -7,6 +7,19 @@
 
 package com.metrolist.android.ui.screens
 
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Surface
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import com.metrolist.shared.generated.resources.app_name
+import com.metrolist.shared.generated.resources.logo
+import com.metrolist.shared.generated.resources.masgel_home_tagline
+import org.jetbrains.compose.resources.painterResource
 import android.widget.Toast
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -338,6 +351,42 @@ fun HomeScreen(
                     .focusGroup()
                     .focusRestorer(),
             header = { horizontalShelves ->
+                if (!isTv) {
+                    item(key = "masgel_brand_hero") {
+                        Surface(
+                            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp),
+                            shape = RoundedCornerShape(22.dp),
+                            color = Color(0xFF241044),
+                        ) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth()
+                                    .background(Brush.horizontalGradient(listOf(Color(0xFF241044), Color(0xFF6639B5))))
+                                    .padding(18.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                            ) {
+                                Image(
+                                    painter = painterResource(Res.drawable.logo),
+                                    contentDescription = null,
+                                    modifier = Modifier.size(60.dp),
+                                )
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = stringResource(Res.string.app_name),
+                                        style = MaterialTheme.typography.headlineSmall,
+                                        color = Color.White,
+                                        fontWeight = FontWeight.Bold,
+                                    )
+                                    Text(
+                                        text = stringResource(Res.string.masgel_home_tagline),
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = Color(0xFFE9DDFF),
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
                 if (isTv) {
                     item(key = "tv_refresh") {
                         Button(

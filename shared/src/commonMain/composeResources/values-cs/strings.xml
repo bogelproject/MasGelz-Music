@@ -267,7 +267,7 @@
     <string name="open_github_profile">Otevřít GitHub profil</string>
     <string name="sponsor_developer">Podpořit vývojáře</string>
     <string name="credits_license_name">Licence</string>
-    <string name="credits_license_desc">Metrolist je licencován pod GPL-3.0</string>
+    <string name="credits_license_desc">MasGel Music je licencován pod GPL-3.0</string>
     <string name="credits_collaborators_section">Přispěvatelé</string>
     <string name="devmode_already_active" translatable="true">Vývojářský režim je již aktivní</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
@@ -311,7 +311,7 @@
     <string name="settings_application_about">Aplikace a informace</string>
     <string name="settings_open_supported_links_title">Otevřít podporované odkazy</string>
     <string name="settings_updates_title">Aktualizace</string>
-    <string name="settings_updates_available_description">Je dostupná nová aktualizace Metrolistu</string>
+    <string name="settings_updates_available_description">Je dostupná nová aktualizace MasGel Musicu</string>
     <string name="settings_about_title">O aplikaci MasGel Music</string>
     <string name="settings_search_placeholder">Prohledat nastavení</string>
     <string name="settings_search_no_results">Nenalezena žádná nastavení</string>
@@ -455,7 +455,7 @@
     <string name="backup_restore_title">Záloha a obnovení</string>
     <string name="spotify_sign_in">Přihlásit se do Spotify</string>
     <string name="spotify_sign_in_again">Přihlásit se znovu</string>
-    <string name="spotify_choose_playlists_supporting">Vybrat playlisty, které chcete přenést do Metrolistu.</string>
+    <string name="spotify_choose_playlists_supporting">Vybrat playlisty, které chcete přenést do MasGel Musicu.</string>
     <plurals name="spotify_selected_playlist_count">
         <item quantity="one">%1$d playlist vybrán</item>
         <item quantity="few">%1$d playlisty vybrány</item>
@@ -490,11 +490,11 @@
         <item quantity="other">Importováno %1$d skladeb</item>
     </plurals>
     <string name="backup_restore_export_desc">Exportovat nastavení, databázi knihovny, playlisty, oblíbené a historii do souboru ZIP</string>
-    <string name="backup_restore_import_desc">Obnovit Metrolist zálohu. Aplikace se restartuje po úspěšném obnovení.</string>
+    <string name="backup_restore_import_desc">Obnovit MasGel Music zálohu. Aplikace se restartuje po úspěšném obnovení.</string>
     <string name="backup_restore_busy">Zpracovávání…</string>
     <string name="backup_sensitive_title">Citlivá záloha</string>
     <string name="backup_sensitive_message">Zálohy obsahují vaše klíče API, přihlašovací údaje, ověřovací cookies, relační tokeny a další citlivé informace. Kdokoliv s tímto souborem bude mít přístup k vašim účtům. Uložte ho bezpečně a nikdy ho nesdílejte.</string>
-    <string name="restore_in_progress">Obnovování vaší zálohy...\nMetrolist se automaticky restartuje.</string>
+    <string name="restore_in_progress">Obnovování vaší zálohy...\nMasGel Music se automaticky restartuje.</string>
     <string name="scrobble_tap_to_disconnect">Klepněte pro odpojení</string>
     <string name="scrobble_enable">Povolit scrobbling</string>
     <string name="scrobble_now_playing">Aktualizace Právě hraje</string>
@@ -584,7 +584,7 @@
     <string name="updates_title">Aktualizace aplikace</string>
     <string name="updates_check">Zkontrolovat aktualizace</string>
     <string name="updates_checking">Vyhledávaní aktualizací…</string>
-    <string name="updates_no_updates">Verze Metrolistu je aktuální</string>
+    <string name="updates_no_updates">Verze MasGel Musicu je aktuální</string>
     <string name="updates_error">Nepodařilo se zkontrolovat aktualizace</string>
     <string name="updates_status_current">Aktualizováno na MasGel Music %1$s</string>
     <string name="updates_auto_check">Automaticky kontrolovat aktualizace</string>
@@ -592,7 +592,7 @@
     <string name="updates_changelogs">Seznamy změn</string>
     <string name="updates_last_check">Poslední úspěšná kontrola aktualizací</string>
     <string name="updates_pending_title">Čekající aktualizace</string>
-    <string name="updates_version">Verze Metrolistu</string>
+    <string name="updates_version">Verze MasGel Musicu</string>
     <string name="updates_size">Velikost aktualizace</string>
     <string name="updates_date">Datum</string>
     <string name="updates_changelog">Seznam změn</string>
@@ -612,7 +612,7 @@
     <string name="updates_digest_failed">Stažená aktualizace neodpovídá kontrolnímu součtu z GitHubu.</string>
     <string name="updates_installer_failed">Instalátor balíčků Android není k dispozici nebo je instalace aplikací na tomto zařízení omezena.</string>
     <string name="updates_release_unavailable">Tato verze neobsahuje kompatibilní balíček APK.</string>
-    <string name="updates_release_notes_title">Co je nového v Metrolistu %1$s</string>
+    <string name="updates_release_notes_title">Co je nového v MasGel Musicu %1$s</string>
     <string name="device_connect_title">Připojení zařízení</string>
     <string name="device_connect_beta">Beta</string>
     <string name="device_connect_enable">Povolit</string>
@@ -1153,7 +1153,7 @@
     <string name="play_pause">Přehrát/pozastavit</string>
     <string name="next">Další</string>
     <string name="not_playing">Nehraje žádná skladba</string>
-    <string name="tap_to_play">Klepněte pro otevření Metrolistu</string>
+    <string name="tap_to_play">Klepněte pro otevření MasGel Musicu</string>
     <string name="widget_description">Widget hudebního přehrávače s ovládáním přehrávání</string>
     <string name="turntable_widget_description">Widget kulatého obalu skladby s ovládáním přehrávaní</string>
     <string name="widget_music_player">Hudební přehrávač</string>
@@ -1229,7 +1229,7 @@
     <string name="onboarding_migration_title">Vaše knihovna v13 je zde</string>
     <string name="onboarding_migration_description">Byla nalezena samostatná databáze Metrolist. Migrujte playlisty, historii, oblíbené skladby a data knihovny. Původní data zůstanou obnovitelná, pokud migrace selže.</string>
     <string name="onboarding_migration_complete_title">Váš účet byl přenesen</string>
-    <string name="onboarding_migration_complete_description">Váš účet, playlisty, historie, oblíbené a data knihovny jsou připraveny v této verzi Metrolistu.</string>
+    <string name="onboarding_migration_complete_description">Váš účet, playlisty, historie, oblíbené a data knihovny jsou připraveny v této verzi MasGel Musicu.</string>
     <string name="onboarding_crash_reports_title">Pomozte vylepšit MasGel Music</string>
     <string name="onboarding_crash_reports_description">Sdílejte volitelnou diagnostiku přes Sentry a pomozte nám tak vyhledávat a opravovat problémy. Tuto volbu můžete kdykoli změnit v nastavení.</string>
     <string name="onboarding_notifications_title">Povolit oznámení</string>
@@ -1543,10 +1543,10 @@
     <string name="restore_backup_confirm">Obnovit zálohu?</string>
     <string name="restore">Obnovit</string>
     <string name="ai_translation">AI překlad</string>
-    <string name="restoring_backup">Obnovování zálohy...\nMetrolist se automaticky restartuje.</string>
+    <string name="restoring_backup">Obnovování zálohy...\nMasGel Music se automaticky restartuje.</string>
     <string name="downloading_percent">Stahování... %1$d %2$s</string>
     <string name="hide_queue">Skrýt frontu</string>
-    <string name="restore_backup_desc">Importovat Android nebo desktop zálohu Metrolistu a restartovat</string>
+    <string name="restore_backup_desc">Importovat Android nebo desktop zálohu MasGel Musicu a restartovat</string>
     <string name="delete_playlist_confirm">Smazat playlist?</string>
     <string name="join_room">Připojit se k místnosti</string>
     <string name="hide_lyrics">Skrýt text skladby</string>
@@ -1562,11 +1562,11 @@
     <string name="go_back">Zpět</string>
     <string name="clear_search">Vymazat vyhledávání</string>
     <string name="downloading_count">Stahování (%1$d)</string>
-    <string name="backup_picker_title">Obnovit Metrolist zálohu</string>
+    <string name="backup_picker_title">Obnovit MasGel Music zálohu</string>
     <string name="backup_created">Záloha vytvořena</string>
     <string name="detail_available">Dostupné</string>
     <string name="app_data">Data aplikace</string>
-    <string name="create_backup_dialog_title">Vytvořit Metrolist zálohu</string>
+    <string name="create_backup_dialog_title">Vytvořit MasGel Music zálohu</string>
     <string name="shortcut_open_settings">Otevřít nastavení</string>
     <string name="fullscreen">Celá obrazovka</string>
     <string name="shortcut_open_search">Otevřít vyhledávání</string>
@@ -1706,7 +1706,7 @@
     <string name="privacy_policy">Přečtěte si naše zásady ochrany osobních údajů</string>
     <string name="log_in">Přihlásit se</string>
     <string name="restore_from_backup">Obnovit ze zálohy</string>
-    <string name="onboarding_backup_picker_title">Obnovit Metrolist zálohu</string>
+    <string name="onboarding_backup_picker_title">Obnovit MasGel Music zálohu</string>
     <string name="onboarding_backup_picker_error">Nepodařilo se otevřít výběr zálohy: %1$s</string>
     <string name="onboarding_backup_restore_failed">Obnova selhala: %1$s</string>
     <string name="edit_sidebar">Upravit postranní panel</string>
@@ -1979,7 +1979,7 @@
     <string name="no_match_found">Nebyly nalezeny žádné výsledky</string>
     <string name="recognition_error">Chyba rozpoznávání</string>
     <string name="try_again">Zkusit znovu</string>
-    <string name="play_on_app">Přehrát v Metrolistu</string>
+    <string name="play_on_app">Přehrát v MasGel Musicu</string>
     <string name="re_listen">Poslechnout znovu</string>
     <string name="stands_with_palestine">Tento projekt podporuje Palestinu</string>
     <string name="mini_player_subscribe_artist">Odebírat umělce</string>
@@ -2188,8 +2188,8 @@
     <string name="theme_color_rose">Růžová</string>
     <string name="theme_color_red">Červená</string>
     <string name="theme_color_gold">Zlatá</string>
-    <string name="backup_unsupported_format">Tato verze aplikace Metrolist nepodporuje formát této zálohy.</string>
-    <string name="backup_unsupported_database">Tato verze aplikace Metrolist nepodporuje verzi databáze v této záloze.</string>
+    <string name="backup_unsupported_format">Tato verze aplikace MasGel Music nepodporuje formát této zálohy.</string>
+    <string name="backup_unsupported_database">Tato verze aplikace MasGel Music nepodporuje verzi databáze v této záloze.</string>
     <string name="backup_too_large">Záloha překračuje podporovanou velikost nebo počet položek.</string>
     <string name="backup_invalid_data">Zálohu se nepodařilo přečíst nebo ověřit. Může být poškozená nebo obsahovat nepodporovaná data.</string>
     <string name="search_history_removal_failed">Nepodařilo se vymazat historii vyhledávání účtu. Zkuste to znovu po připojení.</string>
@@ -2211,7 +2211,7 @@
     <string name="settings_appearance_overview">Motiv, písma a vzhled přehrávače</string>
     <string name="settings_android_auto_overview">Playlisty při řízení a cíl rychlého přidávání</string>
     <string name="settings_about_overview">Přispěvatelé, odkazy komunity a licence</string>
-    <string name="settings_supported_links_overview">Vyberte, které odkazy YouTube se mají otevírat v Metrolistu</string>
+    <string name="settings_supported_links_overview">Vyberte, které odkazy YouTube se mají otevírat v MasGel Musicu</string>
     <string name="settings_equalizer_overview">Zvukové předvolby, frekvenční pásma a profily</string>
     <string name="settings_fonts_overview">Výběr a import písem</string>
     <string name="settings_artwork_overview">Animované obaly, zdroje obalů alb a kvalita videa</string>
@@ -2266,7 +2266,7 @@
     <string name="settings_reset_download_folder_summary">Použít výchozí složku pro stažené skladby</string>
     <string name="settings_diagnostic_logs_summary">Zobrazit a zkopírovat diagnostický záznam aplikace</string>
     <string name="settings_log_directory_summary">Procházet uložené záznamy ve správci souborů</string>
-    <string name="settings_check_releases_summary">Vyhledat novější verzi Metrolistu na GitHubu</string>
+    <string name="settings_check_releases_summary">Vyhledat novější verzi MasGel Musicu na GitHubu</string>
     <string name="settings_share_apk_summary">Sdílet balíček nainstalované aplikace jako soubor</string>
     <string name="settings_system_font_summary">Použít písmo dodané operačním systémem</string>
     <string name="settings_thumbnail_shape_summary">Vyberte tvar obalů v rozbaleném přehrávači</string>
@@ -2391,7 +2391,7 @@
     <string name="desktop_tray_toggle_on_click">Skrýt nebo zobrazit po kliknutí na liště</string>
     <string name="desktop_tray_toggle_on_click_desc">Kliknutí levým tlačítkem na ikonu na liště otevře nebo zavře okno MasGel Music</string>
     <string name="desktop_tray_toggle_on_click_desc_mac">Kliknutí pravým tlačítkem na ikonu na liště otevře nebo zavře okno MasGel Music</string>
-    <string name="discord_continue_in_browser">Pokračujte v přihlašování k Discordu v prohlížeči. Po dokončení se vraťte do Metrolistu.</string>
+    <string name="discord_continue_in_browser">Pokračujte v přihlašování k Discordu v prohlížeči. Po dokončení se vraťte do MasGel Musicu.</string>
     <string name="discord_open_browser_again">Otevřít znovu</string>
     <string name="discord_browser_open_failed">Prohlížeč se nepodařilo otevřít. Zkuste jej otevřít znovu.</string>
     <string name="channel_switch_recovery_hint">Nepodařilo se načíst vaše YouTube kanály. Přihlaste se znovu pro obnovení relace a poté vyberte kanál.</string>
@@ -2635,7 +2635,7 @@
     <string name="automatic_backup_description">Automaticky ukládat místní zálohu a uchovávat 10 nejnovějších kopií.</string>
     <string name="automatic_backup_frequency">Interval zálohování</string>
     <string name="automatic_backup_monthly">Měsíčně</string>
-    <string name="automatic_backup_location">Zálohy zůstávají v tomto zařízení. Mobilní operační systémy je mohou odložit. Zálohování na počítači probíhá, když je Metrolist spuštěný.</string>
+    <string name="automatic_backup_location">Zálohy zůstávají v tomto zařízení. Mobilní operační systémy je mohou odložit. Zálohování na počítači probíhá, když je MasGel Music spuštěný.</string>
     <string name="share_song_to_story">Sdílet do příběhu</string>
     <string name="widget_expressive_player">Expresivní přehrávač</string>
     <string name="widget_expressive_description">Obal ve tvaru kapsle s vlnitými ovládacími prvky přehrávání</string>
@@ -2843,7 +2843,7 @@
     <string name="android_auto_play_radio">Rádio mix vybrané skladby</string>
     <string name="view_artists">Zobrazit umělce</string>
     <string name="clipboard_copy_failed">Nepodařilo se zkopírovat do schránky</string>
-    <string name="playlist_cover_local">Pouze v Metrolistu</string>
+    <string name="playlist_cover_local">Pouze v MasGel Musicu</string>
     <string name="playlist_cover_local_description">Změnit obal na tomto zařízení bez změny na YouTube Music.</string>
     <string name="playlist_cover_youtube">Synchronizovat s YouTube Music</string>
     <string name="external_activity_unavailable">Tuto akci nemůže otevřít žádná dostupná aplikace, nebo byl odepřen přístup.</string>
@@ -2871,7 +2871,7 @@
     <string name="updates_install_prompt_notification_title">Aktualizace připravena k instalaci</string>
     <string name="updates_install_prompt_notification_text">Klepnutím potvrdíte výzvu k aktualizaci systému Android</string>
     <string name="updates_install_failed_title">Nepodařilo se nainstalovat aktualizaci</string>
-    <string name="updates_install_failed_notification_title">Aktualizace Metrolistu selhala</string>
+    <string name="updates_install_failed_notification_title">Aktualizace MasGel Musicu selhala</string>
     <string name="updates_install_failed_notification_text">Klepnutím zobrazíte podrobnosti a zkusíte aktualizaci znovu</string>
     <string name="updates_install_status_blocked">Instalace byla zablokována systémem nebo nastavením zabezpečení zařízení.</string>
     <string name="updates_install_status_conflict">Stažený balíček je v konfliktu s aktuálně nainstalovanou aplikací.</string>

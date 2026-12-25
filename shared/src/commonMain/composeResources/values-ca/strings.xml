@@ -254,7 +254,7 @@
     <string name="open_github_profile">Obre el perfil de GitHub</string>
     <string name="sponsor_developer">Patrocina el desenvolupador</string>
     <string name="credits_license_name">Llicència</string>
-    <string name="credits_license_desc">Metrolist està sota la llicència GPL-3.0.</string>
+    <string name="credits_license_desc">MasGel Music està sota la llicència GPL-3.0.</string>
     <string name="devmode_already_active" translatable="true">El mode de desenvolupament ja està activat</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">Escolta MasGel Music</string>
@@ -470,11 +470,11 @@
         <item quantity="other">S’han importat %1$d pistes</item>
     </plurals>
     <string name="backup_restore_export_desc">Exporta la configuració, la base de dades de la biblioteca, les llistes de reproducció, els m’agrada i l’historial a un fitxer zip</string>
-    <string name="backup_restore_import_desc">Restaura una còpia de seguretat de Metrolist. L’aplicació es reiniciarà després d’una restauració correcta.</string>
+    <string name="backup_restore_import_desc">Restaura una còpia de seguretat de MasGel Music. L’aplicació es reiniciarà després d’una restauració correcta.</string>
     <string name="backup_restore_busy">Treballant…</string>
     <string name="backup_sensitive_title">Còpia de seguretat sensible</string>
     <string name="backup_sensitive_message">Les còpies de seguretat contenen les teves claus d’API, credencials de compte, galetes d’autenticació, testimonis de sessió i altres dades sensibles. Qualsevol persona que tingui aquest fitxer pot accedir als teus comptes. Desa’l en un lloc segur. No el comparteixis mai.</string>
-    <string name="restore_in_progress">S’està restaurant la còpia de seguretat…\nMetrolist es reiniciarà automàticament.</string>
+    <string name="restore_in_progress">S’està restaurant la còpia de seguretat…\nMasGel Music es reiniciarà automàticament.</string>
     <string name="scrobble_tap_to_disconnect">Toca per desconnectar</string>
     <string name="scrobble_enable">Registre de reproduccions (scrobbling)</string>
     <string name="scrobble_now_playing">Actualitzacions de reproducció actual</string>
@@ -1186,7 +1186,7 @@
     <string name="onboarding_migration_title">La teva biblioteca v13 és aquí</string>
     <string name="onboarding_migration_description">Hem trobat una base de dades Metrolist independent. Migra les llistes de reproducció, l’historial, els m’agrada i les dades de la biblioteca in situ. L’original es podrà recuperar si la migració falla.</string>
     <string name="onboarding_migration_complete_title">El teu compte s’ha migrat</string>
-    <string name="onboarding_migration_complete_description">El teu compte, les llistes de reproducció, l’historial, els m’agrada i les dades de la biblioteca estan llestos en aquesta versió de Metrolist.</string>
+    <string name="onboarding_migration_complete_description">El teu compte, les llistes de reproducció, l’historial, els m’agrada i les dades de la biblioteca estan llestos en aquesta versió de MasGel Music.</string>
     <string name="onboarding_crash_reports_title">Ajuda a millorar MasGel Music</string>
     <string name="onboarding_crash_reports_description">Comparteix dades de diagnòstic opcionals mitjançant Sentry per ajudar-nos a trobar i solucionar problemes. Pots canviar aquesta opció en qualsevol moment als paràmetres.</string>
     <string name="onboarding_notifications_title">Permet notificacions</string>
@@ -1414,11 +1414,11 @@
     <string name="create_backup">Crea una còpia de seguretat</string>
     <string name="create_backup_desc">Exporta tots els ajustos, comptes, credencials i dades de la biblioteca</string>
     <string name="restore_backup">Restaura una còpia de seguretat</string>
-    <string name="restore_backup_desc">Importa una còpia de seguretat de Metrolist d’Android o d’escriptori i reinicia</string>
+    <string name="restore_backup_desc">Importa una còpia de seguretat de MasGel Music d’Android o d’escriptori i reinicia</string>
     <string name="sensitive_backup">Còpia de seguretat sensible</string>
     <string name="restore_backup_confirm">Restaurar la còpia de seguretat?</string>
     <string name="restore">Restaura</string>
-    <string name="restoring_backup">S’està restaurant la còpia de seguretat…\nMetrolist es reiniciarà automàticament.</string>
+    <string name="restoring_backup">S’està restaurant la còpia de seguretat…\nMasGel Music es reiniciarà automàticament.</string>
     <string name="hidden_items_count">Elements ocults (%1$d)</string>
     <string name="hidden_library_items">Elements de biblioteca ocults</string>
     <string name="delete_playlist_confirm">Vols eliminar la llista de reproducció?</string>
@@ -1426,7 +1426,7 @@
     <string name="privacy_policy">Llegeix la nostra política de privadesa</string>
     <string name="log_in">Inicia la sessió</string>
     <string name="restore_from_backup">Restaura des d’una còpia de seguretat</string>
-    <string name="onboarding_backup_picker_title">Restaura la còpia de seguretat de Metrolist</string>
+    <string name="onboarding_backup_picker_title">Restaura la còpia de seguretat de MasGel Music</string>
     <string name="onboarding_backup_picker_error">No s’ha pogut obrir el selector de còpia de seguretat: %1$s</string>
     <string name="onboarding_backup_restore_failed">La restauració ha fallat: %1$s</string>
     <string name="edit_sidebar">Edita la barra lateral</string>
@@ -1524,8 +1524,8 @@
         <item quantity="many">%1$d de cançons</item>
     </plurals>
     <string name="app_data">Dades de l’aplicació</string>
-    <string name="backup_picker_title">Restaura la còpia de seguretat de Metrolist</string>
-    <string name="create_backup_dialog_title">Crea la còpia de seguretat de Metrolist</string>
+    <string name="backup_picker_title">Restaura la còpia de seguretat de MasGel Music</string>
+    <string name="create_backup_dialog_title">Crea la còpia de seguretat de MasGel Music</string>
     <string name="backup_created">Còpia de seguretat creada</string>
     <string name="backup_failed">Ha fallat la còpia de seguretat: %1$s</string>
     <string name="could_not_open_file_picker">No s’ha pogut obrir el selector de fitxers: %1$s</string>
@@ -2124,8 +2124,8 @@
     <string name="theme_color_rose">Rosa</string>
     <string name="theme_color_red">Vermell</string>
     <string name="theme_color_gold">Daurat</string>
-    <string name="backup_unsupported_format">Aquesta versió de Metrolist no és compatible amb el format d’aquesta còpia de seguretat.</string>
-    <string name="backup_unsupported_database">Aquesta versió de Metrolist no és compatible amb la versió de la base de dades d’aquesta còpia de seguretat.</string>
+    <string name="backup_unsupported_format">Aquesta versió de MasGel Music no és compatible amb el format d’aquesta còpia de seguretat.</string>
+    <string name="backup_unsupported_database">Aquesta versió de MasGel Music no és compatible amb la versió de la base de dades d’aquesta còpia de seguretat.</string>
     <string name="backup_too_large">La còpia de seguretat supera el límit de mida o de nombre d’entrades admès.</string>
     <string name="backup_invalid_data">No s’ha pogut llegir o validar la còpia de seguretat. Pot ser que estigui malmesa o contingui dades no compatibles.</string>
     <string name="search_history_removal_failed">No s’ha pogut esborrar l’historial de cerques del compte. Torna-ho a intentar quan tinguis connexió.</string>
@@ -2693,7 +2693,7 @@
     <string name="automatic_backup_daily">Diària</string>
     <string name="automatic_backup_weekly">Setmanal</string>
     <string name="automatic_backup_monthly">Mensual</string>
-    <string name="automatic_backup_location">Les còpies de seguretat es desen en aquest dispositiu. Els sistemes operatius mòbils poden ajornar-les. A l’escriptori, es fan mentre Metrolist està obert.</string>
+    <string name="automatic_backup_location">Les còpies de seguretat es desen en aquest dispositiu. Els sistemes operatius mòbils poden ajornar-les. A l’escriptori, es fan mentre MasGel Music està obert.</string>
     <string name="automatic_backup_restore">Restaura una còpia de seguretat automàtica</string>
     <string name="automatic_backup_restore_empty">No hi ha cap còpia de seguretat automàtica disponible.</string>
     <string name="automatic_backup_restore_desc">Tria quina còpia de seguretat automàtica vols restaurar.</string>

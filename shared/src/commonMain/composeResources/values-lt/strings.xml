@@ -215,8 +215,8 @@
     <string name="theme_color_rose">Rožinė</string>
     <string name="theme_color_red">Raudona</string>
     <string name="theme_color_gold">Auksinė</string>
-    <string name="backup_unsupported_format">Ši „Metrolist“ versija nepalaiko šio atsarginės kopijos formato.</string>
-    <string name="backup_unsupported_database">Ši „Metrolist“ versija nepalaiko duomenų bazės versijos šioje atsarginėje kopijoje.</string>
+    <string name="backup_unsupported_format">Ši „MasGel Music“ versija nepalaiko šio atsarginės kopijos formato.</string>
+    <string name="backup_unsupported_database">Ši „MasGel Music“ versija nepalaiko duomenų bazės versijos šioje atsarginėje kopijoje.</string>
     <string name="backup_too_large">Atsarginė kopija viršija palaikomą dydį arba įrašų skaičių.</string>
     <string name="backup_invalid_data">Nepavyko perskaityti arba patikrinti atsarginės kopijos. Ji gali būti sugadinta arba joje yra nepalaikomų duomenų.</string>
     <string name="search_history_removal_failed">Nepavyko išvalyti paskyros paieškos istorijos. Prisijungę prie interneto bandykite dar kartą.</string>
@@ -229,7 +229,7 @@
     <string name="onboarding_migration_title">Jūsų v13 biblioteka yra čia</string>
     <string name="onboarding_migration_description">Radome atskirą „Metrolist“ duomenų bazę. Perkelkite grojaraščius, istoriją, patiktukus ir bibliotekos duomenis vietoje. Jei perkėlimas nepavyks, galėsite atkurti pradinę duomenų bazę.</string>
     <string name="onboarding_migration_complete_title">Jūsų paskyra perkelta</string>
-    <string name="onboarding_migration_complete_description">Jūsų paskyra, grojaraščiai, istorija, patiktukai ir bibliotekos duomenys paruošti šioje „Metrolist“ versijoje.</string>
+    <string name="onboarding_migration_complete_description">Jūsų paskyra, grojaraščiai, istorija, patiktukai ir bibliotekos duomenys paruošti šioje „MasGel Music“ versijoje.</string>
     <string name="onboarding_crash_reports_title">Padėkite tobulinti „MasGel Music“</string>
     <string name="onboarding_crash_reports_description">Pasirinktinai bendrinkite diagnostikos duomenis per „Sentry“, kad padėtumėte mums rasti ir išspręsti problemas. Tai galite bet kada pakeisti nustatymuose.</string>
     <string name="onboarding_notifications_title">Leisti pranešimus</string>
@@ -249,7 +249,7 @@
     <string name="onboarding_settings_hint">Norėdami pritaikyti „MasGel Music“, viršuje dešinėje esančiame meniu atverkite nustatymus.</string>
     <string name="onboarding_no_saved_accounts">Susietų paskyrų nerasta.</string>
     <string name="onboarding_account_picture">%1$s profilio nuotrauka</string>
-    <string name="onboarding_backup_picker_title">Atkurti „Metrolist“ atsarginę kopiją</string>
+    <string name="onboarding_backup_picker_title">Atkurti „MasGel Music“ atsarginę kopiją</string>
     <string name="onboarding_backup_picker_error">Nepavyko atverti atsarginės kopijos parinkiklio: %1$s</string>
     <string name="onboarding_backup_restore_failed">Atkurti nepavyko: %1$s</string>
     <string name="new_badge">Nauja</string>
@@ -523,7 +523,7 @@
     <string name="add_anyway">Vis tiek pridėti</string>
     <string name="play_next_desc">Pridėti į eilės pradžią</string>
     <string name="lyrics_provider_better_lyrics_description">Pagal žodžius sinchronizuotas TTML su atlikėjų vaidmenimis, pritariamuoju vokalu ir transliteracija, jei yra</string>
-    <string name="restoring_backup">Atkuriama iš atsarginės kopijos…\n„Metrolist“ bus automatiškai paleista iš naujo.</string>
+    <string name="restoring_backup">Atkuriama iš atsarginės kopijos…\n„MasGel Music“ bus automatiškai paleista iš naujo.</string>
     <string name="settings_library_grid_columns">Bibliotekos tinklelio stulpeliai</string>
     <string name="spotify_import_alert_title">Importavimas iš „Spotify“</string>
     <string name="ai_provider">Teikėjas</string>
@@ -649,7 +649,7 @@
     <string name="restore_hidden_item_title">Vėl rodyti?</string>
     <string name="updates_notifications">Pranešimai apie atnaujinimus</string>
     <string name="csv_first_row_header">Pirmoje eilutėje yra antraštės</string>
-    <string name="backup_picker_title">Atkurti „Metrolist“ atsarginę kopiją</string>
+    <string name="backup_picker_title">Atkurti „MasGel Music“ atsarginę kopiją</string>
     <string name="cache_size_warning_message">Naujoji podėlio riba mažesnė už dabar naudojamą vietą (%1$s). Kad neviršytų naujos ribos, programa gali pašalinti kai kuriuos failus iš „%2$s“. Tęsti?</string>
     <string name="downloading">Atsisiunčiama</string>
     <string name="device_connect_device_type_desktop">Kompiuteris</string>
@@ -822,7 +822,7 @@
     <string name="export_as_format">Eksportuoti kaip „%1$s“</string>
     <string name="statistics_share">Bendrinti klausymosi statistiką</string>
     <string name="recognition_no_match_message">Nepavyko atpažinti šios dainos.</string>
-    <string name="backup_restore_import_desc">Atkurti iš „Metrolist“ atsarginės kopijos. Sėkmingai atkūrus duomenis programa bus paleista iš naujo.</string>
+    <string name="backup_restore_import_desc">Atkurti iš „MasGel Music“ atsarginės kopijos. Sėkmingai atkūrus duomenis programa bus paleista iš naujo.</string>
     <string name="settings_localization">Kalba ir regionas</string>
     <string name="device_connect_unshareable_queue">Šioje eilėje yra vietinių failų, todėl jos bendrinti negalima.</string>
     <string name="settings_history_playlists_desc">Kurti savaitės ir mėnesio grojaraščius pagal jūsų klausymosi istoriją. Jie atnaujinami automatiškai ir rodomi bibliotekoje.</string>
@@ -2090,7 +2090,7 @@
     <string name="removed_from_library">Pašalinta iš bibliotekos</string>
     <string name="top_playlist_subtitle">Pagal jūsų atkūrimo istoriją</string>
     <string name="listen_together_host_action">Kurti kambarį</string>
-    <string name="restore_backup_desc">Importuoti „Metrolist“ atsarginę kopiją iš „Android“ arba kompiuterio ir paleisti programą iš naujo</string>
+    <string name="restore_backup_desc">Importuoti „MasGel Music“ atsarginę kopiją iš „Android“ arba kompiuterio ir paleisti programą iš naujo</string>
     <string name="spotify_login_waiting">Laukiama, kol prisijungsite prie „Spotify“…</string>
     <string name="no_episode_description">Šio epizodo aprašo nėra.</string>
     <string name="album_order_original">Albumo tvarka</string>
@@ -2158,7 +2158,7 @@
     <string name="settings_log_directory_summary">Naršyti išsaugotus žurnalų failus failų tvarkytuvėje</string>
     <string name="action_login">Prisijungti</string>
     <string name="token_login_sensitive_warning_generic">NESIDALYKITE prieigos raktu.</string>
-    <string name="credits_license_desc">„Metrolist“ platinama pagal GPL-3.0 licenciją</string>
+    <string name="credits_license_desc">„MasGel Music“ platinama pagal GPL-3.0 licenciją</string>
     <string name="update_pending">Laukiama atnaujinimo</string>
     <string name="token_login_title">Prisijungimo prieigos raktas</string>
     <string name="metroeq_preset_rock">Rokas</string>
@@ -2252,7 +2252,7 @@
     <string name="switch_youtube_channel">Perjungti „YouTube“ kanalą</string>
     <string name="android_auto_pinned_playlists_count">Prisegta: %1$d iš %2$d</string>
     <string name="done">Atlikta</string>
-    <string name="create_backup_dialog_title">Kurti „Metrolist“ atsarginę kopiją</string>
+    <string name="create_backup_dialog_title">Kurti „MasGel Music“ atsarginę kopiją</string>
     <string name="menu_back">Atgal</string>
     <string name="spotify_session_read_failed">Nepavyko nuskaityti „Spotify“ seanso.</string>
     <string name="unknown_artist">Nežinomas atlikėjas</string>
@@ -2508,7 +2508,7 @@
     <string name="automatic_backup_daily">Kasdien</string>
     <string name="automatic_backup_weekly">Kas savaitę</string>
     <string name="automatic_backup_monthly">Kas mėnesį</string>
-    <string name="automatic_backup_location">Atsarginės kopijos lieka šiame įrenginyje. Mobiliosios operacinės sistemos gali atidėti jų kūrimą. Kompiuteryje kopijos kuriamos, kol „Metrolist“ atverta.</string>
+    <string name="automatic_backup_location">Atsarginės kopijos lieka šiame įrenginyje. Mobiliosios operacinės sistemos gali atidėti jų kūrimą. Kompiuteryje kopijos kuriamos, kol „MasGel Music“ atverta.</string>
     <string name="automatic_backup_restore">Atkurti iš automatinės atsarginės kopijos</string>
     <string name="automatic_backup_restore_empty">Automatinių atsarginių kopijų nėra.</string>
     <string name="automatic_backup_restore_desc">Pasirinkite išsaugotą automatinę atsarginę kopiją, iš kurios norite atkurti duomenis.</string>

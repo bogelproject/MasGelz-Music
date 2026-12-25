@@ -380,13 +380,22 @@ private suspend fun shareInstalledApk(context: Context) {
         withContext(Dispatchers.IO) {
             val sourceApk = File(context.applicationInfo.sourceDir)
             check(sourceApk.isFile) { "Installed APK is unavailable" }
+            check(context.packageName == "com.bogelproject.music" ||
+                context.packageName.startsWith("com.bogelproject.music.")) { "Unexpected application ID" }
+            check(context.applicationInfo.splitSourceDirs.isNullOrEmpty()) { "Split APK cannot be shared as a standalone APK" }
+            val archiveInfo = context.packageManager.getPackageArchiveInfo(sourceApk.absolutePath, 0)
+            check(archiveInfo?.packageName == context.packageName) { "APK identity mismatch" }
             val directory = File(context.cacheDir, "shared_apks").apply { mkdirs() }
             val now = System.currentTimeMillis()
             directory
                 .listFiles()
-                ?.filter { it.name.startsWith("metrolist-") && now - it.lastModified() > APK_SHARE_CACHE_MAX_AGE_MS }
+                ?.filter {
+                    (it.name.startsWith("metrolist-") || it.name.startsWith("MasGel-Music-")) &&
+                        now - it.lastModified() > APK_SHARE_CACHE_MAX_AGE_MS
+                }
                 ?.forEach(File::delete)
-            val destination = File.createTempFile("metrolist-", ".apk", directory)
+            val version = AppUpdateManager.currentVersion.replace(Regex("[^A-Za-z0-9._-]"), "_")
+            val destination = File.createTempFile("MasGel-Music-$version-", ".apk", directory)
             try {
                 sourceApk.copyTo(destination, overwrite = true)
                 FileProvider.getUriForFile(context, "${context.packageName}.fileprovider", destination)
@@ -398,6 +407,7 @@ private suspend fun shareInstalledApk(context: Context) {
     val sendIntent =
         Intent(Intent.ACTION_SEND).apply {
             type = "application/vnd.android.package-archive"
+            putExtra(Intent.EXTRA_SUBJECT, "MasGel Music")
             putExtra(Intent.EXTRA_STREAM, apkUri)
             clipData = ClipData.newUri(context.contentResolver, shareTitle, apkUri)
             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)

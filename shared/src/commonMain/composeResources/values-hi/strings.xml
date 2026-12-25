@@ -251,7 +251,7 @@
     <string name="open_github_profile">GitHub प्रोफ़ाइल खोलें</string>
     <string name="sponsor_developer">डेवलपर को प्रायोजित करें</string>
     <string name="credits_license_name">लाइसेंस</string>
-    <string name="credits_license_desc">Metrolist पर GPL-3.0 लाइसेंस लागू है</string>
+    <string name="credits_license_desc">MasGel Music पर GPL-3.0 लाइसेंस लागू है</string>
     <string name="devmode_already_active" translatable="true">डेवलपर मोड पहले से चालू है</string>
     <string name="discord_enable_rich_presence">Discord Rich Presence</string>
     <string name="discord_listen_to_metrolist">MasGel Music सुनें</string>
@@ -461,11 +461,11 @@
         <item quantity="other">%1$d ट्रैक इम्पोर्ट हुए</item>
     </plurals>
     <string name="backup_restore_export_desc">सेटिंग, लाइब्रेरी डेटाबेस, प्लेलिस्ट, लाइक और इतिहास को एक ZIP फ़ाइल में एक्सपोर्ट करें</string>
-    <string name="backup_restore_import_desc">Metrolist बैकअप पुनर्स्थापित करें। सफल पुनर्स्थापना के बाद ऐप रीस्टार्ट हो जाएगा।</string>
+    <string name="backup_restore_import_desc">MasGel Music बैकअप पुनर्स्थापित करें। सफल पुनर्स्थापना के बाद ऐप रीस्टार्ट हो जाएगा।</string>
     <string name="backup_restore_busy">काम चल रहा है…</string>
     <string name="backup_sensitive_title">संवेदनशील बैकअप</string>
     <string name="backup_sensitive_message">बैकअप में आपकी API कुंजियाँ, अकाउंट के लॉगिन विवरण, प्रमाणीकरण कुकी, सेशन टोकन और दूसरी संवेदनशील जानकारी होती है। जिसके पास यह फ़ाइल है, वह आपके अकाउंट इस्तेमाल कर सकता है। इसे सुरक्षित रखें। इसे कभी शेयर न करें।</string>
-    <string name="restore_in_progress">आपका बैकअप पुनर्स्थापित किया जा रहा है…\nMetrolist स्वतः रीस्टार्ट हो जाएगा।</string>
+    <string name="restore_in_progress">आपका बैकअप पुनर्स्थापित किया जा रहा है…\nMasGel Music स्वतः रीस्टार्ट हो जाएगा।</string>
     <string name="scrobble_tap_to_disconnect">डिसकनेक्ट करने के लिए टैप करें</string>
     <string name="scrobble_enable">स्क्रॉबलिंग</string>
     <string name="scrobble_now_playing">अभी बज रहे गाने के अपडेट</string>
@@ -773,7 +773,7 @@
     <string name="ai_deepl_formality_default">डिफॉल्ट</string>
     <string name="auto_playlist">अपने आप बनने वाली प्लेलिस्ट</string>
     <string name="onboarding_migration_description">हमें Metrolist का एक अलग डेटाबेस मिला है। प्लेलिस्ट, इतिहास, लाइक और लाइब्रेरी का डेटा उसी जगह नए फ़ॉर्मैट में बदलें। अगर यह प्रक्रिया विफल हो जाए तो आप मूल डेटाबेस वापस ला सकते हैं।</string>
-    <string name="onboarding_migration_complete_description">आपका खाता, प्लेलिस्ट, इतिहास, लाइक्स, और लाइब्रेरी डेटा Metrolist के इस संस्करण में तैयार है।</string>
+    <string name="onboarding_migration_complete_description">आपका खाता, प्लेलिस्ट, इतिहास, लाइक्स, और लाइब्रेरी डेटा MasGel Music के इस संस्करण में तैयार है।</string>
     <string name="onboarding_crash_reports_description">समस्याएँ खोजने और ठीक करने में हमारी मदद के लिए Sentry के ज़रिए जाँच की जानकारी शेयर करें। यह वैकल्पिक है। आप इसे कभी भी सेटिंग में बदल सकते हैं।</string>
     <string name="spotify_import_picker_title">Spotify प्लेलिस्ट चुनें</string>
     <string name="spotify_import_picker_description">किसी मौजूदा प्लेलिस्ट में जोड़ने के लिए एक प्लेलिस्ट चुनें। अलग-अलग प्लेलिस्ट बनाने के लिए कई चुनें।</string>
@@ -1046,8 +1046,8 @@
     <string name="theme_color_rose">गुलाबी</string>
     <string name="theme_color_red">लाल</string>
     <string name="theme_color_gold">सुनहरा</string>
-    <string name="backup_unsupported_format">Metrolist का यह संस्करण इस बैकअप प्रारूप का समर्थन नहीं करता।</string>
-    <string name="backup_unsupported_database">Metrolist का यह संस्करण इस बैकअप के डेटाबेस संस्करण का समर्थन नहीं करता।</string>
+    <string name="backup_unsupported_format">MasGel Music का यह संस्करण इस बैकअप प्रारूप का समर्थन नहीं करता।</string>
+    <string name="backup_unsupported_database">MasGel Music का यह संस्करण इस बैकअप के डेटाबेस संस्करण का समर्थन नहीं करता।</string>
     <string name="backup_too_large">बैकअप का आकार या उसमें प्रविष्टियों की संख्या समर्थित सीमा से अधिक है।</string>
     <string name="backup_invalid_data">बैकअप पढ़ा या सत्यापित नहीं किया जा सका। यह क्षतिग्रस्त हो सकता है या इसमें असमर्थित डेटा हो सकता है।</string>
     <string name="search_history_removal_failed">अकाउंट का खोज इतिहास साफ़ नहीं हो सका। इंटरनेट से जुड़ने पर दोबारा कोशिश करें।</string>
@@ -1077,7 +1077,7 @@
     <string name="onboarding_settings_hint">MasGel Music को अपने हिसाब से बदलने के लिए ऊपर दाईं ओर के मेन्यू से सेटिंग्स खोलें।</string>
     <string name="onboarding_no_saved_accounts">कोई जुड़ा हुआ खाता नहीं मिला।</string>
     <string name="onboarding_account_picture">%1$s की प्रोफ़ाइल तस्वीर</string>
-    <string name="onboarding_backup_picker_title">Metrolist का बैकअप वापस लाएँ</string>
+    <string name="onboarding_backup_picker_title">MasGel Music का बैकअप वापस लाएँ</string>
     <string name="onboarding_backup_picker_error">बैकअप चुनने की विंडो नहीं खुल सकी: %1$s</string>
     <string name="onboarding_backup_restore_failed">बैकअप वापस नहीं लाया जा सका: %1$s</string>
     <string name="new_badge">नया</string>
@@ -1381,7 +1381,7 @@
     <string name="stored_search_songs">सेव किए गए गाने खोजें</string>
     <string name="follow_agent_positioning_hints">जगह तय करने के लिए एजेंट के संकेतों का पालन करें</string>
     <string name="menu_download">डाउनलोड करें</string>
-    <string name="restoring_backup">आपका बैकअप बहाल हो रहा है…\nMetrolist अपने आप फिर शुरू होगा।</string>
+    <string name="restoring_backup">आपका बैकअप बहाल हो रहा है…\nMasGel Music अपने आप फिर शुरू होगा।</string>
     <string name="settings_library_grid_columns">लाइब्रेरी ग्रिड के कॉलम</string>
     <string name="spotify_import_alert_title">Spotify से इम्पोर्ट</string>
     <string name="ai_provider">प्रदाता</string>
@@ -1456,7 +1456,7 @@
     <string name="listen_together">Listen Together</string>
     <string name="restore_hidden_item_title">फिर दिखाएँ?</string>
     <string name="csv_first_row_header">पहली पंक्ति में शीर्षक हैं</string>
-    <string name="backup_picker_title">Metrolist का बैकअप बहाल करें</string>
+    <string name="backup_picker_title">MasGel Music का बैकअप बहाल करें</string>
     <string name="unavailable">उपलब्ध नहीं है</string>
     <string name="blocked_songs_desc">नापसंद या ब्लॉक किए गए गाने वापस लाएँ</string>
     <string name="listen_together_error">कनेक्शन में गड़बड़ी</string>
@@ -2294,7 +2294,7 @@
     <string name="settings_more_options">अन्य सेटिंग</string>
     <string name="removed_from_library">लाइब्रेरी से हटाया गया</string>
     <string name="listen_together_host_action">होस्ट करें</string>
-    <string name="restore_backup_desc">Android या डेस्कटॉप का Metrolist बैकअप इम्पोर्ट करें और रीस्टार्ट करें</string>
+    <string name="restore_backup_desc">Android या डेस्कटॉप का MasGel Music बैकअप इम्पोर्ट करें और रीस्टार्ट करें</string>
     <string name="spotify_login_waiting">Spotify में साइन इन का इंतज़ार है…</string>
     <string name="no_episode_description">इस एपिसोड का विवरण उपलब्ध नहीं है।</string>
     <string name="album_order_original">एल्बम का क्रम</string>
@@ -2393,7 +2393,7 @@
     <string name="discord_logout">लॉग आउट करें</string>
     <string name="credits">श्रेय</string>
     <string name="switch_youtube_channel">YouTube चैनल बदलें</string>
-    <string name="create_backup_dialog_title">Metrolist का बैकअप बनाएँ</string>
+    <string name="create_backup_dialog_title">MasGel Music का बैकअप बनाएँ</string>
     <string name="menu_back">पीछे</string>
     <string name="spotify_session_read_failed">Spotify सेशन नहीं पढ़ा जा सका।</string>
     <string name="unknown_artist">अज्ञात कलाकार</string>
@@ -2511,7 +2511,7 @@
     <string name="automatic_backup_daily">रोज़</string>
     <string name="automatic_backup_weekly">हर हफ़्ते</string>
     <string name="automatic_backup_monthly">हर महीने</string>
-    <string name="automatic_backup_location">बैकअप इसी डिवाइस पर रहते हैं। मोबाइल का ऑपरेटिंग सिस्टम बैकअप बाद में ले सकता है। डेस्कटॉप पर बैकअप तभी लिया जाता है जब Metrolist खुला हो।</string>
+    <string name="automatic_backup_location">बैकअप इसी डिवाइस पर रहते हैं। मोबाइल का ऑपरेटिंग सिस्टम बैकअप बाद में ले सकता है। डेस्कटॉप पर बैकअप तभी लिया जाता है जब MasGel Music खुला हो।</string>
     <string name="automatic_backup_restore">अपने आप लिया गया बैकअप बहाल करें</string>
     <string name="automatic_backup_restore_empty">अपने आप लिया गया कोई बैकअप उपलब्ध नहीं है।</string>
     <string name="automatic_backup_restore_desc">बहाल करने के लिए अपने आप सेव हुआ कोई बैकअप चुनें।</string>

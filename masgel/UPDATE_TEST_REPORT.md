@@ -9,7 +9,7 @@ Maintainer-reported real-device manual installation of signed v1.0.1 (version co
 | Item | Reference |
 |---|---|
 | Base build | Actions run 51761430017; source c3f30bc3720fce0073300161cd76d92a7dc1bf7881f57f041f5b553bcad5994c |
-| Base draft | Release ID 497160723; v1.0.0, unpublished |
+| Base draft | Release ID 497160723; v1.0.0, subsequently published |
 | Upgrade build | Actions run 51764306055, attempt 2, successful |
 | Upgrade branch | test/update-v1.0.1 |
 | Upgrade source | 789f91c253c5a3a9778e410f322629f73512229b1a3e40e73c18ff4093e0da4b |
@@ -29,4 +29,4 @@ Maintainer-reported real-device manual installation of signed v1.0.1 (version co
 
 ## Outstanding gates
 
-The manual install establishes in-place upgrade compatibility on the tested device. It does not establish the live GitHub Releases discovery/download/digest/installation flow. Both release publication and provider-authorization/privacy review remain outstanding. To test live updates after approved publication, install v1.0.0 on a separate test device/profile and update to a newer published version, or use a later version with code greater than 2 on the current v1.0.1 installation. Do not downgrade or uninstall the current installation solely for testing. Keep the signing key unchanged.
+The manual install establishes in-place upgrade compatibility on the tested device. It does not establish the live GitHub Releases discovery/download/digest/installation flow. The v1.0.0 release is now public. The v1.0.1 release and provider-authorization/privacy review remain outstanding. To test live updates after approved publication, install v1.0.0 on a separate test device/profile and update to a newer published version, or use a later version with code greater than 2 on the current v1.0.1 installation. Do not downgrade or uninstall the current installation solely for testing. Keep the signing key unchanged.

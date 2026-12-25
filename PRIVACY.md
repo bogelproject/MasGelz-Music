@@ -2,7 +2,7 @@
 
 Tanggal / Date: 25 December 2026. Version 1.0.0.
 
-**Status:** Draf untuk ditinjau pengelola sebelum rilis publik. Dokumen ini menjelaskan perilaku yang diketahui dari source Android; bukan hasil audit jaringan menyeluruh atau pernyataan kepatuhan hukum. / Draft for maintainer review before public release. This describes known Android source behavior, not a comprehensive network audit or legal compliance certification.
+**Status:** Draf yang masih memerlukan peninjauan pengelola; v1.0.0 telah dipublikasikan. Dokumen ini menjelaskan perilaku yang diketahui dari source Android; bukan hasil audit jaringan menyeluruh atau pernyataan kepatuhan hukum. / Draft still requiring maintainer review; v1.0.0 has been published. This describes known Android source behavior, not a comprehensive network audit or legal compliance certification.
 
 ## Data dan penggunaan / Data and use
 
@@ -35,4 +35,4 @@ Layanan tambahan memiliki ketentuannya sendiri. / Other providers have their own
 
 Project repository: https://github.com/bogelproject/MasGelz-Music. Jangan kirim token, log sensitif, password, atau backup melalui issue publik. / Do not post tokens, sensitive logs, passwords or backups in public issues.
 
-Sebelum publikasi: pengelola perlu mengonfirmasi kontak privasi resmi, identitas pengelola, daftar penyedia dan izin penggunaan konfigurasi pihak ketiga, aliran data/retensi aktual, serta persyaratan hukum yang berlaku. / Before publication the maintainer must confirm an official privacy contact, operator identity, provider inventory and permission to use third-party configuration, actual data flows/retention, and applicable legal requirements.
+Tindak lanjut setelah publikasi: pengelola perlu mengonfirmasi kontak privasi resmi, identitas pengelola, daftar penyedia dan izin penggunaan konfigurasi pihak ketiga, aliran data/retensi aktual, serta persyaratan hukum yang berlaku. / The maintainer still needs to confirm an official privacy contact, operator identity, provider inventory and permission to use third-party configuration, actual data flows/retention, and applicable legal requirements.

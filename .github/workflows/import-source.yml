@@ -78,7 +78,8 @@ jobs:
                   del files[k]
               require(len(files)==2685 and tree_digest(files)=='22cf2a346ed448226f54cf805800c2463f8c5df47db7877129f845b9811e6f70','Final tree digest mismatch')
               require(files['.github/workflows/build-android.yml']==(root/'.github/workflows/build-android.yml').read_bytes(),'Existing build workflow differs; refusing overwrite')
-              require(files['LICENSE']==(root/'LICENSE').read_bytes(),'Existing license differs; refusing overwrite')
+              # GPL-3.0 from the pinned source must be preserved exactly.
+          require(files['LICENSE']==(root/'LICENSE').read_bytes(),'Existing license differs; refusing overwrite')
               executable=set(m['executable'])
               for k,b in files.items():
                   require(safe(k),'Unsafe target path')

@@ -122,7 +122,15 @@ workflows:
           (cd "$CM_BUILD_DIR/.masgel-ipa" && /usr/bin/zip -qry "$CM_BUILD_DIR/dist/MasGel-Music-iOS-v1.0.0-unsigned.ipa" Payload)
           unzip -tq dist/MasGel-Music-iOS-v1.0.0-unsigned.ipa
           shasum -a 256 dist/MasGel-Music-iOS-v1.0.0-unsigned.ipa > dist/SHA256SUMS.txt
+      - name: Generate AltStore and SideStore candidate
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          python3 masgel/scripts/generate-ios-source.py dist/MasGel-Music-iOS-v1.0.0-unsigned.ipa \
+            --checksum dist/SHA256SUMS.txt --date "$(date -u +%F)" \
+            --output dist/masgel-altstore.json
     artifacts:
       - dist/*.ipa
       - dist/SHA256SUMS.txt
+      - dist/masgel-altstore.json
       - dist/*.log

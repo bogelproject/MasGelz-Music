@@ -9,4 +9,5 @@
 - GitHub updater validates APK digest, package, signing identity and increasing version code.
 - Release build produces signed APK, AAB and update metadata.
 - Debug and signed release builds successful; maintainer reported 14/14 debug, 10/10 release and 8/8 Discord checks passed.
-- Pending: public release, cross-version update installation test, broader device testing, privacy and external-service authorization review.
+- Signed v1.0.0 → v1.0.1 manual in-place upgrade: maintainer reported 8/8 checks passed, with accounts and local data retained.
+- Pending: public release, in-app GitHub update download/install test, broader device testing, privacy and external-service authorization review.

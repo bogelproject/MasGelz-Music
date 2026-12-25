@@ -17,7 +17,7 @@ Music search and playback, background playback, notifications, lyrics, playlists
 
 ## Release status
 
-The signed Android release candidate built successfully on GitHub Actions ([run 51761430017](https://github.com/bogelproject/MasGelz-Music/actions/runs/51761430017)). Maintainer-reported real-device testing passed the core release and Discord checklists. The public release has not yet been created. Updating from one published version to a newer version, testing across all supported Android versions, and reviewing external-service permissions and privacy disclosures remain outstanding.
+The signed Android release candidate built successfully on GitHub Actions ([run 51761430017](https://github.com/bogelproject/MasGelz-Music/actions/runs/51761430017)). Maintainer-reported real-device testing passed the core release and Discord checklists. The public release has not yet been created. The maintainer also reported 8/8 successful manual in-place upgrade checks from signed v1.0.0 to signed v1.0.1. See [test report](masgel/UPDATE_TEST_REPORT.md). The in-app download/update path between public releases, testing across all supported Android versions, and reviewing external-service permissions and privacy disclosures remain outstanding.
 
 ## Download
 

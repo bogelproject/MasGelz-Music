@@ -1,0 +1,135 @@
+name: Prepare tested MasGel Music v1.0.0 draft
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/prepare-v1-release-draft.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: masgel-v1-draft
+  cancel-in-progress: false
+jobs:
+  draft:
+    if: github.repository == 'bogelproject/MasGelz-Music' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TESTED_SHA: c3f30bc3720fce0073300161cd76d92a7dc1bf7881f57f041f5b553bcad5994c
+      DOCS_SHA: 6cd357b612ed49cabe0a14ffa5003c43e2b1bfdc2746b647d49c513026e30203
+      TESTED_RUN: '51761430017'
+      TESTED_ARTIFACT: '17838339281'
+      EXPECTED_ARTIFACT_SHA256: 0a02a5958f19cf360ee88dfa19dfdc892d65cf1cb643b9d3fba9d26dbd438ea7
+      RELEASE_CERT_SHA256: ${{ vars.RELEASE_CERT_SHA256 }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: c3f30bc3720fce0073300161cd76d92a7dc1bf7881f57f041f5b553bcad5994c
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify provenance and download the tested artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$TESTED_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .visibility)" = public
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$TESTED_RUN" > "$RUNNER_TEMP/tested-run.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$TESTED_ARTIFACT" > "$RUNNER_TEMP/tested-artifact.json"
+          python3 - <<'PY'
+          import json, os, pathlib
+          p = pathlib.Path(os.environ["RUNNER_TEMP"])
+          r = json.loads((p / "tested-run.json").read_text())
+          a = json.loads((p / "tested-artifact.json").read_text())
+          assert r["status"] == "completed" and r["conclusion"] == "success"
+          assert r["head_sha"] == os.environ["TESTED_SHA"]
+          assert a["name"] == "MasGel-Music-release" and not a["expired"]
+          assert str(a["workflow_run"]["id"]) == os.environ["TESTED_RUN"]
+          assert a["workflow_run"]["head_sha"] == os.environ["TESTED_SHA"]
+          assert a["digest"] == "sha256:" + os.environ["EXPECTED_ARTIFACT_SHA256"]
+          print("Verified successful run and artifact provenance.")
+          PY
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$TESTED_ARTIFACT/zip" > "$RUNNER_TEMP/tested-artifact.zip"
+          printf '%s  %s\n' "$EXPECTED_ARTIFACT_SHA256" "$RUNNER_TEMP/tested-artifact.zip" | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/masgel-dist"
+          python3 - <<'PY'
+          import os, pathlib, zipfile
+          root = pathlib.Path(os.environ["RUNNER_TEMP"])
+          with zipfile.ZipFile(root / "tested-artifact.zip") as z:
+              expected = {"MasGel-Music.apk", "MasGel-Music.aab", "update.json"}
+              assert len(z.namelist()) == 3 and set(z.namelist()) == expected
+              assert z.testzip() is None
+              for name in sorted(expected):
+                  (root / "masgel-dist" / name).write_bytes(z.read(name))
+          PY
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd
+        with:
+          accept-android-sdk-licenses: true
+          packages: ''
+      - name: Verify APK metadata and APK/AAB signatures without rebuilding
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$RELEASE_CERT_SHA256"
+          dist="$RUNNER_TEMP/masgel-dist"
+          signer=$(find "$ANDROID_HOME/build-tools" -name apksigner -type f | sort -V | tail -1)
+          analyzer=$(find "$ANDROID_HOME/cmdline-tools" -name apkanalyzer -type f | sort -V | tail -1)
+          test -x "$signer" && test -x "$analyzer"
+          python3 masgel/scripts/release_metadata.py "$dist/MasGel-Music.apk" --repo "$GITHUB_REPOSITORY" --version 1.0.0 --code 1 --expected-cert "$RELEASE_CERT_SHA256" --apksigner "$signer" --apkanalyzer "$analyzer" --output "$RUNNER_TEMP/verified-update.json"
+          jarsigner -J-Duser.language=en -J-Duser.country=US -verify "$dist/MasGel-Music.aab" > "$RUNNER_TEMP/aab-signature.txt"
+          grep -F 'jar verified.' "$RUNNER_TEMP/aab-signature.txt"
+          keytool -J-Duser.language=en -J-Duser.country=US -printcert -jarfile "$dist/MasGel-Music.aab" > "$RUNNER_TEMP/aab-cert.txt"
+          python3 - <<'PY'
+          import os, pathlib, json, re
+          p = pathlib.Path(os.environ["RUNNER_TEMP"])
+          assert json.loads((p / "verified-update.json").read_text()) == json.loads((p / "masgel-dist/update.json").read_text()), "Metadata differs"
+          expected = os.environ["RELEASE_CERT_SHA256"].replace(":", "").lower()
+          fingerprints = re.findall(r"SHA256:\s*([A-Fa-f0-9:]+)", (p / "aab-cert.txt").read_text())
+          assert fingerprints and {v.replace(":", "").lower() for v in fingerprints} == {expected}, "AAB certificate mismatch"
+          print("Verified original APK, AAB and update metadata.")
+          PY
+      - name: Package exact corresponding source and pinned dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 masgel/scripts/check-project.py
+          python3 masgel/scripts/fetch-dependencies.py
+          git archive --format=tar --prefix=MasGel-Music/ "$TESTED_SHA" > "$RUNNER_TEMP/source.tar"
+          tar --append --file="$RUNNER_TEMP/source.tar" --transform='s,^,MasGel-Music/,' metroproto opusDecoder/src/main/jni/libopus
+          gzip -n -c "$RUNNER_TEMP/source.tar" > "$RUNNER_TEMP/masgel-dist/MasGel-Music-source.tar.gz"
+          git show "$DOCS_SHA:masgel/RELEASE_NOTES.md" > "$RUNNER_TEMP/release-notes.md"
+          printf '\nTested binary source commit: %s\nGitHub Actions run: https://github.com/%s/actions/runs/%s\n' "$TESTED_SHA" "$GITHUB_REPOSITORY" "$TESTED_RUN" >> "$RUNNER_TEMP/release-notes.md"
+          cd "$RUNNER_TEMP/masgel-dist"
+          sha256sum MasGel-Music.apk MasGel-Music.aab update.json MasGel-Music-source.tar.gz
+      - name: Create draft only, never publish or overwrite
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/releases.json"
+          python3 - <<'PY'
+          import os, pathlib, json
+          p = pathlib.Path(os.environ["RUNNER_TEMP"])
+          pages = json.loads((p / "releases.json").read_text())
+          assert not any(r["tag_name"] == "v1.0.0" for page in pages for r in page), "Release already exists; no overwrite"
+          PY
+          if git show-ref --verify --quiet refs/tags/v1.0.0; then
+            echo 'Tag already exists; refusing to overwrite'
+            exit 1
+          fi
+          d="$RUNNER_TEMP/masgel-dist"
+          gh release create v1.0.0 --repo "$GITHUB_REPOSITORY" --draft --target "$TESTED_SHA" --title "MasGel Music v1.0.0" --notes-file "$RUNNER_TEMP/release-notes.md" "$d/MasGel-Music.apk" "$d/MasGel-Music.aab" "$d/update.json" "$d/MasGel-Music-source.tar.gz"
+          gh release view v1.0.0 --repo "$GITHUB_REPOSITORY" --json isDraft,tagName,url,assets,targetCommitish > "$RUNNER_TEMP/draft.json"
+          python3 - <<'PY'
+          import os, pathlib, json
+          p = pathlib.Path(os.environ["RUNNER_TEMP"])
+          r = json.loads((p / "draft.json").read_text())
+          assert r["isDraft"] and r["tagName"] == "v1.0.0"
+          assert r["targetCommitish"] == os.environ["TESTED_SHA"]
+          assert {a["name"] for a in r["assets"]} == {"MasGel-Music.apk", "MasGel-Music.aab", "update.json", "MasGel-Music-source.tar.gz"}
+          print("Draft verified:", r["url"])
+          PY

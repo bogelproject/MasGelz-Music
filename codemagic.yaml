@@ -30,6 +30,7 @@ workflows:
           xcodebuild -version
           python3 masgel/scripts/fetch-dependencies.py
           chmod +x gradlew
+          python3 -c 'import hashlib,pathlib; root=pathlib.Path("shared/src/commonMain/composeResources"); expected="a51310a44cc1edccd8ef1dc9150c91efecc317ee787911fe0c9f6630d5c7f51a"; assert all(hashlib.sha256((root / d / "masgel_donation_qris.png").read_bytes()).hexdigest()==expected for d in ("drawable","files")), "QRIS checksum mismatch"'
           for file in iosApp/Configuration/*.plist iosApp/Configuration/*.entitlements iosApp/MetrolistWidget/*.plist iosApp/MetrolistWidget/*.entitlements; do
             plutil -lint "$file"
           done
@@ -89,6 +90,7 @@ workflows:
           xcodebuild -version
           python3 masgel/scripts/fetch-dependencies.py
           chmod +x gradlew
+          python3 -c 'import hashlib,pathlib; root=pathlib.Path("shared/src/commonMain/composeResources"); expected="a51310a44cc1edccd8ef1dc9150c91efecc317ee787911fe0c9f6630d5c7f51a"; assert all(hashlib.sha256((root / d / "masgel_donation_qris.png").read_bytes()).hexdigest()==expected for d in ("drawable","files")), "QRIS checksum mismatch"'
           for file in iosApp/Configuration/*.plist iosApp/Configuration/*.entitlements iosApp/MetrolistWidget/*.plist iosApp/MetrolistWidget/*.entitlements; do
             plutil -lint "$file"
           done

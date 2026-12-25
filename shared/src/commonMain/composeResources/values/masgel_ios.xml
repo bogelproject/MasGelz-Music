@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="masgel_ios_installed">Installed version: %1$s</string>
+    <string name="masgel_ios_update_description">Check the published iOS source. Install and refresh updates using AltStore Classic or SideStore; this app cannot install an IPA itself.</string>
+    <string name="masgel_ios_check_update">Check for updates</string>
+    <string name="masgel_ios_feed_unavailable">The iOS source is not published or could not be reached.</string>
+    <string name="masgel_ios_update_found">Version %1$s is available. Open your sideloading app to update.</string>
+    <string name="masgel_ios_up_to_date">Your app is up to date.</string>
+    <string name="masgel_ios_source_label">AltStore / SideStore source URL</string>
+    <string name="masgel_ios_releases">Open GitHub Releases</string>
+</resources>

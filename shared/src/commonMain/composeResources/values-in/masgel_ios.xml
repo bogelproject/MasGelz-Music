@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="masgel_ios_installed">Versi terpasang: %1$s</string>
+    <string name="masgel_ios_update_description">Periksa sumber iOS yang sudah dipublikasikan. Instal dan perbarui melalui AltStore Classic atau SideStore; aplikasi ini tidak dapat memasang IPA sendiri.</string>
+    <string name="masgel_ios_check_update">Periksa pembaruan</string>
+    <string name="masgel_ios_feed_unavailable">Sumber iOS belum dipublikasikan atau tidak dapat diakses.</string>
+    <string name="masgel_ios_update_found">Versi %1$s tersedia. Buka aplikasi sideloading untuk memperbarui.</string>
+    <string name="masgel_ios_up_to_date">Aplikasi sudah versi terbaru.</string>
+    <string name="masgel_ios_source_label">URL sumber AltStore / SideStore</string>
+    <string name="masgel_ios_releases">Buka GitHub Releases</string>
+</resources>

@@ -53,7 +53,7 @@ import com.metrolist.shared.generated.resources.restore_from_backup
 import com.metrolist.shared.generated.resources.side_menu_welcome
 import com.metrolist.shared.generated.resources.yes
 import com.metrolist.shared.ui.icons.MetrolistIcons
-import com.metrolist.shared.utils.isCrashReportingAvailable
+import com.metrolist.shared.iosCrashReportingAvailable
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 
@@ -62,7 +62,7 @@ internal fun IosOnboarding(onComplete: (sendCrashReports: Boolean, login: Boolea
     val pages =
         buildList {
             add(OnboardingPage.WELCOME)
-            if (isCrashReportingAvailable()) add(OnboardingPage.CRASH_REPORTS)
+            if (iosCrashReportingAvailable()) add(OnboardingPage.CRASH_REPORTS)
             add(OnboardingPage.FINISH)
         }
     var pageIndex by rememberSaveable { mutableIntStateOf(0) }

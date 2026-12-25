@@ -101,6 +101,8 @@ import com.metrolist.shared.ui.mobile.rememberVoiceOverEnabled
 import com.metrolist.shared.ui.onboarding.IosOnboarding
 import com.metrolist.shared.ui.settings.BackupRestorePage
 import com.metrolist.shared.ui.settings.BackupRestoreStatus
+import com.metrolist.shared.ui.settings.IosMasgelDonationPage
+import com.metrolist.shared.ui.settings.IosMasgelUpdatePage
 import com.metrolist.shared.ui.settings.IosNativeFiles
 import com.metrolist.shared.ui.settings.IosPlaylistImportSettings
 import com.metrolist.shared.ui.settings.IosStorageSettingsPage
@@ -644,6 +646,8 @@ private fun MetrolistIOSContent() {
                     },
                     iosSettingsPageContent = { page, onDownloads ->
                         when (page) {
+                            SettingsPageId.DONATION -> IosMasgelDonationPage()
+                            SettingsPageId.UPDATES -> IosMasgelUpdatePage()
                             SettingsPageId.STORAGE -> {
                                 Column(
                                     Modifier

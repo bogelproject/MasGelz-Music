@@ -1528,6 +1528,8 @@ fun MobileApp(
                                                         SettingsPageId.STORAGE,
                                                         SettingsPageId.BACKUP_RESTORE,
                                                         SettingsPageId.ABOUT,
+                                                        SettingsPageId.DONATION,
+                                                        SettingsPageId.UPDATES,
                                                         SettingsPageId.DISCORD,
                                                         SettingsPageId.SCROBBLING,
                                                     ),
@@ -1596,7 +1598,7 @@ fun MobileApp(
                                                     }
                                                 }
 
-                                                SettingsPageId.STORAGE, SettingsPageId.BACKUP_RESTORE -> {
+                                                SettingsPageId.STORAGE, SettingsPageId.BACKUP_RESTORE, SettingsPageId.DONATION, SettingsPageId.UPDATES -> {
                                                     val downloadsTitle = stringResource(Res.string.downloaded)
                                                     iosSettingsPageContent(page) {
                                                         open(MobileRoute.SongCollection("downloaded", downloadsTitle))
@@ -1735,6 +1737,7 @@ fun MobileApp(
                                         appRevision++
                                     },
                                     onPlayFavoriteSong = ::playVideo,
+                                    onDonate = { open(MobileRoute.Settings(initialPage = SettingsPageId.DONATION)) },
                                     modifier = Modifier.fillMaxSize(),
                                 )
                             }

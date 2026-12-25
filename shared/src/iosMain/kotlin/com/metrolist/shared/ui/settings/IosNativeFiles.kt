@@ -202,6 +202,28 @@ internal object IosNativeFiles {
         }
     }
 
+    @OptIn(BetaInteropApi::class)
+    suspend fun shareOriginalPng(presenter: UIViewController, bytes: ByteArray): Boolean {
+        require(bytes.isNotEmpty())
+        val path = NSTemporaryDirectory() + "masgel-qris-${NSUUID().UUIDString}.png"
+        try {
+            withContext(Dispatchers.Default) {
+                bytes.usePinned { pinned ->
+                    check(NSData.create(pinned.addressOf(0), bytes.size.toULong()).writeToFile(path, atomically = true))
+                }
+            }
+            return suspendCancellableCoroutine { continuation ->
+                val visiblePresenter = generateSequence(presenter) { it.presentedViewController }.last()
+                shareFile(visiblePresenter, path) { shared ->
+                    if (continuation.isActive) continuation.resume(shared)
+                }
+            }
+        } catch (error: Throwable) {
+            NSFileManager.defaultManager.removeItemAtPath(path, error = null)
+            throw error
+        }
+    }
+
     fun shareText(
         presenter: UIViewController,
         text: String,

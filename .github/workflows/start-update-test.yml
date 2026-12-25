@@ -1,0 +1,22 @@
+name: Start signed v1.0.1 upgrade test
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/start-update-test.yml']
+permissions:
+  contents: read
+  actions: write
+jobs:
+  dispatch:
+    if: github.repository == 'bogelproject/MasGelz-Music' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Dispatch isolated release build without publishing
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/branches/test/update-v1.0.1" --jq .commit.sha)" = "789f91c253c5a3a9778e410f322629f73512229b1a3e40e73c18ff4093e0da4b"
+          gh workflow run build-android.yml --repo "$GITHUB_REPOSITORY" --ref test/update-v1.0.1 -f variant=release -f publish=false

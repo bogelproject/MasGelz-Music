@@ -19,6 +19,7 @@ struct MasGelMusicApp: App {
     @UIApplicationDelegateAdaptor(AutomaticBackupAppDelegate.self) private var appDelegate
 
     init() {
+        UserDefaults.standard.set(false, forKey: "sentryEnabled")
         IosCrashRecovery.shared.install()
         NSSetUncaughtExceptionHandler { exception in
             IosCrashRecovery.shared.recordNative(message: "\(exception.name.rawValue): \(exception.reason ?? "")\n\(exception.callStackSymbols.joined(separator: "\n"))")

@@ -1670,7 +1670,7 @@ fun MobileApp(
                                             }
                                         },
                                         onSettingChanged = { effect, value ->
-                                            if (effect == SettingsChangeEffect.SENTRY) Settings.shared.sentryEnabled = value ?: false
+                                            if (effect == SettingsChangeEffect.SENTRY) Settings.shared.sentryEnabled = false
                                             appRevision++
                                             if (effect == SettingsChangeEffect.CONTENT) {
                                                 GlobalYouTube.applyContentRegion(

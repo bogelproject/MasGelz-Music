@@ -30,6 +30,8 @@ workflows:
           xcodebuild -version
           python3 masgel/scripts/fetch-dependencies.py
           chmod +x gradlew
+          python3 masgel/scripts/check-ios-beta.py
+          python3 masgel/scripts/prepare-ios-icons.py
           python3 -c 'import hashlib,pathlib; root=pathlib.Path("shared/src/commonMain/composeResources"); expected="a51310a44cc1edccd8ef1dc9150c91efecc317ee787911fe0c9f6630d5c7f51a"; assert all(hashlib.sha256((root / d / "masgel_donation_qris.png").read_bytes()).hexdigest()==expected for d in ("drawable","files")), "QRIS checksum mismatch"'
           for file in iosApp/Configuration/*.plist iosApp/Configuration/*.entitlements iosApp/MetrolistWidget/*.plist iosApp/MetrolistWidget/*.entitlements; do
             plutil -lint "$file"
@@ -53,7 +55,7 @@ workflows:
           test -d "$APP"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist")" = com.bogelproject.music
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" = 1.0.0
-          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")" = 1
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")" = 2
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/PlugIns/MetrolistWidget.appex/Info.plist")" = com.bogelproject.music.widget
           ditto -c -k --keepParent "$APP" dist/MasGel-Music-iOS-simulator.zip
     artifacts:
@@ -90,10 +92,17 @@ workflows:
           xcodebuild -version
           python3 masgel/scripts/fetch-dependencies.py
           chmod +x gradlew
+          python3 masgel/scripts/check-ios-beta.py
+          python3 masgel/scripts/prepare-ios-icons.py
           python3 -c 'import hashlib,pathlib; root=pathlib.Path("shared/src/commonMain/composeResources"); expected="a51310a44cc1edccd8ef1dc9150c91efecc317ee787911fe0c9f6630d5c7f51a"; assert all(hashlib.sha256((root / d / "masgel_donation_qris.png").read_bytes()).hexdigest()==expected for d in ("drawable","files")), "QRIS checksum mismatch"'
           for file in iosApp/Configuration/*.plist iosApp/Configuration/*.entitlements iosApp/MetrolistWidget/*.plist iosApp/MetrolistWidget/*.entitlements; do
             plutil -lint "$file"
           done
+      - name: Package corresponding source and build commit
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          python3 masgel/scripts/package-ios-source.py
       - name: Build unsigned iPhone app
         script: |
           #!/bin/bash
@@ -113,7 +122,7 @@ workflows:
           test -d "$APP"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist")" = com.bogelproject.music
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" = 1.0.0
-          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")" = 1
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")" = 2
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/PlugIns/MetrolistWidget.appex/Info.plist")" = com.bogelproject.music.widget
           # Verify the device executable, not a simulator slice.
           test -f "$APP/MasGelMusic"
@@ -130,9 +139,12 @@ workflows:
           set -euo pipefail
           python3 masgel/scripts/generate-ios-source.py dist/MasGel-Music-iOS-v1.0.0-unsigned.ipa \
             --checksum dist/SHA256SUMS.txt --date "$(date -u +%F)" \
+            --notes 'Initial iOS Beta. Physical-device testing pending.' \
             --output dist/masgel-altstore.json
     artifacts:
       - dist/*.ipa
       - dist/SHA256SUMS.txt
       - dist/masgel-altstore.json
+      - dist/MasGel-Music-iOS-source.tar.gz
+      - dist/BUILD_COMMIT.txt
       - dist/*.log

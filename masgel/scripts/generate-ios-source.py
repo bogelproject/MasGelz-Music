@@ -13,7 +13,7 @@ REPO = "bogelproject/MasGelz-Music"
 BUNDLE = "com.bogelproject.music"
 ROOT = Path(__file__).resolve().parents[2]
 FEED = ROOT / "masgel/ios/masgel-altstore.json"
-ICON = f"https://raw.githubusercontent.com/{REPO}/main/shared/src/commonMain/composeResources/drawable/logo.png"
+ICON = f"https://raw.githubusercontent.com/{REPO}/ios-development/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
 
 
 def require(condition, message):
@@ -68,6 +68,7 @@ def generate(args):
         entitlements.update(plistlib.loads(p.read_bytes()))
     entry = {
         "version": version, "buildVersion": build,
+        "marketingVersion": f"{version} Beta ({build})",
         "date": args.date.isoformat(), "localizedDescription": args.notes,
         "downloadURL": f"https://github.com/{REPO}/releases/download/ios-v{version}/{args.ipa.name}",
         "size": args.ipa.stat().st_size, "sha256": sha, "minOSVersion": minimum,
@@ -76,7 +77,7 @@ def generate(args):
         "name": "MasGel Music", "bundleIdentifier": BUNDLE,
         "developerName": "MasGel Project", "subtitle": "Music player for iOS",
         "localizedDescription": "MasGel Music for iPhone and iPad. Independent GPL-3.0 derivative of Metrolist. Requires compatible sideloading and user signing.",
-        "iconURL": ICON, "tintColor": "#6750A4", "category": "entertainment",
+        "iconURL": ICON, "tintColor": "#8B5CF6", "category": "entertainment",
         "versions": [entry],
         "appPermissions": {"entitlements": sorted(entitlements), "privacy": privacy},
     }
@@ -94,7 +95,8 @@ def generate(args):
         app["appPermissions"]["entitlements"] = sorted(entitlements | set(prior_permissions["entitlements"]))
         for k, v in prior_permissions["privacy"].items():
             app["appPermissions"]["privacy"].setdefault(k, v)
-    result = {"name": "MasGel Music", "subtitle": "Official MasGel iOS source",
+    result = {"name": "MasGel Music", "subtitle": "Official MasGel iOS beta source",
+              "sourceURL": f"https://raw.githubusercontent.com/{REPO}/ios-development/masgel/ios/masgel-altstore.json",
               "iconURL": ICON, "apps": [app], "news": []}
     require(args.output.resolve() != FEED.resolve(), "Generate a candidate outside the live source path")
     args.output.parent.mkdir(parents=True, exist_ok=True)

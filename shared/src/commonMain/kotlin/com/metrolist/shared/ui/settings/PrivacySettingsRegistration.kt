@@ -142,7 +142,7 @@ internal fun SettingsUiRegistryBuilder.registerPrivacySettings(host: SharedSetti
             }
         }
         group("diagnostics", stringResource(Res.string.privacy_diagnostics)) {
-            if (isCrashReportingAvailable()) {
+            if (host.platform != SettingsPlatform.IOS && isCrashReportingAvailable()) {
                 switch(
                     id = "sentry",
                     title = stringResource(Res.string.sentry_reporting),

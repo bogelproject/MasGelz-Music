@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/MetrolistGroup/Metrolist",
+  "tag": "v14.2.0",
+  "commit": "837bf3e981fe672fa0f6a0a839017936b5235d6e",
+  "source_archive": "Metrolist-14.2.0.zip (provided by user; tag tree SHA verified through GitHub, individual archive contents not cryptographically authenticated)",
+  "submodules": [
+    {
+      "path": "metroproto",
+      "url": "https://github.com/MetrolistGroup/metroproto.git",
+      "commit": "c65557e90e90c23e62101e69bbdc98af9f6c7ce5"
+    },
+    {
+      "path": "opusDecoder/src/main/jni/libopus",
+      "url": "https://github.com/xiph/opus.git",
+      "commit": "a8b2545eec71e0f53ecead2d583e7b6baa42684d"
+    }
+  ]
+}

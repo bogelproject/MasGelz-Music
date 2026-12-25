@@ -15,4 +15,9 @@
     <string name="masgel_donation_saved">QRIS image saved.</string>
     <string name="masgel_donation_error">Could not save the QRIS image. Please try again.</string>
     <string name="masgel_donation_unavailable">The QRIS image is unavailable.</string>
+    <string name="masgel_donation_reminder_message">Enjoying MasGel Music? You can support development with a voluntary donation of any amount.</string>
+    <string name="masgel_donation_reminder_optional">Donations are optional. Every feature stays free.</string>
+    <string name="masgel_donation_reminder_now">Donate now</string>
+    <string name="masgel_donation_reminder_later">Not now</string>
+    <string name="masgel_donation_reminder_never">Do not show again</string>
 </resources>

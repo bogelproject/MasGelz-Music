@@ -2,7 +2,7 @@ name: Start QRIS donation release candidate
 on:
   push:
     branches: [main]
-    paths: ['androidApp/src/main/assets/masgel_donation_qris.png']
+    paths: ['androidApp/src/main/assets/masgel_donation_qris.png', '.github/workflows/start-donation-candidate.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,3 +27,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run build-android.yml --repo "$GITHUB_REPOSITORY" --ref main -f variant=release -f publish=false
+
+# Rebuild unpublished v1.0.2 with the optional donation reminder.

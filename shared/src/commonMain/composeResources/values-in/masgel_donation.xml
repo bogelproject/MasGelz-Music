@@ -15,4 +15,9 @@
     <string name="masgel_donation_saved">Gambar QRIS berhasil disimpan.</string>
     <string name="masgel_donation_error">Gagal menyimpan gambar QRIS. Silakan coba lagi.</string>
     <string name="masgel_donation_unavailable">Gambar QRIS tidak tersedia.</string>
+    <string name="masgel_donation_reminder_message">Suka menggunakan MasGel Music? Kamu bisa mendukung pengembangan aplikasi melalui donasi seikhlasnya.</string>
+    <string name="masgel_donation_reminder_optional">Donasi tidak wajib. Semua fitur tetap gratis.</string>
+    <string name="masgel_donation_reminder_now">Donasi Sekarang</string>
+    <string name="masgel_donation_reminder_later">Nanti Saja</string>
+    <string name="masgel_donation_reminder_never">Jangan Tampilkan Lagi</string>
 </resources>

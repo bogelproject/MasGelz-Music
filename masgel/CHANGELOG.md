@@ -4,8 +4,9 @@
 
 - New optional Android donation page in Settings and About, with the original QRIS poster.
 - View QRIS, download the original image via Android file picker, and show a thank-you dialog.
-- No amount, user data, donation history, transaction verification, payment backend, or reminders. All features remain free.
-- Build and device verification pending the exact QRIS asset upload.
+- Optional local reminder: first eligible after 7 days and 10 foreground sessions; at least 30 days between prompts, with permanent opt-out. Suppressed during playback, startup update checks, pending updates and other busy states.
+- No amount, donor identity, donation history, transaction verification or payment backend. All features remain free.
+- Original QRIS asset uploaded and hash verified; revised build and device verification pending.
 
 ## 1.0.1 (2) — published
 

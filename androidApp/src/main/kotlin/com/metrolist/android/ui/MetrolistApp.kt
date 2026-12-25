@@ -213,6 +213,8 @@ import com.metrolist.android.ui.screens.RecognitionScreen
 import com.metrolist.android.ui.screens.SearchScreen
 import com.metrolist.android.ui.screens.SettingsScreen
 import com.metrolist.android.ui.screens.settings.AndroidAboutScreen
+import com.metrolist.android.donation.DonationReminder
+import com.metrolist.android.donation.DonationReminderPrompt
 import com.metrolist.android.ui.screens.settings.AndroidAutoScreen
 import com.metrolist.android.ui.screens.settings.AndroidWrappedScreen
 import com.metrolist.android.ui.screens.settings.BackupRestoreScreen
@@ -641,6 +643,7 @@ fun MetrolistApp(
             ) {
                 Settings.shared.lastRunAppVersion = BuildConfig.VERSION_NAME
             }
+            DonationReminder.markStartupCheckFinished()
         }
 
         LaunchedEffect(Unit) {
@@ -672,7 +675,7 @@ fun MetrolistApp(
             }
         }
 
-        // No upstream promotional donation prompt in the MasGel Android distribution.
+        // The optional local QRIS reminder is displayed only on the idle Home screen.
 
         PopupContent(updatePrompt) { release ->
             AlertDialog(
@@ -1162,6 +1165,30 @@ fun MetrolistApp(
                     val isPlayerExpanded = playerBottomSheetState.isExpanded
                     var lyricsVisible by remember { mutableStateOf(false) }
                     val activeImport by PlaylistImportStatusManager.activeImport.collectAsState()
+                    val donationPlaybackActive by remember(playerConnection) { playerConnection.playbackActive() }.collectAsState(initial = true)
+                    val donationLifecycleState by lifecycleOwner.lifecycle.currentStateAsState()
+                    val youtubeSessionNotice by YouTubeSessionState.showExpiredSessionNotice.collectAsState()
+                    val lastFmSessionNotice by ScrobbleSessions.showLastFmExpiredNotice.collectAsState()
+                    if (!isAndroidTv && !isAutomotive) {
+                        DonationReminderPrompt(
+                            canShow = currentRoute == Screen.Home &&
+                                donationLifecycleState.isAtLeast(Lifecycle.State.RESUMED) &&
+                                !donationPlaybackActive &&
+                                !isPlayerExpandedOrExpanding &&
+                                !pendingOpenPlayer &&
+                                !isImeVisible &&
+                                activeImport?.isRunning != true &&
+                                !hasPendingUpdate &&
+                                appUpdateState !is AppUpdateState.Checking &&
+                                updatePrompt == null &&
+                                installedReleaseNotes == null &&
+                                !showContinuePlaybackPrompt &&
+                                !(pendingContinuePlayback && resumeOnOpenMode != ResumeOnOpenMode.NOTHING && !continuePlaybackPromptHandled) &&
+                                !youtubeSessionNotice &&
+                                !lastFmSessionNotice,
+                            onDonate = { navigator.navigate(Screen.SettingsPage(SettingsPageId.DONATION)) },
+                        )
+                    }
                     val hostView = LocalView.current
                     val keepScreenOn =
                         (isPlayerExpanded && Settings.shared.keepScreenOnMode.keepsAwake(isPlaying, lyricsVisible)) ||

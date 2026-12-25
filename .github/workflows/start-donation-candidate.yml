@@ -1,0 +1,29 @@
+name: Start QRIS donation release candidate
+on:
+  push:
+    branches: [main]
+    paths: ['androidApp/src/main/assets/masgel_donation_qris.png']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  dispatch:
+    if: github.repository == 'bogelproject/MasGelz-Music' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify exact approved QRIS asset
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' 'a51310a44cc1edccd8ef1dc9150c91efecc317ee787911fe0c9f6630d5c7f51a' 'androidApp/src/main/assets/masgel_donation_qris.png' | sha256sum --check
+          grep -Fx 'appVersion=1.0.2' gradle.properties
+          grep -Fx 'appVersionCode=3' gradle.properties
+          python3 masgel/scripts/check-project.py
+      - name: Start signed v1.0.2 candidate, without publishing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build-android.yml --repo "$GITHUB_REPOSITORY" --ref main -f variant=release -f publish=false

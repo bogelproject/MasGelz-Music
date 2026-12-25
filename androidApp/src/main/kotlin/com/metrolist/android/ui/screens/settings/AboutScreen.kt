@@ -5,7 +5,12 @@
 
 package com.metrolist.android.ui.screens.settings
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.platform.LocalContext
@@ -32,7 +37,14 @@ import org.jetbrains.compose.resources.stringResource
 fun AndroidAboutScreen(
     onNavigateBack: () -> Unit,
     onDevtoolsUnlocked: () -> Unit = {},
+    onDonate: (() -> Unit)? = null,
 ) {
+    var showDonation by remember { mutableStateOf(false) }
+    BackHandler(enabled = showDonation) { showDonation = false }
+    if (showDonation) {
+        MasgelDonationScreen(onNavigateBack = { showDonation = false })
+        return
+    }
     val context = LocalContext.current
     val uriHandler = LocalUriHandler.current
     val miniPlayerInset = LocalMiniPlayerBottomInset.current
@@ -56,6 +68,7 @@ fun AndroidAboutScreen(
             }
         },
         onDevtoolsUnlocked = onDevtoolsUnlocked,
+        onDonate = onDonate ?: { showDonation = true },
         onPlayFavoriteSong =
             playerConnection?.let { connection ->
                 { videoId ->

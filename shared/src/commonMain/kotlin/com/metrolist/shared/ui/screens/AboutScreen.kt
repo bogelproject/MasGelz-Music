@@ -8,6 +8,7 @@
 package com.metrolist.shared.ui.screens
 
 import com.metrolist.shared.generated.resources.masgel_maintainer
+import com.metrolist.shared.generated.resources.masgel_donation_title
 import com.metrolist.shared.generated.resources.masgel_hide_credits
 import com.metrolist.shared.generated.resources.masgel_open_source_credits
 import androidx.compose.foundation.Image
@@ -28,6 +29,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -115,6 +117,7 @@ fun AboutScreen(
     onOpenCommunityLink: ((AboutCommunityLink) -> Unit)? = null,
     onDevtoolsUnlocked: () -> Unit = {},
     onPlayFavoriteSong: ((videoId: String) -> Unit)? = null,
+    onDonate: (() -> Unit)? = null,
 ) {
     val scrollBehavior = TopAppBarDefaults.exitUntilCollapsedScrollBehavior()
     var logoClickCount by rememberSaveable { mutableIntStateOf(0) }
@@ -234,6 +237,12 @@ fun AboutScreen(
                 colorScheme = colorScheme,
                 onLogoClick = ::handleLogoClick,
             )
+
+            if (onDonate != null) {
+                OutlinedButton(onClick = onDonate, modifier = Modifier.fillMaxWidth()) {
+                    Text(stringResource(Res.string.masgel_donation_title))
+                }
+            }
 
             CommunitySection(
                 text = text,

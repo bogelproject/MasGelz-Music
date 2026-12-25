@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="masgel_donation_title">Donation</string>
+    <string name="masgel_donation_summary">Support development voluntarily</string>
+    <string name="masgel_donation_heading">Support MasGel Music</string>
+    <string name="masgel_donation_description">If MasGel Music is useful to you, you can support its development with any voluntary donation.</string>
+    <string name="masgel_donation_qris">Donate via QRIS</string>
+    <string name="masgel_donation_scan">Scan using an e-wallet or mobile banking app.</string>
+    <string name="masgel_donation_view">View QRIS</string>
+    <string name="masgel_donation_download">Download QRIS</string>
+    <string name="masgel_donation_done">I have donated</string>
+    <string name="masgel_donation_voluntary">Donations are optional. All app features remain free. The app does not verify or record payments.</string>
+    <string name="masgel_donation_thanks">Thank you!</string>
+    <string name="masgel_donation_thanks_message">Thank you for supporting MasGel Music. Your support means a lot to us.</string>
+    <string name="masgel_donation_saved">QRIS image saved.</string>
+    <string name="masgel_donation_error">Could not save the QRIS image. Please try again.</string>
+    <string name="masgel_donation_unavailable">The QRIS image is unavailable.</string>
+</resources>

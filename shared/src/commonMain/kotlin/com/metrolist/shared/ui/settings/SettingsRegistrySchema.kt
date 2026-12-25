@@ -65,6 +65,7 @@ enum class SettingsPageId {
     REMOTE_API,
     LISTEN_TOGETHER,
     EQUALIZER,
+    DONATION,
 }
 
 enum class SettingsChangeEffect {

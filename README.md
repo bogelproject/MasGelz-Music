@@ -5,7 +5,8 @@ MasGel Music is a GPL-3.0-licensed derivative of Metrolist v14.2.0, maintained b
 | Setting | Value |
 |---|---|
 | Application ID | `com.bogelproject.music` |
-| Version | 1.0.0 (1) |
+| Stable release | 1.0.1 (2) |
+| Development version | 1.0.2 (3) |
 | Minimum Android | 8.0 / API 26 |
 | Source base | Metrolist v14.2.0 |
 | Target distribution | Android |
@@ -13,7 +14,7 @@ MasGel Music is a GPL-3.0-licensed derivative of Metrolist v14.2.0, maintained b
 
 ## Features
 
-Music search and playback, background playback, notifications, lyrics, playlists, favorites, account integration, local backup/restore and APK sharing. Discord Rich Presence uses the MasGel application identity. Last.fm retains upstream configuration; it is not a MasGel-operated service.
+Music search and playback, background playback, notifications, lyrics, playlists, favorites, account integration, local backup/restore and APK sharing. Discord Rich Presence uses the MasGel application identity. Last.fm retains upstream configuration; it is not a MasGel-operated service. The v1.0.2 development build adds optional QRIS donations without payment tracking or donor data.
 
 ## Release status
 

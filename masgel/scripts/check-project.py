@@ -7,3 +7,10 @@ for base in [r/'androidApp/src/main/res',r/'shared/src/commonMain/composeResourc
 ET.parse(r/'androidApp/src/main/AndroidManifest.xml')
 for f in (r/'masgel/scripts').glob('*.py'):compile(f.read_text(),str(f),'exec')
 assert (r/'LICENSE').is_file();assert (r/'gradle/wrapper/gradle-wrapper.jar').is_file();print(f'PASS: branding, updater guards, {count} XML resources and Python syntax. Not an Android build.')
+
+# The donation poster is the exact owner-supplied QRIS image. Fail closed if absent or altered.
+import hashlib
+qris = r / 'androidApp/src/main/assets/masgel_donation_qris.png'
+assert qris.is_file(), 'Missing original donation QRIS asset; upload masgel_donation_qris.png first'
+assert hashlib.sha256(qris.read_bytes()).hexdigest() == 'a51310a44cc1edccd8ef1dc9150c91efecc317ee787911fe0c9f6630d5c7f51a', 'QRIS image differs from the owner-approved original'
+print('PASS: exact original donation QRIS image')

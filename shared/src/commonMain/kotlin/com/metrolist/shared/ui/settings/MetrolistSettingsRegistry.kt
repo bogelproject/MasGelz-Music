@@ -232,6 +232,13 @@ fun rememberMetrolistSettingsRegistry(
         SettingsTone.NEUTRAL,
     )
     customPage(
+        SettingsPageId.DONATION,
+        stringResource(Res.string.masgel_donation_title),
+        stringResource(Res.string.masgel_donation_summary),
+        MetrolistIcons.Outlined.FavoriteBorder,
+        SettingsTone.PURPLE,
+    )
+    customPage(
         SettingsPageId.UPDATE_DETAILS,
         stringResource(Res.string.updates_title),
         stringResource(Res.string.settings_release_overview),
@@ -278,6 +285,7 @@ fun rememberMetrolistSettingsRegistry(
             SettingsPageId.ANDROID_AUTO,
             SettingsPageId.SUPPORTED_LINKS,
             SettingsPageId.ABOUT,
+            SettingsPageId.DONATION,
             SettingsPageId.DEVTOOLS,
         ).filter { it in host.availablePages }
             .toTypedArray(),

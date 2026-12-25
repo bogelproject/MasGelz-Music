@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="masgel_donation_title">Donasi</string>
+    <string name="masgel_donation_summary">Dukung pengembangan secara sukarela</string>
+    <string name="masgel_donation_heading">Dukung MasGel Music</string>
+    <string name="masgel_donation_description">Jika MasGel Music bermanfaat untukmu, kamu dapat mendukung pengembangan aplikasi melalui donasi seikhlasnya.</string>
+    <string name="masgel_donation_qris">Donasi melalui QRIS</string>
+    <string name="masgel_donation_scan">Scan menggunakan e-wallet atau mobile banking.</string>
+    <string name="masgel_donation_view">Lihat QRIS</string>
+    <string name="masgel_donation_download">Download QRIS</string>
+    <string name="masgel_donation_done">Saya Sudah Donasi</string>
+    <string name="masgel_donation_voluntary">Donasi bersifat sukarela. Semua fitur tetap gratis. Aplikasi tidak memverifikasi atau mencatat pembayaran.</string>
+    <string name="masgel_donation_thanks">Terima kasih!</string>
+    <string name="masgel_donation_thanks_message">Terima kasih telah mendukung pengembangan MasGel Music. Dukunganmu sangat berarti bagi kami.</string>
+    <string name="masgel_donation_saved">Gambar QRIS berhasil disimpan.</string>
+    <string name="masgel_donation_error">Gagal menyimpan gambar QRIS. Silakan coba lagi.</string>
+    <string name="masgel_donation_unavailable">Gambar QRIS tidak tersedia.</string>
+</resources>

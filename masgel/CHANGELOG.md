@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.2 (3) — development candidate
+
+- New optional Android donation page in Settings and About, with the original QRIS poster.
+- View QRIS, download the original image via Android file picker, and show a thank-you dialog.
+- No amount, user data, donation history, transaction verification, payment backend, or reminders. All features remain free.
+- Build and device verification pending the exact QRIS asset upload.
+
+## 1.0.1 (2) — published
+
+- Signed maintenance update; manual in-place upgrade 8/8 passed. User reported the new-version popup and update settings detection work.
+
 ## 1.0.0 (1) — 2026-12-25 — published
 
 - MasGel Music Android identity, package, launcher icon, purple branding and About logo.

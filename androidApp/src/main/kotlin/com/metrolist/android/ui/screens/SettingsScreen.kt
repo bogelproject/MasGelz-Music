@@ -54,6 +54,7 @@ import com.metrolist.android.ui.components.getRegionFilteredAppIcons
 import com.metrolist.android.ui.download.rememberDownloadPermissionGate
 import com.metrolist.android.ui.player.CanvasCache
 import com.metrolist.android.ui.screens.settings.AndroidAboutScreen
+import com.metrolist.android.ui.screens.settings.MasgelDonationScreen
 import com.metrolist.android.ui.screens.settings.AndroidAutoScreen
 import com.metrolist.android.ui.screens.settings.BackupRestoreScreen
 import com.metrolist.android.ui.screens.settings.DevtoolsSettingsScreen
@@ -368,6 +369,7 @@ fun SettingsScreen(
                 add(SettingsPageId.UPDATE_DETAILS)
             }
             add(SettingsPageId.ABOUT)
+            add(SettingsPageId.DONATION)
             add(SettingsPageId.SUPPORTED_LINKS)
             if (SharedPreferences.shared.devtoolsUnlocked) {
                 add(SettingsPageId.DEVTOOLS)
@@ -547,7 +549,11 @@ fun SettingsScreen(
                                             openDevtools = false
                                         }
                                     }
-                                    AndroidAboutScreen(onBack, onDevtoolsUnlocked = { openDevtools = true })
+                                    AndroidAboutScreen(onBack, onDevtoolsUnlocked = { openDevtools = true }, onDonate = { onNavigate(SettingsPageId.DONATION) })
+                                }
+
+                                SettingsPageId.DONATION -> {
+                                    MasgelDonationScreen(onNavigateBack = onBack)
                                 }
 
                                 SettingsPageId.DEVTOOLS -> {

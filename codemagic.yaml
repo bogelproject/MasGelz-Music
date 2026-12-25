@@ -1,0 +1,60 @@
+# Alternative manual build on Codemagic. No signing, publishing, or auto-trigger.
+workflows:
+  masgel-ios-simulator:
+    name: MasGel Music iOS - Simulator
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    environment:
+      xcode: latest
+    scripts:
+      - name: Prepare Java 25 and pinned source dependencies
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          test "$(uname -m)" = arm64
+          # The Gradle root requires Java 25.0.5.1 or later within major 25.
+          valid_java() {
+            local version
+            version=$("$1/bin/java" -version 2>&1 | awk -F'"' '/version "/ {print $2; exit}')
+            python3 -c 'import re,sys; v=re.match(r"^[0-9]+(?:\.[0-9]+)*",sys.argv[1]); t=tuple(map(int,v.group().split("."))) if v else (); sys.exit(not (t and t[0]==25 and (t+(0,)*4)[:4]>=(25,0,5,1)))' "$version"
+          }
+          JDK=$(/usr/libexec/java_home -v 25 2>/dev/null || true)
+          if [[ -z "$JDK" ]] || ! valid_java "$JDK"; then
+            brew install --cask temurin@25
+            JDK=$(/usr/libexec/java_home -v 25)
+          fi
+          valid_java "$JDK"
+          printf 'export JAVA_HOME=%q\nexport PATH="$JAVA_HOME/bin:$PATH"\n' "$JDK" > "$CM_BUILD_DIR/.masgel-ios-java"
+          source "$CM_BUILD_DIR/.masgel-ios-java"
+          java -version
+          xcodebuild -version
+          python3 masgel/scripts/fetch-dependencies.py
+          chmod +x gradlew
+          for file in iosApp/Configuration/*.plist iosApp/Configuration/*.entitlements iosApp/MetrolistWidget/*.plist iosApp/MetrolistWidget/*.entitlements; do
+            plutil -lint "$file"
+          done
+      - name: Build unsigned simulator app
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          source "$CM_BUILD_DIR/.masgel-ios-java"
+          mkdir -p dist
+          xcodebuild -project iosApp/iosApp.xcodeproj -scheme iosApp \
+            -configuration Debug -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$CM_BUILD_DIR/.masgel-ios-build" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            build 2>&1 | tee dist/ios-build.log
+      - name: Validate and archive simulator app
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          APP="$CM_BUILD_DIR/.masgel-ios-build/Build/Products/Debug-iphonesimulator/MasGelMusic.app"
+          test -d "$APP"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist")" = com.bogelproject.music
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" = 1.0.0
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")" = 1
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/PlugIns/MetrolistWidget.appex/Info.plist")" = com.bogelproject.music.widget
+          ditto -c -k --keepParent "$APP" dist/MasGel-Music-iOS-simulator.zip
+    artifacts:
+      - dist/*.zip
+      - dist/*.log

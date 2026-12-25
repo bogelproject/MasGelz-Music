@@ -101,6 +101,7 @@ import com.metrolist.shared.ui.mobile.rememberVoiceOverEnabled
 import com.metrolist.shared.ui.onboarding.IosOnboarding
 import com.metrolist.shared.ui.settings.BackupRestorePage
 import com.metrolist.shared.ui.settings.BackupRestoreStatus
+import com.metrolist.shared.ui.settings.IosMasgelPrompts
 import com.metrolist.shared.ui.settings.IosMasgelDonationPage
 import com.metrolist.shared.ui.settings.IosMasgelUpdatePage
 import com.metrolist.shared.ui.settings.IosNativeFiles
@@ -545,7 +546,7 @@ private fun MetrolistIOSContent() {
                 pureBlack = Settings.shared.isPureBlackTheme(),
             ) {
                 IosOnboarding { consent, login, restore ->
-                    if (isCrashReportingAvailable()) Settings.shared.sentryEnabled = consent
+                    Settings.shared.sentryEnabled = false
                     Settings.shared.iosOnboardingComplete = true
                     showOnboarding = false
                     if (login) handleOpenUrl("metrolist://login")
@@ -644,6 +645,7 @@ private fun MetrolistIOSContent() {
                                 ids.count { downloadManager.removeDownload(it) }
                             }.await()
                     },
+                    iosPrompts = { active, idle, donate, updates -> IosMasgelPrompts(active, idle, donate, updates) },
                     iosSettingsPageContent = { page, onDownloads ->
                         when (page) {
                             SettingsPageId.DONATION -> IosMasgelDonationPage()

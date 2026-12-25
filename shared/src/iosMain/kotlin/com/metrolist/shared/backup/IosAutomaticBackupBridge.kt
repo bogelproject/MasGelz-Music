@@ -23,14 +23,14 @@ import platform.Foundation.NSUserDomainMask
 import platform.Foundation.timeIntervalSince1970
 
 private const val AUTOMATIC_BACKUP_SETTINGS_CHANGED = "com.metrolist.automaticBackupSettingsChanged"
-private const val BACKUP_FILENAME_PREFIX = "metrolist-backup"
+private const val BACKUP_FILENAME_PREFIX = "masgel-backup"
 private const val MAX_RETAINED_BACKUPS = 10
 private var activeAutomaticBackup: Job? = null
 
 private fun automaticBackupDirectory(): String? =
     (NSFileManager.defaultManager.URLsForDirectory(NSDocumentDirectory, NSUserDomainMask).firstOrNull() as? NSURL)
         ?.path
-        ?.plus("/Metrolist/Automatic Backups")
+        ?.plus("/MasGel Music/Automatic Backups")
 
 fun iosAutomaticBackupNeedsCleanup(): Boolean {
     val directory = automaticBackupDirectory() ?: return false

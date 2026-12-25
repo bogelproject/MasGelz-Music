@@ -370,6 +370,7 @@ fun MobileApp(
         onComplete: () -> Unit,
         onTokenLogin: () -> Unit,
     ) -> Unit,
+    iosPrompts: @Composable (Boolean, Boolean, () -> Unit, () -> Unit) -> Unit = { _, _, _, _ -> },
 ) {
     var detailsSong by remember { mutableStateOf<SongItem?>(null) }
     val formatFileSize = rememberFileSizeFormatter()
@@ -2073,7 +2074,20 @@ fun MobileApp(
                 )
             }
 
-            // No upstream promotional donation prompt in the MasGel distribution.
+            val masgelLifecycle by LocalLifecycleOwner.current.lifecycle.currentStateAsState()
+            iosPrompts(
+                masgelLifecycle == Lifecycle.State.RESUMED,
+                currentRoute == MobileRoute.Home && routeStack.isEmpty() &&
+                    !showPlayer && playerState.currentSong == null && !playerState.isPlaying &&
+                    !inListenTogetherRoom && !showContinuePlaybackPrompt &&
+                    !showAccountMenu && menuItem == null && detailsSong == null &&
+                    containers.pendingPopup == null && videoLookup.failedVideoId == null &&
+                    playlistWorkflow.song == null && !playlistWorkflow.creating &&
+                    !YouTubeSessionState.showExpiredSessionNotice.collectAsState().value &&
+                    !ScrobbleSessions.showLastFmExpiredNotice.collectAsState().value,
+                { open(MobileRoute.Settings(initialPage = SettingsPageId.DONATION)) },
+                { open(MobileRoute.Settings(initialPage = SettingsPageId.UPDATES)) },
+            )
 
             PopupVisibility(visible = showContinuePlaybackPrompt) {
                 AlertDialog(

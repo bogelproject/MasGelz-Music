@@ -26,6 +26,10 @@ import io.ktor.client.request.get
 import io.ktor.client.statement.bodyAsText
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.delay
+import platform.Foundation.NSDate
+import platform.Foundation.NSUserDefaults
+import platform.Foundation.timeIntervalSince1970
 import kotlinx.serialization.json.*
 import org.jetbrains.compose.resources.ExperimentalResourceApi
 import org.jetbrains.compose.resources.painterResource
@@ -172,5 +176,104 @@ internal fun IosMasgelUpdatePage() {
         OutlinedButton(modifier = Modifier.fillMaxWidth(), onClick = {
             runCatching { uri.openUri(RELEASES) }
         }) { Text(stringResource(Res.string.masgel_ios_releases)) }
+    }
+}
+
+private const val DAY_SECONDS = 86400.0
+private const val FIRST = "masgelDonationFirstUse"
+private const val OPENS = "masgelDonationOpens"
+private const val LAST = "masgelDonationLastPrompt"
+private const val DISABLED = "masgelDonationDisabled"
+private const val LAST_UPDATE = "masgelIosLastUpdatePrompt"
+
+private fun donationEligible(now: Double, first: Double, opens: Long, last: Double, disabled: Boolean): Boolean =
+    !disabled && first > 0 && now >= first && opens >= 10 &&
+        now - first >= 7 * DAY_SECONDS &&
+        (last == 0.0 || (last > 0 && now >= last && now - last >= 30 * DAY_SECONDS))
+
+@Composable
+internal fun IosMasgelPrompts(active: Boolean, idle: Boolean, donate: () -> Unit, updates: () -> Unit) {
+    val defaults = remember { NSUserDefaults.standardUserDefaults }
+    var checked by remember { mutableStateOf(false) }
+    var latest by remember { mutableStateOf<String?>(null) }
+    var updatePrompt by remember { mutableStateOf<String?>(null) }
+    var donationPrompt by remember { mutableStateOf(false) }
+    var counted by remember { mutableStateOf(false) }
+    val installed = BuildConfig.APP_VERSION.substringBefore("-").substringBefore("+")
+    LaunchedEffect(active) {
+        if (!active) {
+            counted = false
+            checked = false
+            latest = null
+            return@LaunchedEffect
+        }
+        if (!counted) {
+            counted = true
+            if (!defaults.boolForKey(DISABLED)) {
+                if (defaults.doubleForKey(FIRST) <= 0) defaults.setDouble(NSDate().timeIntervalSince1970, forKey = FIRST)
+                defaults.setInteger((defaults.integerForKey(OPENS).coerceIn(0L, 9L) + 1L), forKey = OPENS)
+            }
+        }
+        delay(1500)
+        try { latest = fetchPublishedIosVersion() }
+        catch (e: CancellationException) { throw e }
+        catch (_: Exception) { latest = null }
+        checked = true
+    }
+    LaunchedEffect(active, idle, checked, latest, updatePrompt, donationPrompt) {
+        if (!active || !idle) {
+            updatePrompt = null
+            donationPrompt = false
+            return@LaunchedEffect
+        }
+        if (!checked || updatePrompt != null || donationPrompt) return@LaunchedEffect
+        delay(3000)
+        val version = latest
+        if (version != null && newer(version, installed)) {
+            if (defaults.stringForKey(LAST_UPDATE) != version) {
+                defaults.setObject(version, forKey = LAST_UPDATE)
+                updatePrompt = version
+            }
+            return@LaunchedEffect
+        }
+        // Conservative: do not ask for donations if the update source could not be checked.
+        if (version == null) return@LaunchedEffect
+        val now = NSDate().timeIntervalSince1970
+        if (donationEligible(now, defaults.doubleForKey(FIRST), defaults.integerForKey(OPENS), defaults.doubleForKey(LAST), defaults.boolForKey(DISABLED))) {
+            defaults.setDouble(now, forKey = LAST)
+            donationPrompt = true
+        }
+    }
+    if (active && idle) {
+        updatePrompt?.let { version ->
+            AlertDialog(
+                onDismissRequest = { updatePrompt = null },
+                title = { Text(stringResource(Res.string.masgel_ios_update_found, version)) },
+                text = { Text(stringResource(Res.string.masgel_ios_update_description)) },
+                confirmButton = { TextButton(onClick = { updatePrompt = null; updates() }) { Text(stringResource(Res.string.masgel_ios_check_update)) } },
+                dismissButton = { TextButton(onClick = { updatePrompt = null }) { Text(stringResource(Res.string.masgel_donation_reminder_later)) } },
+            )
+        }
+        if (donationPrompt && updatePrompt == null) {
+            AlertDialog(
+                onDismissRequest = { donationPrompt = false },
+                title = { Text(stringResource(Res.string.masgel_donation_heading)) },
+                text = {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Text(stringResource(Res.string.masgel_donation_reminder_message))
+                        Text(stringResource(Res.string.masgel_donation_reminder_optional))
+                        TextButton(onClick = {
+                            defaults.setBool(true, forKey = DISABLED)
+                            defaults.removeObjectForKey(FIRST)
+                            defaults.removeObjectForKey(OPENS)
+                            defaults.removeObjectForKey(LAST)
+                            donationPrompt = false
+                        }) { Text(stringResource(Res.string.masgel_donation_reminder_never)) }
+                    }
+                },
+                confirmButton = { TextButton(onClick = { donationPrompt = false; donate() }) { Text(stringResource(Res.string.masgel_donation_reminder_now)) } },
+                dismissButton = { TextButton(onClick = { donationPrompt = false }) { Text(stringResource(Res.string.masgel_donation_reminder_later)) } },
+            )
+        }
     }
 }

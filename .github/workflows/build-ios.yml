@@ -1,0 +1,80 @@
+name: MasGel Music iOS - Simulator
+
+on:
+  push:
+    branches: [ios-development]
+    paths:
+      - 'iosApp/**'
+      - 'shared/**'
+      - 'scripts/ios_version.sh'
+      - 'gradle/**'
+      - '*.gradle.kts'
+      - 'gradle.properties'
+      - '.github/workflows/build-ios.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: masgel-ios-simulator
+  cancel-in-progress: false
+
+jobs:
+  simulator:
+    runs-on: macos-26
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Verify tools and restore pinned dependencies
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = arm64
+          xcodebuild -version
+          java -version
+          python3 masgel/scripts/fetch-dependencies.py
+          chmod +x gradlew
+          for file in iosApp/Configuration/*.plist iosApp/Configuration/*.entitlements iosApp/MetrolistWidget/*.plist iosApp/MetrolistWidget/*.entitlements; do
+            plutil -lint "$file"
+          done
+      - name: Build iOS simulator (no signing)
+        shell: bash
+        run: |
+          set -euo pipefail
+          xcodebuild -project iosApp/iosApp.xcodeproj -scheme iosApp \
+            -configuration Debug -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/masgel-ios" \
+            -resultBundlePath "$RUNNER_TEMP/MasGel-iOS.xcresult" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            build 2>&1 | tee "$RUNNER_TEMP/ios-build.log"
+      - name: Verify and package simulator app
+        run: |
+          set -euo pipefail
+          APP="$RUNNER_TEMP/masgel-ios/Build/Products/Debug-iphonesimulator/MasGelMusic.app"
+          test -d "$APP"
+          test "$( /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist" )" = com.bogelproject.music
+          test "$( /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist" )" = 1.0.0
+          test "$( /usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist" )" = 1
+          test -d "$APP/PlugIns/MetrolistWidget.appex"
+          test "$( /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/PlugIns/MetrolistWidget.appex/Info.plist" )" = com.bogelproject.music.widget
+          mkdir -p dist
+          ditto -c -k --keepParent "$APP" dist/MasGel-Music-iOS-simulator.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MasGel-Music-iOS-simulator
+          path: dist/MasGel-Music-iOS-simulator.zip
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: MasGel-Music-iOS-build-log
+          path: |
+            ${{ runner.temp }}/ios-build.log
+            ${{ runner.temp }}/MasGel-iOS.xcresult
+          if-no-files-found: warn

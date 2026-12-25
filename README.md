@@ -1,31 +1,36 @@
 # MasGel Music — Android
 
-MasGel Music is a modified, GPL-3.0-licensed derivative of Metrolist v14.2.0. Maintained by MasGel Project. This source distribution is a **build candidate**, not a tested APK or production release.
+MasGel Music is a GPL-3.0-licensed derivative of Metrolist v14.2.0, maintained by MasGel Project. This project is independent of the upstream developers and music service providers.
 
 | Setting | Value |
 |---|---|
-| App name | MasGel Music |
-| Android application ID | `com.bogelproject.music` |
-| Repository | `bogelproject/MasGelz-Music` |
+| Application ID | `com.bogelproject.music` |
 | Version | 1.0.0 (1) |
 | Minimum Android | 8.0 / API 26 |
-| Base | upstream v14.2.0, see `UPSTREAM_VERSION.json` |
+| Source base | Metrolist v14.2.0 |
+| Target distribution | Android |
+| Updater | GitHub Releases |
 
-## Start here
+## Features
 
-1. Keep the original `LICENSE` and all notices. The original contributors are listed in the app under Open-source credits. This Android distribution retains upstream multiplatform source; desktop/iOS are not MasGel release targets.
-2. For a local build, install Git, Python 3, JDK 25 and the Android SDK compatible with compile SDK 37.2, NDK 30.0.16248370 and CMake 4.1.2. Run `python masgel/scripts/fetch-dependencies.py` first (the source ZIP omits two Git submodules), then `python masgel/scripts/check-project.py` and `bash gradlew :androidApp:assembleStandardDebug`. Windows: `gradlew.bat :androidApp:assembleStandardDebug`.
-3. For GitHub, use the **MasGel Music Android** workflow (`.github/workflows/build-android.yml`), select `debug`, and keep `publish` false. Read logs and download the artifact after a successful build. Never publish before testing.
-4. Follow `masgel/UPDATE_GUIDE.md` for signing and release, and `masgel/UPSTREAM_SYNC.md` for source upgrades.
+Music search and playback, background playback, notifications, lyrics, playlists, favorites, account integration, local backup/restore and APK sharing. Discord Rich Presence uses the MasGel application identity. Last.fm retains upstream configuration; it is not a MasGel-operated service.
 
-The updater uses the public GitHub Releases API and verifies the APK digest, package, signing identity and increasing version code. `update.json` is generated release metadata for maintainers and other consumers; the existing in-app updater reads GitHub's release API, not this separate file.
+## Release status
 
-## Limitations before release
+The signed Android release candidate built successfully on GitHub Actions ([run 51761430017](https://github.com/bogelproject/MasGelz-Music/actions/runs/51761430017)). Maintainer-reported real-device testing passed the core release and Discord checklists. The public release has not yet been created. Updating from one published version to a newer version, testing across all supported Android versions, and reviewing external-service permissions and privacy disclosures remain outstanding.
 
-- Compilation, runtime testing, signing, APK and AAB generation are NOT verified in this distribution. The provided environment did not have JDK 25, Android SDK or network access. The source ZIP is not a complete offline build bundle: the two pinned source dependencies are restored from GitHub at build time; Gradle dependencies also require network or a cache.
-- Branding, resources, theme defaults and About presentation were modified; all original screen layouts were not redesigned. Internal Kotlin namespaces, protocols and some compatibility strings intentionally remain upstream-named. Optional upstream Discord OAuth/RPC application identity, Cast, Listen Together server, Last.fm/other service integrations need their own configuration and review before public distribution. They are not represented as MasGel-owned services. Deep link scheme remains upstream-compatible and can conflict if both apps are installed. Do not ship upstream-specific credentials or identity as your own; configure or disable integrations first.
-- Website, Telegram and privacy policy were not supplied; no invented URLs. Onboarding has a local draft disclosure, not a complete privacy policy. Supply a reviewed policy and own service IDs before publication. No AdMob or Firebase additions were made (branding-only scope).
-- The updater does not require a server for public GitHub Releases, but a private repository cannot be anonymously queried. This package does not create/modify GitHub repositories or set secrets.
-- YouTube Music uses unofficial integrations; check service terms and distribution requirements. Test background playback, Android 8/modern Android, downloads, backups, sign-in, player controls, notifications, widgets, accessibility and update paths on real devices.
+## Download
 
-Legal source: `LICENSE`, existing copyright headers, `masgel/CREDITS.md`, archived upstream documentation under `docs/`. Changes made 2026-12-25.
+Use [GitHub Releases](https://github.com/bogelproject/MasGelz-Music/releases) once a public release is available. APKs are for installation; AABs are for supported distribution channels. Do not install untrusted or repackaged binaries.
+
+## Build
+
+Install Git, Python 3, JDK 25 and a compatible Android SDK (compile SDK 37.2, NDK 30.0.16248370, CMake 4.1.2). Restore pinned dependencies with `python masgel/scripts/fetch-dependencies.py`, run `python masgel/scripts/check-project.py`, then `bash gradlew :androidApp:assembleStandardDebug`. On Windows use `gradlew.bat`. The GitHub Actions workflow also provisions the SDK. See [build and release guide](masgel/UPDATE_GUIDE.md), [Discord setup](masgel/DISCORD_SETUP.md), [upstream maintenance](masgel/UPSTREAM_SYNC.md), [changelog](masgel/CHANGELOG.md), [privacy disclosure draft](PRIVACY.md), and [credits](masgel/CREDITS.md).
+
+## Updates and compatibility
+
+The Android updater checks GitHub Releases and validates the APK digest, package, signing identity and increasing version code. `update.json` is generated metadata, not the updater API. Retain the release signing key. The debug package and signing identity differ from release. Internal namespaces, some compatibility URI schemes and upstream multiplatform code remain; desktop and iOS are not supported MasGel release targets.
+
+## External services and license
+
+YouTube Music access uses unofficial integrations. Follow applicable service terms and only download or distribute content you are authorized to use. Optional integrations depend on their providers and applicable permissions. No affiliation or endorsement is claimed. The original GPL-3.0 license and notices remain in [LICENSE](LICENSE) and [credits](masgel/CREDITS.md); corresponding source and pinned dependencies must accompany binary distribution.

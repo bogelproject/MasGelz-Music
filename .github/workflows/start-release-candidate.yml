@@ -16,3 +16,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run build-android.yml --repo "$GITHUB_REPOSITORY" --ref main -f variant=release -f publish=false
+# Rebuild unpublished v1.0.0 with the MasGel Discord identity.

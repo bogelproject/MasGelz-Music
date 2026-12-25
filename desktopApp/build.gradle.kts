@@ -907,7 +907,7 @@ compose.desktop {
                                 <key>CFBundleURLSchemes</key>
                                 <array>
                                     <string>metrolist</string>
-                                    <string>metrolist-auth</string>
+                                    <string>masgel-auth</string>
                                 </array>
                             </dict>
                         </array>

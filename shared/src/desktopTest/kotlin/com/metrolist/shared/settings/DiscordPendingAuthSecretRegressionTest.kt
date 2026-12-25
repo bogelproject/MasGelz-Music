@@ -25,7 +25,7 @@ class DiscordPendingAuthSecretRegressionTest {
             val session =
                 DiscordAuthSession(
                     authorizeUrl = "https://discord.com/oauth2/authorize?state=state-sentinel",
-                    redirectUri = "metrolist-auth://discord/callback",
+                    redirectUri = "masgel-auth://discord/callback",
                     pkceVerifier = "pkce-verifier-sentinel",
                     state = "state-sentinel",
                 )
